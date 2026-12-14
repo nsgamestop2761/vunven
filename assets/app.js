@@ -46,6 +46,10 @@ const productById = id => ALL.find(p => p.id === id);
 const personaById = id => PERSONAS.find(p => p.id === id);
 const reviewById = id => REVIEWS.find(r => r.id === id);
 const shopsOf = p => Object.keys(SHOPS).filter(k => p.link && p.link[k]);
+const hasShopLink = (p, k) => /^https?:\/\//i.test(p.link && p.link[k] || "");
+const bestShopAction = (p, className, label) => hasShopLink(p, p.bestShop)
+  ? `<a class="${className}" href="${esc(p.link[p.bestShop])}" ${EXT}>${label}</a>`
+  : `<span class="${className} unavailable" aria-disabled="true">Link mua đang cập nhật</span>`;
 const mainHref = p => `san-pham.html?id=${p.id}`;
 const isExternal = () => false;
 const gap = p => (p.maxPrice || p.price) - p.price;
@@ -61,7 +65,7 @@ const Saved = {
 function syncSavedCount() { document.querySelectorAll("[data-saved-count]").forEach(el => el.textContent = Saved.get().length || ""); }
 function toast(msg) {
   let t = document.getElementById("toast");
-  if (!t) { t = document.createElement("div"); t.id = "toast"; t.className = "toast"; document.body.appendChild(t); }
+  if (!t) { t = document.createElement("div"); t.id = "toast"; t.className = "toast"; t.setAttribute("role", "status"); t.setAttribute("aria-live", "polite"); document.body.appendChild(t); }
   t.textContent = msg; t.classList.add("show");
   clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2200);
 }
@@ -102,13 +106,15 @@ function compareTable(p) {
   return `
   <div class="cmp-table">
     <div class="cmp-h"><b>${ICON.scale} ${p.offers.length > 1 ? `So giá ${p.offers.length} sàn` : "Giá hiện tại"}</b><span>${p.live ? "Tự cập nhật" : "Cập nhật"} ${UPDATED_AT}</span></div>
-    ${p.offers.map(([k, v], i) => `
-    <a class="cmp-row ${i === 0 ? "best" : ""}" href="${esc(p.link[k])}" ${EXT}>
+    ${p.offers.map(([k, v], i) => {
+      const linked = hasShopLink(p, k), tag = linked ? "a" : "div";
+      return `
+    <${tag} class="cmp-row ${i === 0 ? "best" : ""}${linked ? "" : " unavailable"}" ${linked ? `href="${esc(p.link[k])}" ${EXT}` : 'aria-disabled="true"'}>
       <span class="sn">${SHOPS[k].name}${i === 0 && p.offers.length > 1 ? `<em>Rẻ nhất</em>` : ""}${p.notes && p.notes[k] ? `<small>${esc(p.notes[k])}</small>` : ""}</span>
       <span class="pr"><b>${fmt(v)}</b>${i ? `<small>đắt hơn ${mfmt(v - p.price)}</small>` : p.offers.length > 1 ? `<small>tiết kiệm tới ${mfmt(gap(p))}</small>` : ""}</span>
-      <span class="go">Đến sàn ›</span>
-    </a>`).join("")}
-    <p class="cmp-note">Giá trên sàn đổi theo giờ và voucher — bấm vào để xem giá mới nhất trước khi đặt.</p>
+      <span class="go">${linked ? "Đến sàn ›" : "Link mua đang cập nhật"}</span>
+    </${tag}>`; }).join("")}
+    <p class="cmp-note">${p.offers.some(([k]) => hasShopLink(p, k)) ? "Giá trên sàn đổi theo giờ và voucher — bấm vào để xem giá mới nhất trước khi đặt." : "Giá tham khảo; liên kết mua đang được cập nhật."}</p>
   </div>`;
 }
 
@@ -120,7 +126,7 @@ function renderChrome(active) {
   <header class="hdr">
     <div class="wrap hdr-main" style="position:relative">
       <a href="./" class="logo"><span class="mark">${ICON.leaf}</span>Vun Vén</a>
-      <button class="cat-btn" id="catBtn" aria-expanded="false">${ICON.menu} Danh mục</button>
+      <button class="cat-btn" id="catBtn" aria-expanded="false" aria-controls="megamenu">${ICON.menu} Danh mục</button>
       <div class="megamenu" id="megamenu">
         ${PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}"><img src="${imgSrc(p.img)}" alt="">${esc(p.name)}</a>`).join("")}
       </div>
@@ -146,7 +152,7 @@ function renderChrome(active) {
   <section class="newsletter" id="nl">
     <div class="wrap"><div class="nl-box">
       <div><h2>Báo giá tốt, không dụ mua thêm</h2><p>Mỗi thứ Sáu một email: món đáng mua nào đang về giá tốt + một mẹo tiết kiệm. Không spam, huỷ lúc nào cũng được.</p></div>
-      <form class="nl-form" id="nlForm"><input type="email" placeholder="Email của bạn" required aria-label="Email"><button>Đăng ký</button></form>
+      <form class="nl-form" id="nlForm"><input type="email" placeholder="Email của bạn" required aria-label="Email"><button type="submit">Đăng ký</button></form>
     </div></div>
   </section>
   <footer class="ftr">
@@ -172,7 +178,7 @@ function renderChrome(active) {
   const q = new URLSearchParams(location.search).get("q");
   if (q) document.getElementById("q").value = q;
   const nl = document.getElementById("nlForm");
-  if (nl) nl.addEventListener("submit", e => { e.preventDefault(); e.target.reset(); toast("Cảm ơn bạn! Thứ Sáu này tụi mình gửi báo giá đầu tiên nhé."); });
+  if (nl) nl.addEventListener("submit", e => { e.preventDefault(); toast("Chức năng đăng ký đang được hoàn thiện; email của bạn chưa được gửi."); });
   syncSavedCount();
 }
 
@@ -281,15 +287,26 @@ function initListing() {
     draw();
   });
   document.getElementById("sort").addEventListener("change", e => { st.sort = e.target.value; draw(); });
-  document.getElementById("ftoggle").addEventListener("click", () => document.getElementById("filters").classList.toggle("open"));
+  document.getElementById("ftoggle").addEventListener("click", e => {
+    const filters = document.getElementById("filters");
+    const open = filters.classList.toggle("open");
+    e.currentTarget.setAttribute("aria-expanded", open);
+  });
   draw();
 }
 
 /* =========================================================
    TRANG REVIEW (dạng trang chi tiết sản phẩm)
    ========================================================= */
+function renderNotFound(title, description) {
+  renderChrome("");
+  document.title = `${title} — Vun Vén`;
+  document.getElementById("app").innerHTML = `<div class="wrap"><div class="empty"><h1>${title}</h1><p>${description}</p><a class="btn" href="danh-muc.html">Xem tất cả sản phẩm</a></div></div>`;
+}
+
 function initReview() {
-  const r = reviewById(new URLSearchParams(location.search).get("id")) || REVIEWS[0];
+  const r = reviewById(new URLSearchParams(location.search).get("id"));
+  if (!r) return renderNotFound("Không tìm thấy bài review", "Bài review này không tồn tại hoặc đã được gỡ.");
   const p = productById(r.product), per = personaById(p.persona);
   renderChrome(per.id);
   document.title = `${r.title} — Vun Vén`;
@@ -351,7 +368,7 @@ function initReview() {
           <div class="big"><b>${r.score}</b><span><strong>Điểm Vun Vén</strong>trên thang 10</span></div>
           <div class="bars">${Object.entries(r.scores).map(([k, v]) => `<div class="bar"><span>${esc(k)}</span><i style="--v:${v}"></i><b>${v}</b></div>`).join("")}</div>
           <div class="verdict"><h4>Kết luận</h4>${esc(r.verdict)}</div>
-          <div style="margin-top:16px"><a class="btn block gold" href="${esc(p.link[p.bestShop])}" ${EXT}>Mua ở sàn rẻ nhất · ${fmt(p.price)}</a></div>
+          <div style="margin-top:16px">${bestShopAction(p, "btn block gold", `Mua ở sàn rẻ nhất · ${fmt(p.price)}`)}</div>
         </div>
       </aside>
     </div>
@@ -365,14 +382,15 @@ function initReview() {
       <div class="posts">${REVIEWS.filter(x => x.id !== r.id).map(x => { const xp = productById(x.product), xper = personaById(xp.persona); return `<a class="post" href="review.html?id=${x.id}"><div class="ph"><img src="${imgSrc(xp.img)}" alt="" loading="lazy"></div><div class="b"><span class="kicker">Review · ${esc(xper.name)}</span><h3>${esc(x.title)}</h3><div class="m"><span class="score-chip">${x.score}/10</span><span>${x.readTime} phút đọc</span></div></div></a>`; }).join("")}</div>
     </section>
   </div>
-  <div class="sticky-buy"><b>${fmt(p.price)}</b><a class="btn dark" href="${esc(p.link[p.bestShop])}" ${EXT}>Rẻ nhất ở ${SHOPS[p.bestShop].name}</a></div>`;
+  <div class="sticky-buy"><b>${fmt(p.price)}</b>${bestShopAction(p, "btn dark", `Rẻ nhất ở ${SHOPS[p.bestShop].name}`)}</div>`;
 }
 
 /* =========================================================
    TRANG SẢN PHẨM + SO GIÁ (mọi sản phẩm)
    ========================================================= */
 function initProduct() {
-  const p = productById(new URLSearchParams(location.search).get("id")) || ALL[0];
+  const p = productById(new URLSearchParams(location.search).get("id"));
+  if (!p) return renderNotFound("Không tìm thấy sản phẩm", "Sản phẩm này không tồn tại hoặc đã được gỡ.");
   const per = personaById(p.persona), r = p.review && reviewById(p.review), d = off(p);
   renderChrome(per.id);
   document.title = `So giá ${p.name} — Vun Vén`;
@@ -416,7 +434,7 @@ function initProduct() {
       <div class="grid g4">${related.slice(0, 4).map(productCard).join("")}</div>
     </section>
   </div>
-  <div class="sticky-buy"><b>${fmt(p.price)}</b><a class="btn dark" href="${esc(p.link[p.bestShop])}" ${EXT}>Rẻ nhất ở ${SHOPS[p.bestShop].name}</a></div>`;
+  <div class="sticky-buy"><b>${fmt(p.price)}</b>${bestShopAction(p, "btn dark", `Rẻ nhất ở ${SHOPS[p.bestShop].name}`)}</div>`;
 }
 
 /* ---------- khởi động theo trang ---------- */
