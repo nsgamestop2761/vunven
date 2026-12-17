@@ -101,7 +101,7 @@ function productCard(p) {
 function compareTable(p) {
   return `
   <div class="cmp-table">
-    <div class="cmp-h"><b>${ICON.scale} ${p.offers.length > 1 ? `So giá ${p.offers.length} sàn` : "Giá hiện tại"}</b><span>${p.live ? "Tự cập nhật" : "Cập nhật"} ${UPDATED_AT}</span></div>
+    <div class="cmp-h"><b>${ICON.scale} ${p.offers.length > 1 ? `So giá ${p.offers.length} sàn` : "Giá hiện tại"}</b><span>${p.live ? `Tự cập nhật ${UPDATED_AT}` : `Giá nhập tay ${PRICE_UPDATED}`}</span></div>
     ${p.offers.map(([k, v], i) => `
     <a class="cmp-row ${i === 0 ? "best" : ""}" href="${esc(p.link[k])}" ${EXT}>
       <span class="sn">${SHOPS[k].name}${i === 0 && p.offers.length > 1 ? `<em>Rẻ nhất</em>` : ""}${p.notes && p.notes[k] ? `<small>${esc(p.notes[k])}</small>` : ""}</span>
@@ -154,7 +154,7 @@ function renderChrome(active) {
       <div class="fcols">
         <div><a href="./" class="logo"><span class="mark">${ICON.leaf}</span>Vun Vén</a><p class="about">Mua ít mà chất. Vun Vén chọn giúp bạn món thật sự cần cho từng giai đoạn, so giá ở 3 sàn và nói thật cả khi không nên mua.</p></div>
         <div><h4>Mua theo nhu cầu</h4><ul>${PERSONAS.slice(0, 5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
-        <div><h4>&nbsp;</h4><ul>${PERSONAS.slice(5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
+        <div><h4 aria-hidden="true">&nbsp;</h4><ul>${PERSONAS.slice(5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
         <div><h4>Vun Vén</h4><ul><li><a href="./#review">Bài review</a></li><li><a href="./#cach-chon">Cách tụi mình chọn đồ</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li><li><a href="#nl">Nhận báo giá tốt</a></li></ul></div>
       </div>
       <div class="disclose">
@@ -333,7 +333,7 @@ function initReview() {
         <span class="kicker">Review chi tiết</span>
         <h2 class="t">${esc(r.title)}</h2>
         <div class="byline"><span>Bởi <b style="color:var(--ink)">${esc(r.author)}</b></span><span>${r.date}</span><span>${r.readTime} phút đọc</span></div>
-        <div class="sample-note">Đây là <b>bài review mẫu</b>. Hãy thay bằng trải nghiệm thật của bạn trong file <code>assets/data.js</code> trước khi đăng.</div>
+        <div class="sample-note">Đây là <b>bài viết minh hoạ</b>, chưa phải trải nghiệm dùng thật. Điểm số và nhận xét chỉ để tham khảo.</div>
         <div class="tldr"><h3>Tóm lại</h3><p>${esc(r.summary)}</p></div>
         <div class="pc">
           <div class="pros"><h4>Điểm cộng</h4><ul>${r.pros.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
