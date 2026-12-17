@@ -41,6 +41,13 @@ PERSONAS.forEach(per => per.products.forEach(p => {
   p.offers = offers;
   if (offers.length) { p.price = offers[0][1]; p.bestShop = offers[0][0]; p.maxPrice = offers[offers.length - 1][1]; }
 }));
+/* Bật/tắt phần chưa có dữ liệu thật. Đổi thành true để hiện lại.
+   - samples: sản phẩm chưa có link sàn thật (giá, sao, giá gốc là số mẫu)
+   - reviews: 3 bài review minh hoạ
+   - newsletter: ô đăng ký email (chưa nối dịch vụ lưu email) */
+const SHOW = { samples: false, reviews: false, newsletter: false };
+const isReal = p => Object.values(p.link || {}).some(u => /^https?:\/\//i.test(u));
+if (!SHOW.samples) PERSONAS.forEach(per => { per.products = per.products.filter(isReal); });
 const ALL = PERSONAS.flatMap(per => per.products.map(p => ({ ...p, persona: per.id })));
 const productById = id => ALL.find(p => p.id === id);
 const personaById = id => PERSONAS.find(p => p.id === id);
@@ -83,7 +90,7 @@ function productCard(p) {
     <a class="pimg" href="${mainHref(p)}" ${isExternal(p) ? EXT : ""}>
       <img src="${imgSrc(p.img)}" alt="${esc(p.name)}" loading="lazy" width="640" height="640">
       ${p.badge ? `<span class="pbadge ${p.badge === "Bán chạy" ? "" : "alt"}">${esc(p.badge)}</span>` : ""}
-      ${p.review ? `<span class="rv-flag">${ICON.check.replace('class="i"', 'width="14" height="14"')} Có bài review</span>` : ""}
+      ${SHOW.reviews && p.review ? `<span class="rv-flag">${ICON.check.replace('class="i"', 'width="14" height="14"')} Có bài review</span>` : ""}
     </a>
     <button class="heart ${Saved.has(p.id) ? "on" : ""}" data-save="${p.id}" aria-pressed="${Saved.has(p.id)}" aria-label="Lưu ${esc(p.name)}">${ICON.heart}</button>
     <div class="pbody">
@@ -131,31 +138,31 @@ function renderChrome(active) {
       </form>
       <nav class="hdr-act">
         <a href="danh-muc.html?saved=1" aria-label="Đã lưu">${ICON.heart}<span class="lbl">Đã lưu</span><span class="count" data-saved-count></span></a>
-        <a href="#nl" aria-label="Báo giá tốt">${ICON.mail}<span class="lbl">Báo giá tốt</span></a>
+        ${SHOW.newsletter ? `<a href="#nl" aria-label="Báo giá tốt">${ICON.mail}<span class="lbl">Báo giá tốt</span></a>` : ""}
       </nav>
     </div>
     <nav class="navrow"><ul style="max-width:1320px">
       <li><a href="danh-muc.html" class="${active === "all" ? "on" : ""}">Tất cả</a></li>
       ${PERSONAS.map(p => `<li><a href="danh-muc.html?nhom=${p.id}" class="${active === p.id ? "on" : ""}">${esc(p.name)}</a></li>`).join("")}
-      <li><a href="./#review">Review</a></li>
+      ${SHOW.reviews ? `<li><a href="./#review">Review</a></li>` : ""}
     </ul></nav>
   </header>`;
 
   const ftr = document.getElementById("site-footer");
   if (ftr) ftr.innerHTML = `
-  <section class="newsletter" id="nl">
+  ${SHOW.newsletter ? `<section class="newsletter" id="nl">
     <div class="wrap"><div class="nl-box">
       <div><h2>Báo giá tốt, không dụ mua thêm</h2><p>Mỗi thứ Sáu một email: món đáng mua nào đang về giá tốt + một mẹo tiết kiệm. Không spam, huỷ lúc nào cũng được.</p></div>
       <form class="nl-form" id="nlForm"><input type="email" placeholder="Email của bạn" required aria-label="Email"><button>Đăng ký</button></form>
     </div></div>
-  </section>
+  </section>` : ""}
   <footer class="ftr">
     <div class="wrap">
       <div class="fcols">
         <div><a href="./" class="logo"><span class="mark">${ICON.leaf}</span>Vun Vén</a><p class="about">Mua ít mà chất. Vun Vén chọn giúp bạn món thật sự cần cho từng giai đoạn, so giá ở 3 sàn và nói thật cả khi không nên mua.</p></div>
         <div><h4>Mua theo nhu cầu</h4><ul>${PERSONAS.slice(0, 5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
         <div><h4 aria-hidden="true">&nbsp;</h4><ul>${PERSONAS.slice(5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
-        <div><h4>Vun Vén</h4><ul><li><a href="./#review">Bài review</a></li><li><a href="./#cach-chon">Cách tụi mình chọn đồ</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li><li><a href="#nl">Nhận báo giá tốt</a></li></ul></div>
+        <div><h4>Vun Vén</h4><ul>${SHOW.reviews ? `<li><a href="./#review">Bài review</a></li>` : ""}<li><a href="./#cach-chon">Cách tụi mình chọn đồ</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li>${SHOW.newsletter ? `<li><a href="#nl">Nhận báo giá tốt</a></li>` : ""}</ul></div>
       </div>
       <div class="disclose">
         <span>Một số liên kết là link tiếp thị liên kết (affiliate): Vun Vén có thể nhận hoa hồng khi bạn mua, bạn không trả thêm đồng nào. Giá mang tính tham khảo.</span>
@@ -197,14 +204,21 @@ function initHome() {
   draw();
 
   const withOld = ALL.filter(p => p.oldPrice);
-  const avg = Math.round(withOld.reduce((a, p) => a + off(p), 0) / withOld.length);
-  const st = document.getElementById("avgSave"); if (st) st.textContent = avg + "%";
+  const st = document.getElementById("avgSave");
+  if (st) {
+    if (withOld.length) st.textContent = Math.round(withOld.reduce((a, p) => a + off(p), 0) / withOld.length) + "%";
+    else st.closest(".stat").remove();
+  }
 
   const best = [...ALL].filter(p => p.badge === "Bán chạy" || p.sold >= 100000).sort((a, b) => pop(b) - pop(a)).slice(0, 10);
   document.getElementById("bestGrid").innerHTML = best.map(productCard).join("");
 
   const deals = [...ALL].filter(p => p.oldPrice).sort((a, b) => off(b) - off(a)).slice(0, 5);
-  document.getElementById("dealGrid").innerHTML = deals.map(productCard).join("");
+  const dealGrid = document.getElementById("dealGrid");
+  if (deals.length) dealGrid.innerHTML = deals.map(productCard).join("");
+  else dealGrid.closest("section").remove();
+
+  if (!SHOW.reviews) { const rv = document.getElementById("review"); if (rv) rv.remove(); return; }
 
   document.getElementById("posts").innerHTML = REVIEWS.map(r => {
     const p = productById(r.product), per = personaById(p.persona);
@@ -235,7 +249,7 @@ function initListing() {
     <div class="fgroup"><h3>Giá</h3>${PRICES.map(([v, l]) => `<label><input type="radio" name="price" value="${v}" ${v === "all" ? "checked" : ""}> ${l}</label>`).join("")}</div>
     <div class="fgroup"><h3>Sàn</h3>${Object.entries(SHOPS).map(([k, s]) => `<label><input type="checkbox" name="shop" value="${k}"> ${s.name}</label>`).join("")}</div>
     <div class="fgroup"><h3>Tuỳ chọn</h3>
-      <label><input type="checkbox" name="sale"> Đang giảm giá</label>
+      ${ALL.some(p => p.oldPrice) ? `<label><input type="checkbox" name="sale"> Đang giảm giá</label>` : ""}
       <label><input type="checkbox" name="ship"> Freeship</label>
       <label><input type="checkbox" name="top"> Được tin dùng (4,7★ hoặc bán trên 50k)</label>
     </div>`;
@@ -250,7 +264,7 @@ function initListing() {
     head.innerHTML = `${per && !st.q && !st.saved ? `<img src="${imgSrc(per.img)}" alt="">` : ""}
       <div style="flex:1"><h1>${esc(title)}</h1><p>${esc(desc)}</p>${per && !st.q && !st.saved ? `<div class="chips">${per.needs.map(n => `<span class="chip">${esc(n)}</span>`).join("")}</div>` : ""}</div>
       ${per && !st.q && !st.saved ? (() => { const ps = per.products, need = ps.slice(0, 2).reduce((a, x) => a + x.price, 0), all = ps.reduce((a, x) => a + x.price, 0), saved = ps.reduce((a, x) => a + (x.oldPrice ? x.oldPrice - x.price : 0), 0);
-        return `<div class="budget"><small>Ngân sách gợi ý</small><div><b>${fmt(need)}</b><span>2 món cần nhất</span></div><div><b>${fmt(all)}</b><span>đủ cả bộ 5 món</span></div>${saved ? `<em>Đang rẻ hơn giá gốc ${mfmt(saved)}</em>` : ""}</div>`; })() : ""}`;
+        return `<div class="budget"><small>Ngân sách gợi ý</small><div><b>${fmt(need)}</b><span>2 món cần nhất</span></div><div><b>${fmt(all)}</b><span>đủ cả bộ ${ps.length} món</span></div>${saved ? `<em>Đang rẻ hơn giá gốc ${mfmt(saved)}</em>` : ""}</div>`; })() : ""}`;
     const sk = document.getElementById("skipBox");
     sk.innerHTML = per && !st.q && !st.saved ? `<h3>Đừng phí tiền vào…</h3><ul>${per.skip.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
     sk.style.display = sk.innerHTML ? "" : "none";
@@ -290,6 +304,7 @@ function initListing() {
    ========================================================= */
 function initReview() {
   const r = reviewById(new URLSearchParams(location.search).get("id")) || REVIEWS[0];
+  if (!SHOW.reviews || !productById(r.product)) { location.replace(productById(r.product) ? `san-pham.html?id=${r.product}` : "./"); return; }
   const p = productById(r.product), per = personaById(p.persona);
   renderChrome(per.id);
   document.title = `${r.title} — Vun Vén`;
@@ -372,8 +387,10 @@ function initReview() {
    TRANG SẢN PHẨM + SO GIÁ (mọi sản phẩm)
    ========================================================= */
 function initProduct() {
-  const p = productById(new URLSearchParams(location.search).get("id")) || ALL[0];
-  const per = personaById(p.persona), r = p.review && reviewById(p.review), d = off(p);
+  const id = new URLSearchParams(location.search).get("id");
+  const p = productById(id) || (id ? null : ALL[0]);
+  if (!p) { location.replace("danh-muc.html"); return; }
+  const per = personaById(p.persona), r = SHOW.reviews && p.review && reviewById(p.review), d = off(p);
   renderChrome(per.id);
   document.title = `So giá ${p.name} — Vun Vén`;
   const related = ALL.filter(x => x.persona === per.id && x.id !== p.id);
