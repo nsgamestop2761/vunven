@@ -3,7 +3,7 @@
   --bg:#FFFCEB; --paper:#FFF8D6; --paper-2:#FFF1B8; --ink:#2B2200; --muted:#6B5E20; --soft:#6B5E20; --line:#F3EAC2;
   --rose:#8A5A00; --rose-dark:#6B4500; --rose-soft:#FFF1B8; --blush:#FFE45C;
   --champ:#FFC400; --champ-soft:#FFF3C4; --champ-ink:#8A5A00; --red:#A3261B; --red-soft:#FDE4E1;
-  --y500:#FFE45C; --y200:#FFF1B8; --y100:#FFF8D6; --mint:#DDF5E8; --mint-ink:#123D28; --pink:#FFE7EE; --pink-ink:#5E1830;
+  --y500:#FFE45C; --y200:#FFF1B8; --y100:#FFF8D6; --mint:#DDF5E8; --mint-ink:#123D28;
   --radius:18px; --font:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
   --serif:"Playfair Display",Georgia,serif; --shadow:0 6px 18px rgba(180,140,0,.14);
 }
@@ -25,7 +25,7 @@ svg.i{width:20px;height:20px;flex:none}
 .hdr{background:#fff;position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--line)}
 .hdr-main{display:flex;align-items:center;gap:18px;height:72px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;letter-spacing:-.02em;white-space:nowrap;color:var(--ink)}
-.logo .mark{width:36px;height:36px;border-radius:11px;background:var(--rose);display:grid;place-items:center;flex:none}
+.logo .mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--y500),var(--champ));display:grid;place-items:center;flex:none}
 .logo .mark svg{width:22px;height:22px}
 .cat-btn{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:9px 14px;border-radius:12px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
 .cat-btn:hover{border-color:var(--rose);color:var(--rose)}
@@ -454,15 +454,15 @@ td:last-child{color:var(--ink);font-weight:500}
 
 /* ---------- hoàn tiền (block 2 trang chủ) ---------- */
 .cashback-sec{padding:28px 0 8px}
-.cashback-card{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:22px}
+.cashback-card{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;background:linear-gradient(135deg,var(--y100),var(--y200));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:22px}
 .cashback-card .cb-main{flex:1;min-width:240px}
 .cashback-card .cb-row{display:flex;align-items:center;gap:10px}
 .cashback-card h2{font-size:22px;font-weight:800;margin:0}
-.cb-tag{font-size:14px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--pink);color:var(--pink-ink)}
+.cb-tag{font-size:14px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--y500);color:var(--rose-dark)}
 .cb-offer{display:flex;align-items:baseline;gap:10px;margin-top:6px}
 .cb-offer .big{font-size:56px;font-weight:800;line-height:1;letter-spacing:-1px}
 .cb-offer span:last-child{font-size:18px;font-weight:700;line-height:1.25}
-.cb-note{display:inline-block;background:var(--y100);border-radius:14px;padding:10px 14px;font-size:16px;font-weight:600;margin:10px 0 0}
+.cb-note{display:inline-block;background:#fff;border-radius:14px;padding:10px 14px;font-size:16px;font-weight:600;margin:10px 0 0}
 .cb-cta{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border-radius:18px;background:var(--ink);color:var(--y500);font-size:18px;font-weight:700}
 .cb-cta:hover{transform:translateY(-1px)}
 @media (max-width:720px){.cashback-card{padding:18px}.cb-offer .big{font-size:48px}.cb-cta{width:100%}}
