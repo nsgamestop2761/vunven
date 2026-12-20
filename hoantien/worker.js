@@ -9,40 +9,40 @@ const HTML = `<!doctype html>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth}
 body{margin:0;font-family:"Be Vietnam Pro",system-ui,sans-serif;background:#FFFCEB;color:#2B2200;font-size:13px;line-height:1.45}
 .wrap{max-width:480px;margin:0 auto;padding:0 14px 92px}
-header{display:flex;align-items:center;justify-content:space-between;padding:14px 2px 10px;position:sticky;top:0;background:#FFFCEB;z-index:5}
-.logo{font-weight:900;font-size:19px}.logo span{color:#D98E00}
-.wallet-pill{background:#2B2200;color:#FFE45C;border-radius:999px;padding:7px 11px;font-size:11px;font-weight:800}
-.hero{background:#FFE45C;border-radius:22px;padding:20px 18px 18px}
-.hero small{font-weight:800;font-size:11px;letter-spacing:.04em;text-transform:uppercase}
-.hero h1{margin:4px 0 2px;font-size:26px;line-height:1.15;font-weight:900}
-.hero p{margin:6px 0 0;font-size:12.5px;font-weight:600}
-.box{background:#fff;border-radius:20px;padding:14px;margin-top:12px;box-shadow:0 8px 24px rgba(150,105,0,.12)}
+header{display:flex;align-items:center;justify-content:space-between;padding:10px 2px 8px;position:sticky;top:0;background:#FFFCEB;z-index:5}
+.logo{font-weight:900;font-size:17px}.logo span{color:#D98E00}
+.wallet-pill{background:#fff;border:1px solid #F3EAC2;color:#2B2200;border-radius:999px;padding:6px 10px;font-size:11px;font-weight:800}
+.hero{background:#FFE45C;border-radius:16px;padding:14px}
+.hero small{font-weight:800;font-size:10.5px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{margin:3px 0 2px;font-size:20px;line-height:1.25;font-weight:900}
+.hero p{margin:5px 0 0;font-size:12px;font-weight:600}
+.box{background:#fff;border:1px solid #F3EAC2;border-radius:16px;padding:12px;margin-top:10px}
 label{font-size:12px;font-weight:800}
 .paste{display:flex;gap:8px;margin-top:8px}
-input{flex:1;min-width:0;padding:12px;border:1.5px solid #F3EAC2;border-radius:13px;font-size:13px;font-family:inherit;background:#FFFDF4}
+input{flex:1;min-width:0;padding:11px 14px;border:1.5px solid #F3EAC2;border-radius:999px;font-size:13px;font-family:inherit;background:#FFFDF4}
 input:focus{outline:none;border-color:#2B2200;background:#fff}
-button{border:0;border-radius:13px;background:#2B2200;color:#FFE45C;font-weight:800;font-size:13px;font-family:inherit;cursor:pointer;padding:12px 14px}
+button{border:0;border-radius:999px;background:#2B2200;color:#FFE45C;font-weight:800;font-size:13px;font-family:inherit;cursor:pointer;padding:11px 16px;min-height:44px}
 button:active{transform:scale(.98)}button:disabled{opacity:.55}
 .detect{font-size:11px;color:#7A6414;margin-top:7px;min-height:16px;font-weight:600}
 .msg{margin-top:8px;font-size:12px;display:none}.msg.err{display:block;color:#B42318}.msg.ok{display:block;color:#7A5200;font-weight:700}
 .result{display:none;margin-top:10px;background:#FFF3BF;border-radius:13px;padding:11px;word-break:break-all;font-size:12px}
 .result a{color:#7A5200;font-weight:700}.copy{width:100%;margin-top:9px;background:#FFE45C;color:#2B2200}
-h2{font-size:15px;font-weight:900;margin:22px 2px 9px}.sub{font-size:11.5px;color:#7A6414;margin:-4px 2px 9px}
+h2{font-size:15px;font-weight:900;margin:18px 2px 8px}.sub{font-size:11.5px;color:#7A6414;margin:-4px 2px 9px}
 .brands{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.brand{background:#fff;border:1px solid #F3EAC2;border-radius:16px;padding:11px 4px 9px;text-align:center;font-size:11px;font-weight:800;color:#2B2200;width:100%}
-.brand img{width:34px;height:34px;object-fit:contain;display:block;margin:0 auto 6px;border-radius:9px}
-.brand small{display:block;color:#7A6414;font-size:10px;font-weight:700;margin-top:2px}
+.brand{background:#fff;border:1px solid #F3EAC2;border-radius:12px;padding:10px 3px 8px;min-height:0;text-align:center;font-size:11px;font-weight:800;color:#2B2200;width:100%}
+.brand img{width:32px;height:32px;object-fit:contain;display:block;margin:0 auto 6px;border-radius:9px}
+.brand small{display:block;color:#8A5A00;font-size:10px;font-weight:700;margin-top:2px}
 .chips{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;background:#fff;border:1px solid #F3EAC2;color:#2B2200;padding:8px 12px;border-radius:999px;font-size:12px}
+.chip{flex:0 0 auto;background:#fff;border:1px solid #F3EAC2;color:#2B2200;padding:7px 11px;border-radius:999px;font-size:12px;min-height:36px}
 .chip.on{background:#FFE45C;border-color:#FFE45C}
 .deals{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.deal{background:#fff;border:1px solid #F3EAC2;border-radius:16px;overflow:hidden}
-.deal img{width:100%;height:96px;object-fit:cover;display:block;background:#FFF1B8}
-.deal-body{padding:10px}.deal-body b{display:block;font-size:13px;color:#9A6400;line-height:1.3}
+.deal{background:#fff;border:1px solid #F3EAC2;border-radius:12px;overflow:hidden}
+.deal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#FFF1B8}
+.deal-body{padding:9px}.deal-body b{display:block;font-size:13px;color:#9A6400;line-height:1.3}
 .deal-body span{display:block;font-size:11.5px;font-weight:700;margin-top:3px;line-height:1.35}
 .deal-body small{display:block;font-size:10.5px;color:#7A6414;margin:3px 0 9px;line-height:1.35}
-.deal-btn{width:100%;padding:9px 6px;font-size:11.5px;background:#FFE45C;color:#2B2200}
-.card{background:#fff;border:1px solid #F3EAC2;border-radius:16px;padding:13px 14px}
+.deal-btn{width:100%;padding:8px 6px;font-size:12px;background:#FFE45C;color:#2B2200;min-height:38px}
+.card{background:#fff;border:1px solid #F3EAC2;border-radius:12px;padding:12px}
 .empty{font-size:12px;color:#7A6414}
 .hist{padding:10px 0;border-bottom:1px solid #F7EBC0}.hist:last-child{border:0;padding-bottom:0}.hist:first-child{padding-top:0}
 .hist b{font-size:12px}.hist a{display:block;color:#7A5200;font-size:11px;word-break:break-all;margin-top:2px}.hist small{color:#7A6414;font-size:10.5px}
@@ -53,80 +53,80 @@ h2{font-size:15px;font-weight:900;margin:22px 2px 9px}.sub{font-size:11.5px;colo
 .wallet b{font-size:18px}.wallet small{display:block;color:#7A6414;font-size:11px;margin-top:2px}
 .withdraw{background:#FFE45C;color:#2B2200;white-space:nowrap}
 .steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
-.step{background:#fff;border:1px solid #F3EAC2;border-radius:16px;padding:12px 8px;text-align:center}
-.step i{display:inline-flex;width:30px;height:30px;border-radius:10px;background:#FFE45C;font-style:normal;font-weight:900;align-items:center;justify-content:center}
+.step{background:#fff;border:1px solid #F3EAC2;border-radius:12px;padding:10px 6px;text-align:center}
+.step i{display:inline-flex;width:26px;height:26px;border-radius:999px;background:#FFE45C;font-style:normal;font-weight:900;align-items:center;justify-content:center}
 .step b{display:block;margin:7px 0 2px;font-size:12px}.step span{font-size:10.5px;color:#7A6414;display:block;line-height:1.4}
 footer{margin-top:24px;text-align:center;font-size:11px;color:#7A6414;line-height:1.8}
 footer a{color:#9A6400;font-weight:800;text-decoration:none}
 nav{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(480px,100%);background:#fff;border-top:1px solid #F3EAC2;display:grid;grid-template-columns:repeat(4,1fr);padding:8px 6px calc(8px + env(safe-area-inset-bottom));z-index:10}
 nav a{text-align:center;text-decoration:none;color:#7A6414;font-size:10.5px;font-weight:800}nav a b{display:block;font-size:16px;line-height:1.2;color:#2B2200}
 .sheet{display:none;position:fixed;inset:0;background:rgba(36,27,0,.45);z-index:20;align-items:flex-end;justify-content:center}
-.sheet.open{display:flex}.sheet-box{background:#fff;width:min(480px,100%);border-radius:22px 22px 0 0;padding:18px 16px 26px}
+.sheet.open{display:flex}.sheet-box{background:#fff;width:min(480px,100%);border-radius:16px 16px 0 0;padding:18px 16px 26px}
 .sheet-box h3{margin:0 0 6px;font-size:16px}.sheet-box p{font-size:12.5px;color:#7A6414;margin:0 0 14px}.sheet-box button{width:100%}
 </style></head><body><main class="wrap" id="top">
 <header><div class="logo">Vun <span>Vén</span></div><div class="wallet-pill" id="walletPill">Ví: 0đ</div></header>
-<section class="hero"><small>Hoàn tiền mua sắm</small><h1>Hoàn 45%<br>hoa hồng sàn</h1><p>Không phải 45% giá đơn. Giá mua không đổi.</p></section>
+<section class="hero"><small>Hoàn tiền · 27 thương hiệu</small><h1>Mua qua Vun Vén, nhận hoàn tiền.</h1><p>Hoàn 45% hoa hồng sàn. Giá mua không đổi.</p></section>
 <section class="box" id="tao-link"><label for="link">Dán link sản phẩm</label>
-<div class="paste"><input id="link" inputmode="url" autocomplete="off" placeholder="Dán link sản phẩm bất kỳ thương hiệu nào..."><button id="go">Tạo link</button></div>
+<div class="paste"><input id="link" inputmode="url" autocomplete="off" placeholder="Dán link Shopee, Lazada, TikTok…"><button id="go">Tạo link</button></div>
 <div class="detect" id="detect">Nhận link sản phẩm và link chia sẻ.</div>
 <div class="msg" id="msg" role="status"></div>
 <div class="result" id="result"><a id="out" target="_blank" rel="noopener sponsored"></a><button class="copy" id="copy">Sao chép link</button></div></section>
 
-<h2>Sàn hoàn tiền</h2>
+<h2>Sàn nổi bật</h2>
 <section class="brands">
-<div class="brand"><img src="https://www.google.com/s2/favicons?domain=shopee.vn&sz=128" alt="">Shopee<small>Hoàn tới 10,8%</small></div>
-<div class="brand"><img src="https://www.google.com/s2/favicons?domain=lazada.vn&sz=128" alt="">Lazada<small>Hoàn tới 11,9%</small></div>
-<div class="brand"><img src="https://www.google.com/s2/favicons?domain=tiktok.com&sz=128" alt="">TikTok Shop<small>Hoàn tới 20,8%</small></div>
-<div class="brand"><img src="https://www.google.com/s2/favicons?domain=tiki.vn&sz=128" alt="">Tiki<small>Hoàn tới 37.800đ</small></div>
+<button class="brand brand-link" data-url="https://shopee.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=shopee.vn&sz=128" alt="">Shopee<small>Hoàn tới 10,8%</small></button>
+<button class="brand brand-link" data-url="https://www.lazada.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=lazada.vn&sz=128" alt="">Lazada<small>Hoàn tới 11,9%</small></button>
+<button class="brand brand-link" data-url="https://www.tiktok.com/shop"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=tiktok.com&sz=128" alt="">TikTok Shop<small>Hoàn tới 20,8%</small></button>
+<button class="brand brand-link" data-url="https://tiki.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=tiki.vn&sz=128" alt="">Tiki<small>Hoàn tới 37.800đ</small></button>
 </section>
 
 
 <h2>Mua sắm · Mẹ bé · Nhà cửa</h2>
 <section class="brands">
-<button class="brand brand-link" data-url="https://vinamilk.com.vn/"><img src="https://www.google.com/s2/favicons?domain=vinamilk.com.vn&sz=128" alt="" loading="lazy">Vinamilk<small>Hoàn tới 2,2%</small></button>
-<button class="brand brand-link" data-url="https://pharmacity.vn/"><img src="https://www.google.com/s2/favicons?domain=pharmacity.vn&sz=128" alt="" loading="lazy">Pharmacity<small>Hoàn tới 5%</small></button>
-<button class="brand brand-link" data-url="https://kingfoodmart.com/"><img src="https://www.google.com/s2/favicons?domain=kingfoodmart.com&sz=128" alt="" loading="lazy">Kingfoodmart<small>Hoàn tới 2,2%</small></button>
-<button class="brand brand-link" data-url="https://kidsplaza.vn/"><img src="https://www.google.com/s2/favicons?domain=kidsplaza.vn&sz=128" alt="" loading="lazy">Kids Plaza<small>Hoàn tới 3,2%</small></button>
-<button class="brand brand-link" data-url="https://concung.com/"><img src="https://www.google.com/s2/favicons?domain=concung.com&sz=128" alt="" loading="lazy">Con Cưng<small>Hoàn tới 2,5%</small></button>
-<button class="brand brand-link" data-url="https://mykingdom.com.vn/"><img src="https://www.google.com/s2/favicons?domain=mykingdom.com.vn&sz=128" alt="" loading="lazy">Mykingdom<small>Hoàn tới 2,2%</small></button>
-<button class="brand brand-link" data-url="https://minhlong.com/"><img src="https://www.google.com/s2/favicons?domain=minhlong.com&sz=128" alt="" loading="lazy">Minh Long<small>Hoàn tới 3,8%</small></button>
-<button class="brand brand-link" data-url="https://nxbkimdong.com.vn/"><img src="https://www.google.com/s2/favicons?domain=nxbkimdong.com.vn&sz=128" alt="" loading="lazy">NXB Kim Đồng<small>Hoàn tới 1,9%</small></button>
-<button class="brand brand-link" data-url="https://lug.vn/"><img src="https://www.google.com/s2/favicons?domain=lug.vn&sz=128" alt="" loading="lazy">Lug<small>Hoàn tới 4,7%</small></button>
-<button class="brand brand-link" data-url="https://kcoffee.vn/"><img src="https://www.google.com/s2/favicons?domain=kcoffee.vn&sz=128" alt="" loading="lazy">K Coffee<small>Hoàn tới 6,3%</small></button>
-<button class="brand brand-link" data-url="https://nfcshop.com.vn/"><img src="https://www.google.com/s2/favicons?domain=nfcshop.com.vn&sz=128" alt="" loading="lazy">Nature Foods<small>Hoàn tới 4,7%</small></button>
-<button class="brand brand-link" data-url="https://www.adidas.com.vn/"><img src="https://www.google.com/s2/favicons?domain=adidas.com.vn&sz=128" alt="" loading="lazy">Adidas<small>Hoàn tới 1,9%</small></button>
+<button class="brand brand-link" data-url="https://vinamilk.com.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=vinamilk.com.vn&sz=128" alt="" loading="lazy">Vinamilk<small>Hoàn tới 2,2%</small></button>
+<button class="brand brand-link" data-url="https://pharmacity.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=pharmacity.vn&sz=128" alt="" loading="lazy">Pharmacity<small>Hoàn tới 5%</small></button>
+<button class="brand brand-link" data-url="https://kingfoodmart.com/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=kingfoodmart.com&sz=128" alt="" loading="lazy">Kingfoodmart<small>Hoàn tới 2,2%</small></button>
+<button class="brand brand-link" data-url="https://kidsplaza.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=kidsplaza.vn&sz=128" alt="" loading="lazy">Kids Plaza<small>Hoàn tới 3,2%</small></button>
+<button class="brand brand-link" data-url="https://concung.com/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=concung.com&sz=128" alt="" loading="lazy">Con Cưng<small>Hoàn tới 2,5%</small></button>
+<button class="brand brand-link" data-url="https://mykingdom.com.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=mykingdom.com.vn&sz=128" alt="" loading="lazy">Mykingdom<small>Hoàn tới 2,2%</small></button>
+<button class="brand brand-link" data-url="https://minhlong.com/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=minhlong.com&sz=128" alt="" loading="lazy">Minh Long<small>Hoàn tới 3,8%</small></button>
+<button class="brand brand-link" data-url="https://nxbkimdong.com.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=nxbkimdong.com.vn&sz=128" alt="" loading="lazy">NXB Kim Đồng<small>Hoàn tới 1,9%</small></button>
+<button class="brand brand-link" data-url="https://lug.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=lug.vn&sz=128" alt="" loading="lazy">Lug<small>Hoàn tới 4,7%</small></button>
+<button class="brand brand-link" data-url="https://kcoffee.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=kcoffee.vn&sz=128" alt="" loading="lazy">K Coffee<small>Hoàn tới 6,3%</small></button>
+<button class="brand brand-link" data-url="https://nfcshop.com.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=nfcshop.com.vn&sz=128" alt="" loading="lazy">Nature Foods<small>Hoàn tới 4,7%</small></button>
+<button class="brand brand-link" data-url="https://www.adidas.com.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=adidas.com.vn&sz=128" alt="" loading="lazy">Adidas<small>Hoàn tới 1,9%</small></button>
 </section>
 
 <h2>Điện tử</h2>
 <section class="brands">
-<button class="brand brand-link" data-url="https://cellphones.com.vn/"><img src="https://www.google.com/s2/favicons?domain=cellphones.com.vn&sz=128" alt="" loading="lazy">CellphoneS<small>Hoàn tới 2,7%</small></button>
-<button class="brand brand-link" data-url="https://dienthoaivui.com.vn/"><img src="https://www.google.com/s2/favicons?domain=dienthoaivui.com.vn&sz=128" alt="" loading="lazy">Điện Thoại Vui<small>Hoàn tới 0,7%</small></button>
-<button class="brand brand-link" data-url="https://shop.fpt.vn/"><img src="https://www.google.com/s2/favicons?domain=shop.fpt.vn&sz=128" alt="" loading="lazy">FPT<small>Hoàn tới 157.500đ</small></button>
-<button class="brand brand-link" data-url="https://ben.com.vn/"><img src="https://www.google.com/s2/favicons?domain=ben.com.vn&sz=128" alt="" loading="lazy">Bền Computer<small>Hoàn tới 7,9%</small></button>
-<button class="brand brand-link" data-url="https://nexhubshop.vn/"><img src="https://www.google.com/s2/favicons?domain=nexhubshop.vn&sz=128" alt="" loading="lazy">Nexhub<small>Hoàn tới 3,8%</small></button>
+<button class="brand brand-link" data-url="https://cellphones.com.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=cellphones.com.vn&sz=128" alt="" loading="lazy">CellphoneS<small>Hoàn tới 2,7%</small></button>
+<button class="brand brand-link" data-url="https://dienthoaivui.com.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=dienthoaivui.com.vn&sz=128" alt="" loading="lazy">Điện Thoại Vui<small>Hoàn tới 0,7%</small></button>
+<button class="brand brand-link" data-url="https://shop.fpt.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=shop.fpt.vn&sz=128" alt="" loading="lazy">FPT<small>Hoàn tới 157.500đ</small></button>
+<button class="brand brand-link" data-url="https://ben.com.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=ben.com.vn&sz=128" alt="" loading="lazy">Bền Computer<small>Hoàn tới 7,9%</small></button>
+<button class="brand brand-link" data-url="https://nexhubshop.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=nexhubshop.vn&sz=128" alt="" loading="lazy">Nexhub<small>Hoàn tới 3,8%</small></button>
 </section>
 
 <h2>Du lịch · Vé</h2>
 <section class="brands">
-<button class="brand brand-link" data-url="https://traveloka.com/"><img src="https://www.google.com/s2/favicons?domain=traveloka.com&sz=128" alt="" loading="lazy">Traveloka<small>Hoàn tới 1,4%</small></button>
-<button class="brand brand-link" data-url="https://vn.trip.com/"><img src="https://www.google.com/s2/favicons?domain=vn.trip.com&sz=128" alt="" loading="lazy">Trip.com<small>Hoàn tới 2,5%</small></button>
-<button class="brand brand-link" data-url="https://klook.com/"><img src="https://www.google.com/s2/favicons?domain=klook.com&sz=128" alt="" loading="lazy">Klook<small>Hoàn tới 1,6%</small></button>
-<button class="brand brand-link" data-url="https://vexere.com/"><img src="https://www.google.com/s2/favicons?domain=vexere.com&sz=128" alt="" loading="lazy">Vexere<small>Hoàn tới 1,5%</small></button>
-<button class="brand brand-link" data-url="https://gotadi.com/"><img src="https://www.google.com/s2/favicons?domain=gotadi.com&sz=128" alt="" loading="lazy">Gotadi<small>Hoàn tới 1,6%</small></button>
-<button class="brand brand-link" data-url="https://atadi.vn/"><img src="https://www.google.com/s2/favicons?domain=atadi.vn&sz=128" alt="" loading="lazy">Atadi<small>Hoàn tới 2%</small></button>
+<button class="brand brand-link" data-url="https://traveloka.com/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=traveloka.com&sz=128" alt="" loading="lazy">Traveloka<small>Hoàn tới 1,4%</small></button>
+<button class="brand brand-link" data-url="https://vn.trip.com/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=vn.trip.com&sz=128" alt="" loading="lazy">Trip.com<small>Hoàn tới 2,5%</small></button>
+<button class="brand brand-link" data-url="https://klook.com/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=klook.com&sz=128" alt="" loading="lazy">Klook<small>Hoàn tới 1,6%</small></button>
+<button class="brand brand-link" data-url="https://vexere.com/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=vexere.com&sz=128" alt="" loading="lazy">Vexere<small>Hoàn tới 1,5%</small></button>
+<button class="brand brand-link" data-url="https://gotadi.com/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=gotadi.com&sz=128" alt="" loading="lazy">Gotadi<small>Hoàn tới 1,6%</small></button>
+<button class="brand brand-link" data-url="https://atadi.vn/"><img onerror="this.style.display='none'" src="https://www.google.com/s2/favicons?domain=atadi.vn&sz=128" alt="" loading="lazy">Atadi<small>Hoàn tới 2%</small></button>
 </section>
 
 <h2>Danh mục</h2>
 <div class="chips" id="chips"><button class="chip on">Tất cả</button><button class="chip">Mẹ bé</button><button class="chip">Nhà cửa</button><button class="chip">Điện thoại</button><button class="chip">Siêu thị</button></div>
 
-<h2 id="deal">Deal đang có</h2><p class="sub">Mua qua nút để ghi nhận hoàn tiền.</p>
+<h2 id="deal">Deal hôm nay</h2>
 <section class="deals">
-<div class="deal"><img src="https://cf.shopee.vn/file/eff13e9c9993ae3aa444596f1bd76e40" alt="" loading="lazy"><div class="deal-body"><b>Giảm 10.000đ</b><span>Maboo1212 · Siêu thị mẹ bé</span><small>Đơn từ 179.000đ · tới 31/12/2026</small><button class="deal-btn" data-url="https://shopee.vn/search?promotionId=1563470374014976&amp;signature=70c895414bebbbc6570776f7be6f03d2641c07837d5501bfbde2c89f22080e26&amp;voucherCode=12CCG867&amp;ref=sansandeals">Mua qua link hoàn tiền</button></div></div>
-<div class="deal"><img src="https://cf.shopee.vn/file/vn-11134216-81ztc-mq8kt6pjvh8i24" alt="" loading="lazy"><div class="deal-body"><b>Giảm 80.000đ</b><span>PRAPACK VietNam</span><small>Đơn từ 359.000đ · tới 28/02/2027</small><button class="deal-btn" data-url="https://shopee.vn/search?promotionId=1565024120770560&amp;signature=389587c9b4377b2a7667f9a46bec41a958c139aa0b7102ea9a5c6cc8cfb42430&amp;voucherCode=PRAP92033&amp;ref=sansandeals">Mua qua link hoàn tiền</button></div></div>
-<div class="deal"><img src="https://cf.shopee.vn/file/vn-11134216-7r98o-lyn6adszniodb2" alt="" loading="lazy"><div class="deal-body"><b>Giảm 10%, tối đa 15.000đ</b><span>ArsCris · ArsCstore</span><small>Đơn từ 100.000đ · tới 31/12/2026</small><button class="deal-btn" data-url="https://shopee.vn/search?promotionId=1565873609936896&amp;signature=3f3d94c0c22e3ae405f8dda75c4e2a812a43c833c149b478889a82531f00afde&amp;voucherCode=12CHA253&amp;ref=sansandeals">Mua qua link hoàn tiền</button></div></div>
-<div class="deal"><img src="https://cf.shopee.vn/file/6507003cfc0824471d8319c6586e120f" alt="" loading="lazy"><div class="deal-body"><b>Giảm 10%, tối đa 10.000đ</b><span>Shop Liên Tít · Home Decor</span><small>Đơn từ 0đ · tới 01/02/2027</small><button class="deal-btn" data-url="https://shopee.vn/search?promotionId=1547635821154304&amp;signature=5f1ede8b6c00d19980c67cc84ec5e73d4a2641562baa9ac5614673a6343b9574&amp;voucherCode=LIENGSO10&amp;ref=sansandeals">Mua qua link hoàn tiền</button></div></div>
-<div class="deal"><img src="https://cf.shopee.vn/file/vn-11134216-7ra0g-ma99v5ljx4aa81" alt="" loading="lazy"><div class="deal-body"><b>Giảm 700.000đ</b><span>Điện Thoại Giá Kho Store</span><small>Đơn từ 9.000.000đ · tới 21/12/2026</small><button class="deal-btn" data-url="https://shopee.vn/search?promotionId=1570830481526784&amp;signature=50ca2a6e6d336832bb1e87eebac89c5bd7fd395cb4f22372c3a5437b34add0f7&amp;voucherCode=DIENS10&amp;ref=sansandeals">Mua qua link hoàn tiền</button></div></div>
-<div class="deal"><img src="https://cf.shopee.vn/file/vn-11134216-7ra0g-ma99v5ljx4aa81" alt="" loading="lazy"><div class="deal-body"><b>Giảm 15%, tối đa 20.000đ</b><span>Điện Thoại Giá Kho Store</span><small>Đơn từ 100.000đ · tới 12/03/2027</small><button class="deal-btn" data-url="https://shopee.vn/search?promotionId=1570735933657088&amp;signature=41b8027eb20e1a35e06b523ff7e9b2ad0a5591056c9c436521b91e829525944f&amp;voucherCode=DIENDTG&amp;ref=sansandeals">Mua qua link hoàn tiền</button></div></div>
+<div class="deal"><img src="https://cf.shopee.vn/file/eff13e9c9993ae3aa444596f1bd76e40" alt="" loading="lazy"><div class="deal-body"><b>Giảm 10.000đ</b><span>Maboo1212 · Siêu thị mẹ bé</span><small>Đơn từ 179.000đ · tới 31/12/2026</small><button class="deal-btn" data-url="https://shopee.vn/search?promotionId=1563470374014976&amp;signature=70c895414bebbbc6570776f7be6f03d2641c07837d5501bfbde2c89f22080e26&amp;voucherCode=12CCG867&amp;ref=sansandeals">Nhận deal</button></div></div>
+<div class="deal"><img src="https://cf.shopee.vn/file/vn-11134216-81ztc-mq8kt6pjvh8i24" alt="" loading="lazy"><div class="deal-body"><b>Giảm 80.000đ</b><span>PRAPACK VietNam</span><small>Đơn từ 359.000đ · tới 28/02/2027</small><button class="deal-btn" data-url="https://shopee.vn/search?promotionId=1565024120770560&amp;signature=389587c9b4377b2a7667f9a46bec41a958c139aa0b7102ea9a5c6cc8cfb42430&amp;voucherCode=PRAP92033&amp;ref=sansandeals">Nhận deal</button></div></div>
+<div class="deal"><img src="https://cf.shopee.vn/file/vn-11134216-7r98o-lyn6adszniodb2" alt="" loading="lazy"><div class="deal-body"><b>Giảm 10%, tối đa 15.000đ</b><span>ArsCris · ArsCstore</span><small>Đơn từ 100.000đ · tới 31/12/2026</small><button class="deal-btn" data-url="https://shopee.vn/search?promotionId=1565873609936896&amp;signature=3f3d94c0c22e3ae405f8dda75c4e2a812a43c833c149b478889a82531f00afde&amp;voucherCode=12CHA253&amp;ref=sansandeals">Nhận deal</button></div></div>
+<div class="deal"><img src="https://cf.shopee.vn/file/6507003cfc0824471d8319c6586e120f" alt="" loading="lazy"><div class="deal-body"><b>Giảm 10%, tối đa 10.000đ</b><span>Shop Liên Tít · Home Decor</span><small>Đơn từ 0đ · tới 01/02/2027</small><button class="deal-btn" data-url="https://shopee.vn/search?promotionId=1547635821154304&amp;signature=5f1ede8b6c00d19980c67cc84ec5e73d4a2641562baa9ac5614673a6343b9574&amp;voucherCode=LIENGSO10&amp;ref=sansandeals">Nhận deal</button></div></div>
+<div class="deal"><img src="https://cf.shopee.vn/file/vn-11134216-7ra0g-ma99v5ljx4aa81" alt="" loading="lazy"><div class="deal-body"><b>Giảm 700.000đ</b><span>Điện Thoại Giá Kho Store</span><small>Đơn từ 9.000.000đ · tới 21/12/2026</small><button class="deal-btn" data-url="https://shopee.vn/search?promotionId=1570830481526784&amp;signature=50ca2a6e6d336832bb1e87eebac89c5bd7fd395cb4f22372c3a5437b34add0f7&amp;voucherCode=DIENS10&amp;ref=sansandeals">Nhận deal</button></div></div>
+<div class="deal"><img src="https://cf.shopee.vn/file/vn-11134216-7ra0g-ma99v5ljx4aa81" alt="" loading="lazy"><div class="deal-body"><b>Giảm 15%, tối đa 20.000đ</b><span>Điện Thoại Giá Kho Store</span><small>Đơn từ 100.000đ · tới 12/03/2027</small><button class="deal-btn" data-url="https://shopee.vn/search?promotionId=1570735933657088&amp;signature=41b8027eb20e1a35e06b523ff7e9b2ad0a5591056c9c436521b91e829525944f&amp;voucherCode=DIENDTG&amp;ref=sansandeals">Nhận deal</button></div></div>
 </section>
 
 <h2>Cách nhận hoàn</h2>

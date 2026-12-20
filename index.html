@@ -5,134 +5,104 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261220b">
-<link rel="icon" href="assets/favicon.svg?v=20261220b" type="image/svg+xml">
-<title>Vun Vén — Mua ít hơn, mua đúng hơn</title>
-<meta name="description" content="Vun Vén giúp bạn mua ít mà chất: chọn đúng món cần cho mẹ bỉm, cô dâu, nàng công sở…, so giá Shopee, Lazada, TikTok Shop và chỉ ra cả những món không cần mua.">
-<meta property="og:title" content="Vun Vén — Mua ít hơn, mua đúng hơn">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=20261221">
+<link rel="icon" href="assets/favicon.svg?v=20261221" type="image/svg+xml">
+<title>Vun Vén: Hoàn tiền · Deal</title>
+<meta name="description" content="Dán link nhận hoàn tiền, săn deal giá tốt trên Shopee, Lazada, TikTok Shop, Tiki và 23 thương hiệu.">
+<meta property="og:title" content="Vun Vén: Hoàn tiền · Deal">
 <meta property="og:image" content="https://vunven.com/assets/img/hero-1.jpg">
 <meta property="og:url" content="https://vunven.com/">
 <meta property="og:type" content="website">
-<meta property="og:description" content="Chọn đúng món cần cho từng giai đoạn, so giá Shopee, Lazada, TikTok Shop và chỉ ra cả những món không cần mua.">
+<meta property="og:description" content="Hoàn tiền mua sắm và deal giá tốt, gọn một chỗ.">
 </head>
 <body data-page="home">
 <div id="site-header"></div>
 
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-txt">
-      <span class="eyebrow">Mua ít mà chất · Tiêu đúng chỗ</span>
-      <h1>Mua ít hơn,<br><span>mua đúng hơn.</span></h1>
-      <p>Mỗi giai đoạn chỉ cần vài món thật sự đáng tiền. Vun Vén chọn giúp bạn những món đó, so giá ở 3 sàn và nói luôn cả những thứ <b>không cần mua</b>. Bớt được đồng nào, vun vén đồng đó.</p>
-      <div class="who"><strong>Tôi là…</strong><div class="who-chips" id="whoChips"></div></div>
-    </div>
-    <div class="collage" aria-hidden="true">
-      <img class="c1" src="assets/img/hero-1.jpg" alt="">
-      <img class="c2" src="assets/img/sk-serum.jpg" alt="">
-      <img class="c3" src="assets/img/sk-trang-diem.jpg" alt="">
-      <div class="stat"><b id="avgSave">20%</b><span>rẻ hơn giá gốc<br>ở các món đang giảm</span></div>
-    </div>
-  </div>
-</section>
-
 <main>
-  <section class="cashback-sec">
+  <section class="home-top">
     <div class="wrap">
+      <span class="home-line">Hoàn tiền · Deal</span>
+      <h1>Mua qua Vun Vén, nhận hoàn tiền.</h1>
       <div class="cashback-card">
         <div class="cb-main">
-          <div class="cb-row"><h2>Hoàn tiền</h2><span class="cb-tag">Shopee · Lazada · TikTok · Tiki</span></div>
-          <div class="cb-offer"><span class="big">45%</span> <span>hoa hồng<br>sàn trả</span></div>
-          <p class="cb-note">Không phải 45% giá đơn</p>
+          <div class="cb-row"><h2>Hoàn tiền</h2><span class="cb-tag">27 thương hiệu</span></div>
+          <div class="cb-offer"><span class="big">Tới 20,8%</span></div>
+          <p class="cb-note">Hoàn 45% hoa hồng sàn, không phải 45% giá đơn</p>
         </div>
-        <a class="cb-cta" href="https://hoantien.vunven.com">Xem cách tính</a>
+        <a class="cb-cta" href="https://hoantien.vunven.com">Dán link nhận hoàn</a>
       </div>
+    </div>
+  </section>
+
+  <section class="sec" id="deal">
+    <div class="wrap">
+      <div class="sec-title"><h2>Giá tốt hôm nay</h2><a href="danh-muc.html">Xem tất cả →</a></div>
+      <div class="grid" id="dealGrid"></div>
     </div>
   </section>
 
   <section class="sec">
     <div class="wrap">
-      <div class="sec-title"><div><span class="eb">Danh mục</span><h2>Bạn đang ở giai đoạn nào?</h2></div><a href="danh-muc.html">Xem tất cả →</a></div>
+      <div class="sec-title"><h2>Mua theo nhu cầu</h2><a href="danh-muc.html">Xem tất cả →</a></div>
       <div class="tiles" id="tiles"></div>
     </div>
   </section>
 
-  <section class="sec" style="padding-top:8px">
+  <section class="sec">
     <div class="wrap">
-      <div class="sec-title"><div><span class="eb">Theo thứ tự ưu tiên</span><h2>Chỉ mua cái cần trước</h2><p>Mỗi nhóm 5 món, xếp theo mức cần thiết — món đầu nên có, món cuối có thể để sau.</p></div></div>
+      <div class="sec-title"><h2>Chỉ mua cái cần</h2></div>
       <div class="tabs" id="tabs" role="tablist"></div>
       <div class="need-intro" id="needIntro"></div>
       <div class="grid" id="needGrid"></div>
     </div>
   </section>
 
-  <section class="sec" style="padding-top:8px">
-    <div class="wrap promos">
-      <a class="promo" href="danh-muc.html?nhom=o-rieng">
-        <div class="txt">
-          <small>Ở riêng lần đầu</small>
-          <h3>Sắm đủ cho căn phòng đầu tiên, mà không phí</h3>
-          <p>Những món "một vốn bốn lời" và mấy món đừng vội mua, như bộ nồi 10 món hay máy làm sữa hạt.</p>
-          <span class="btn gold">Xem danh sách</span>
-        </div>
-        <img src="assets/img/hero-1.jpg" alt="Phòng khách ấm cúng" loading="lazy">
-      </a>
-      <a class="promo alt" href="danh-muc.html?nhom=bieu-bo-me">
-        <img src="assets/img/bm-hop-qua.jpg" alt="Hộp quà gói nơ hồng" loading="lazy">
-        <div class="txt">
-          <small>Mùa quà Tết</small>
-          <h3>Quà biếu bố mẹ: chu đáo, không cần đắt</h3>
-          <span class="btn gold">Xem gợi ý quà</span>
-        </div>
-      </a>
-    </div>
-  </section>
-
   <section class="sec">
     <div class="wrap">
-      <div class="sec-title"><div><span class="eb">Ít rủi ro mua hớ</span><h2>Được tin dùng nhiều nhất</h2><p>Hàng nghìn người đã mua và chấm điểm cao — chắc tay hơn món vừa mới nổi.</p></div><a href="danh-muc.html">Xem tất cả →</a></div>
+      <div class="sec-title"><h2>Được tin dùng</h2><a href="danh-muc.html">Xem tất cả →</a></div>
       <div class="grid" id="bestGrid"></div>
-    </div>
-  </section>
-
-  <section class="sec" style="padding-top:8px">
-    <div class="wrap">
-      <div class="sec-title"><div><span class="eb">Đúng lúc</span><h2>Đang về giá tốt</h2><p>Chỉ nên mua nếu bạn vốn đã định mua — giảm giá không phải lý do để mua thêm.</p></div></div>
-      <div class="grid" id="dealGrid"></div>
     </div>
   </section>
 
   <section class="sec" id="meo">
     <div class="wrap">
-      <div class="sec-title"><div><span class="eb">Mẹo vun vén</span><h2>4 thói quen giúp bớt tiền mỗi tháng</h2></div></div>
+      <div class="sec-title"><h2>Mẹo ngắn</h2></div>
       <div class="tips">
-        <div class="tip"><b>01</b><h3>Đợi 48 giờ rồi mới chốt</h3><p>Bỏ vào giỏ, 2 ngày sau còn muốn thì mua. Phần lớn món mua theo cảm hứng sẽ tự rơi khỏi danh sách.</p></div>
-        <div class="tip"><b>02</b><h3>So giá cả 3 sàn</h3><p>Cùng một món, Shopee, Lazada và TikTok Shop có thể chênh nhau 10–20% tuỳ voucher trong ngày.</p></div>
-        <div class="tip"><b>03</b><h3>Canh ngày đôi</h3><p>Món đắt tiền nên để dành tới 11.11, 12.12 hoặc ngày lương — thường giảm thêm 10–15%.</p></div>
-        <div class="tip"><b>04</b><h3>Thuê, mượn, mua lại</h3><p>Đồ dùng ngắn hạn như váy cưới, đồ sơ sinh, máy hút sữa: thuê hoặc mua lại đồ cũ rẻ hơn rất nhiều.</p></div>
+        <div class="tip"><b>01</b><h3>Đợi 48 giờ</h3><p>Còn muốn thì mua.</p></div>
+        <div class="tip"><b>02</b><h3>So giá 3 sàn</h3><p>Chênh nhau 10–20%.</p></div>
+        <div class="tip"><b>03</b><h3>Canh ngày đôi</h3><p>11.11, 12.12, ngày lương.</p></div>
+        <div class="tip"><b>04</b><h3>Thuê, mượn, mua lại</h3><p>Đồ dùng ngắn hạn.</p></div>
       </div>
     </div>
   </section>
 
   <section class="sec editorial" id="review">
     <div class="wrap">
-      <div class="sec-title"><div><span class="eb">Góc review</span><h2>Review trước khi xuống tiền</h2><p>Có cả điểm trừ, ai không nên mua và mẹo mua rẻ hơn.</p></div></div>
+      <div class="sec-title"><h2>Review ngắn</h2></div>
       <div class="posts" id="posts"></div>
     </div>
   </section>
 
   <section class="sec" id="cach-chon">
     <div class="wrap trust">
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke-linecap="round"/></svg><h3>Mua ít mà chất</h3><p>Một món bền dùng 3 năm rẻ hơn ba món rẻ dùng 3 tháng. Tụi mình ưu tiên shop chính hãng, đánh giá từ 4,5 sao.</p></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><h3>Nói cả khi không nên mua</h3><p>Mỗi nhóm đều có danh sách “đừng phí tiền vào…” và mỗi món đều có câu hỏi “trước khi mua, tự hỏi…”.</p></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><h3>Bạn không trả thêm đồng nào</h3><p>Link affiliate không làm tăng giá. Tụi mình nhận hoa hồng nhỏ từ sàn để duy trì trang, vậy thôi.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke-linecap="round"/></svg><h3>Ảnh thật, giá rõ</h3><p>Shop chính hãng, từ 4,5 sao.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><h3>Nói cả khi không nên mua</h3><p>Mỗi nhóm có danh sách đừng phí tiền.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><h3>Không trả thêm</h3><p>Giá mua không đổi.</p></div>
     </div>
   </section>
 </main>
 
+<nav class="bottom-nav" aria-label="Điều hướng">
+  <a href="./" class="on"><b>⌂</b>Trang chủ</a>
+  <a href="#deal"><b>%</b>Deal</a>
+  <a href="https://hoantien.vunven.com"><b>₫</b>Hoàn tiền</a>
+  <a href="danh-muc.html?saved=1"><b>♡</b>Đã lưu</a>
+</nav>
+
 <div id="site-footer"></div>
 <script src="assets/data.js"></script>
 <script src="assets/prices.js"></script>
-<script src="assets/app.js?v=20261220b"></script>
+<script src="assets/app.js?v=20261221"></script>
 </body>
 </html>

@@ -123,7 +123,7 @@ function compareTable(p) {
 function renderChrome(active) {
   const hdr = document.getElementById("site-header");
   if (hdr) hdr.innerHTML = `
-  <div class="topbar">Vun vén: <b>mua đúng món cần, đúng giá tốt</b> — phần còn lại để dành cho mình</div>
+  <div class="topbar"><b>Hoàn tiền · Deal</b> · Giá mua không đổi</div>
   <header class="hdr">
     <div class="wrap hdr-main" style="position:relative">
       <a href="./" class="logo"><span class="mark">${ICON.leaf}</span>Vun Vén</a>
@@ -133,7 +133,7 @@ function renderChrome(active) {
       </div>
       <form class="search" action="danh-muc.html" role="search">
         <label class="sr" for="q">Tìm sản phẩm</label>
-        <input id="q" name="q" placeholder="Tìm máy hút sữa, ghế công thái học, tai nghe…" autocomplete="off">
+        <input id="q" name="q" placeholder="Tìm deal, sản phẩm…" autocomplete="off">
         <button type="submit" aria-label="Tìm">${ICON.search}<span>Tìm</span></button>
       </form>
       <nav class="hdr-act">
@@ -159,7 +159,7 @@ function renderChrome(active) {
   <footer class="ftr">
     <div class="wrap">
       <div class="fcols">
-        <div><a href="./" class="logo"><span class="mark">${ICON.leaf}</span>Vun Vén</a><p class="about">Mua ít mà chất. Vun Vén chọn giúp bạn món thật sự cần cho từng giai đoạn, so giá ở 3 sàn và nói thật cả khi không nên mua.</p></div>
+        <div><a href="./" class="logo"><span class="mark">${ICON.leaf}</span>Vun Vén</a><p class="about">Hoàn tiền và deal giá tốt, gọn một chỗ.</p></div>
         <div><h4>Mua theo nhu cầu</h4><ul>${PERSONAS.slice(0, 5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
         <div><h4 aria-hidden="true">&nbsp;</h4><ul>${PERSONAS.slice(5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
         <div><h4>Vun Vén</h4><ul>${SHOW.reviews ? `<li><a href="./#review">Bài review</a></li>` : ""}<li><a href="./#cach-chon">Cách tụi mình chọn đồ</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li>${SHOW.newsletter ? `<li><a href="#nl">Nhận báo giá tốt</a></li>` : ""}</ul></div>
@@ -188,7 +188,7 @@ function renderChrome(active) {
    ========================================================= */
 function initHome() {
   renderChrome("home");
-  document.getElementById("whoChips").innerHTML = PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a>`).join("");
+  const whoEl=document.getElementById("whoChips"); if(whoEl) whoEl.innerHTML = PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a>`).join("");
   document.getElementById("tiles").innerHTML = PERSONAS.map(p => `
     <a class="tile" href="danh-muc.html?nhom=${p.id}"><img src="${imgSrc(p.img)}" alt="" loading="lazy"><span class="lbl"><b>${esc(p.name)}</b><small>${p.products.length} món chọn lọc</small></span></a>`).join("");
 
@@ -210,17 +210,18 @@ function initHome() {
     else st.closest(".stat").remove();
   }
 
-  const best = [...ALL].filter(p => p.badge === "Bán chạy" || p.sold >= 100000).sort((a, b) => pop(b) - pop(a)).slice(0, 10);
+  const best = [...ALL].filter(p => p.badge === "Bán chạy" || p.sold >= 100000).sort((a, b) => pop(b) - pop(a)).slice(0, 5);
   document.getElementById("bestGrid").innerHTML = best.map(productCard).join("");
 
-  const deals = [...ALL].filter(p => p.oldPrice).sort((a, b) => off(b) - off(a)).slice(0, 5);
+  const discounted = [...ALL].filter(p => p.oldPrice).sort((a, b) => off(b) - off(a));
+  const deals = [...discounted, ...[...ALL].filter(p => !p.oldPrice).sort((a, b) => pop(b) - pop(a))].slice(0, 5);
   const dealGrid = document.getElementById("dealGrid");
   if (deals.length) dealGrid.innerHTML = deals.map(productCard).join("");
   else dealGrid.closest("section").remove();
 
   if (!SHOW.reviews) { const rv = document.getElementById("review"); if (rv) rv.remove(); return; }
 
-  document.getElementById("posts").innerHTML = REVIEWS.map(r => {
+  const postsEl=document.getElementById("posts"); if(!postsEl) return; postsEl.innerHTML = REVIEWS.map(r => {
     const p = productById(r.product), per = personaById(p.persona);
     return `<a class="post" href="review.html?id=${r.id}">
       <div class="ph"><img src="${imgSrc(p.img)}" alt="" loading="lazy"></div>
