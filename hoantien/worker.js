@@ -74,45 +74,46 @@ nav a{text-align:center;text-decoration:none;color:#7A6414;font-size:10.5px;font
 
 <h2>Sàn hoàn tiền</h2>
 <section class="brands">
-<div class="brand"><img src="https://www.google.com/s2/favicons?domain=shopee.vn&sz=128" alt="">Shopee<small>Hoàn 45% hoa hồng</small></div>
-<div class="brand"><img src="https://www.google.com/s2/favicons?domain=lazada.vn&sz=128" alt="">Lazada<small>Hoàn 45% hoa hồng</small></div>
-<div class="brand"><img src="https://www.google.com/s2/favicons?domain=tiktok.com&sz=128" alt="">TikTok Shop<small>Hoàn 45% hoa hồng</small></div>
-<div class="brand"><img src="https://www.google.com/s2/favicons?domain=tiki.vn&sz=128" alt="">Tiki<small>Hoàn 45% hoa hồng</small></div>
+<div class="brand"><img src="https://www.google.com/s2/favicons?domain=shopee.vn&sz=128" alt="">Shopee<small>Hoàn tới 10,8%</small></div>
+<div class="brand"><img src="https://www.google.com/s2/favicons?domain=lazada.vn&sz=128" alt="">Lazada<small>Hoàn tới 11,9%</small></div>
+<div class="brand"><img src="https://www.google.com/s2/favicons?domain=tiktok.com&sz=128" alt="">TikTok Shop<small>Hoàn tới 20,8%</small></div>
+<div class="brand"><img src="https://www.google.com/s2/favicons?domain=tiki.vn&sz=128" alt="">Tiki<small>Hoàn tới 37.800đ</small></div>
 </section>
 
 
 <h2>Mua sắm · Mẹ bé · Nhà cửa</h2>
 <section class="brands">
-<button class="brand brand-link" data-url="https://vinamilk.com.vn/"><img src="https://www.google.com/s2/favicons?domain=vinamilk.com.vn&sz=128" alt="" loading="lazy">Vinamilk<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://pharmacity.vn/"><img src="https://www.google.com/s2/favicons?domain=pharmacity.vn&sz=128" alt="" loading="lazy">Pharmacity<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://kingfoodmart.com/"><img src="https://www.google.com/s2/favicons?domain=kingfoodmart.com&sz=128" alt="" loading="lazy">Kingfoodmart<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://kidsplaza.vn/"><img src="https://www.google.com/s2/favicons?domain=kidsplaza.vn&sz=128" alt="" loading="lazy">Kids Plaza<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://concung.com/"><img src="https://www.google.com/s2/favicons?domain=concung.com&sz=128" alt="" loading="lazy">Con Cưng<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://mykingdom.com.vn/"><img src="https://www.google.com/s2/favicons?domain=mykingdom.com.vn&sz=128" alt="" loading="lazy">Mykingdom<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://minhlong.com/"><img src="https://www.google.com/s2/favicons?domain=minhlong.com&sz=128" alt="" loading="lazy">Minh Long<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://nxbkimdong.com.vn/"><img src="https://www.google.com/s2/favicons?domain=nxbkimdong.com.vn&sz=128" alt="" loading="lazy">NXB Kim Đồng<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://lug.vn/"><img src="https://www.google.com/s2/favicons?domain=lug.vn&sz=128" alt="" loading="lazy">Lug<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://kcoffee.vn/"><img src="https://www.google.com/s2/favicons?domain=kcoffee.vn&sz=128" alt="" loading="lazy">K Coffee<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://nfcshop.com.vn/"><img src="https://www.google.com/s2/favicons?domain=nfcshop.com.vn&sz=128" alt="" loading="lazy">Nature Foods<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://vinamilk.com.vn/"><img src="https://www.google.com/s2/favicons?domain=vinamilk.com.vn&sz=128" alt="" loading="lazy">Vinamilk<small>Hoàn tới 2,2%</small></button>
+<button class="brand brand-link" data-url="https://pharmacity.vn/"><img src="https://www.google.com/s2/favicons?domain=pharmacity.vn&sz=128" alt="" loading="lazy">Pharmacity<small>Hoàn tới 5%</small></button>
+<button class="brand brand-link" data-url="https://kingfoodmart.com/"><img src="https://www.google.com/s2/favicons?domain=kingfoodmart.com&sz=128" alt="" loading="lazy">Kingfoodmart<small>Hoàn tới 2,2%</small></button>
+<button class="brand brand-link" data-url="https://kidsplaza.vn/"><img src="https://www.google.com/s2/favicons?domain=kidsplaza.vn&sz=128" alt="" loading="lazy">Kids Plaza<small>Hoàn tới 3,2%</small></button>
+<button class="brand brand-link" data-url="https://concung.com/"><img src="https://www.google.com/s2/favicons?domain=concung.com&sz=128" alt="" loading="lazy">Con Cưng<small>Hoàn tới 2,5%</small></button>
+<button class="brand brand-link" data-url="https://mykingdom.com.vn/"><img src="https://www.google.com/s2/favicons?domain=mykingdom.com.vn&sz=128" alt="" loading="lazy">Mykingdom<small>Hoàn tới 2,2%</small></button>
+<button class="brand brand-link" data-url="https://minhlong.com/"><img src="https://www.google.com/s2/favicons?domain=minhlong.com&sz=128" alt="" loading="lazy">Minh Long<small>Hoàn tới 3,8%</small></button>
+<button class="brand brand-link" data-url="https://nxbkimdong.com.vn/"><img src="https://www.google.com/s2/favicons?domain=nxbkimdong.com.vn&sz=128" alt="" loading="lazy">NXB Kim Đồng<small>Hoàn tới 1,9%</small></button>
+<button class="brand brand-link" data-url="https://lug.vn/"><img src="https://www.google.com/s2/favicons?domain=lug.vn&sz=128" alt="" loading="lazy">Lug<small>Hoàn tới 4,7%</small></button>
+<button class="brand brand-link" data-url="https://kcoffee.vn/"><img src="https://www.google.com/s2/favicons?domain=kcoffee.vn&sz=128" alt="" loading="lazy">K Coffee<small>Hoàn tới 6,3%</small></button>
+<button class="brand brand-link" data-url="https://nfcshop.com.vn/"><img src="https://www.google.com/s2/favicons?domain=nfcshop.com.vn&sz=128" alt="" loading="lazy">Nature Foods<small>Hoàn tới 4,7%</small></button>
+<button class="brand brand-link" data-url="https://www.adidas.com.vn/"><img src="https://www.google.com/s2/favicons?domain=adidas.com.vn&sz=128" alt="" loading="lazy">Adidas<small>Hoàn tới 1,9%</small></button>
 </section>
 
 <h2>Điện tử</h2>
 <section class="brands">
-<button class="brand brand-link" data-url="https://cellphones.com.vn/"><img src="https://www.google.com/s2/favicons?domain=cellphones.com.vn&sz=128" alt="" loading="lazy">CellphoneS<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://dienthoaivui.com.vn/"><img src="https://www.google.com/s2/favicons?domain=dienthoaivui.com.vn&sz=128" alt="" loading="lazy">Điện Thoại Vui<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://shop.fpt.vn/"><img src="https://www.google.com/s2/favicons?domain=shop.fpt.vn&sz=128" alt="" loading="lazy">FPT Shop<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://ben.com.vn/"><img src="https://www.google.com/s2/favicons?domain=ben.com.vn&sz=128" alt="" loading="lazy">Bền Computer<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://nexhubshop.vn/"><img src="https://www.google.com/s2/favicons?domain=nexhubshop.vn&sz=128" alt="" loading="lazy">Nexhub<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://cellphones.com.vn/"><img src="https://www.google.com/s2/favicons?domain=cellphones.com.vn&sz=128" alt="" loading="lazy">CellphoneS<small>Hoàn tới 2,7%</small></button>
+<button class="brand brand-link" data-url="https://dienthoaivui.com.vn/"><img src="https://www.google.com/s2/favicons?domain=dienthoaivui.com.vn&sz=128" alt="" loading="lazy">Điện Thoại Vui<small>Hoàn tới 0,7%</small></button>
+<button class="brand brand-link" data-url="https://shop.fpt.vn/"><img src="https://www.google.com/s2/favicons?domain=shop.fpt.vn&sz=128" alt="" loading="lazy">FPT<small>Hoàn tới 157.500đ</small></button>
+<button class="brand brand-link" data-url="https://ben.com.vn/"><img src="https://www.google.com/s2/favicons?domain=ben.com.vn&sz=128" alt="" loading="lazy">Bền Computer<small>Hoàn tới 7,9%</small></button>
+<button class="brand brand-link" data-url="https://nexhubshop.vn/"><img src="https://www.google.com/s2/favicons?domain=nexhubshop.vn&sz=128" alt="" loading="lazy">Nexhub<small>Hoàn tới 3,8%</small></button>
 </section>
 
 <h2>Du lịch · Vé</h2>
 <section class="brands">
-<button class="brand brand-link" data-url="https://traveloka.com/"><img src="https://www.google.com/s2/favicons?domain=traveloka.com&sz=128" alt="" loading="lazy">Traveloka<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://vn.trip.com/"><img src="https://www.google.com/s2/favicons?domain=vn.trip.com&sz=128" alt="" loading="lazy">Trip.com<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://klook.com/"><img src="https://www.google.com/s2/favicons?domain=klook.com&sz=128" alt="" loading="lazy">Klook<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://vexere.com/"><img src="https://www.google.com/s2/favicons?domain=vexere.com&sz=128" alt="" loading="lazy">Vexere<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://gotadi.com/"><img src="https://www.google.com/s2/favicons?domain=gotadi.com&sz=128" alt="" loading="lazy">Gotadi<small>Hoàn 45% hoa hồng</small></button>
-<button class="brand brand-link" data-url="https://atadi.vn/"><img src="https://www.google.com/s2/favicons?domain=atadi.vn&sz=128" alt="" loading="lazy">Atadi<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://traveloka.com/"><img src="https://www.google.com/s2/favicons?domain=traveloka.com&sz=128" alt="" loading="lazy">Traveloka<small>Hoàn tới 1,4%</small></button>
+<button class="brand brand-link" data-url="https://vn.trip.com/"><img src="https://www.google.com/s2/favicons?domain=vn.trip.com&sz=128" alt="" loading="lazy">Trip.com<small>Hoàn tới 2,5%</small></button>
+<button class="brand brand-link" data-url="https://klook.com/"><img src="https://www.google.com/s2/favicons?domain=klook.com&sz=128" alt="" loading="lazy">Klook<small>Hoàn tới 1,6%</small></button>
+<button class="brand brand-link" data-url="https://vexere.com/"><img src="https://www.google.com/s2/favicons?domain=vexere.com&sz=128" alt="" loading="lazy">Vexere<small>Hoàn tới 1,5%</small></button>
+<button class="brand brand-link" data-url="https://gotadi.com/"><img src="https://www.google.com/s2/favicons?domain=gotadi.com&sz=128" alt="" loading="lazy">Gotadi<small>Hoàn tới 1,6%</small></button>
+<button class="brand brand-link" data-url="https://atadi.vn/"><img src="https://www.google.com/s2/favicons?domain=atadi.vn&sz=128" alt="" loading="lazy">Atadi<small>Hoàn tới 2%</small></button>
 </section>
 
 <h2>Danh mục</h2>
@@ -152,7 +153,7 @@ nav a{text-align:center;text-decoration:none;color:#7A6414;font-size:10.5px;font
 <div class="sheet" id="sheet"><div class="sheet-box"><h3>Rút tiền</h3><p id="withdrawInfo">Rút từ 10.000đ. Yêu cầu sẽ chờ duyệt.</p><input id="wdAmount" inputmode="numeric" placeholder="Số tiền" style="width:100%;margin-bottom:8px"><input id="wdBank" placeholder="Ngân hàng" style="width:100%;margin-bottom:8px"><input id="wdAccount" inputmode="numeric" placeholder="Số tài khoản" style="width:100%;margin-bottom:8px"><input id="wdName" placeholder="Tên chủ tài khoản" style="width:100%;margin-bottom:10px"><button id="sendWithdraw">Gửi yêu cầu rút</button><button id="closeSheet" style="background:#fff;color:#2B2200;margin-top:8px">Đóng</button></div></div>
 <script>
 const $=id=>document.getElementById(id);
-const PLATS=[["Shopee",/(^|\.)(shopee\.vn|shp\.ee|shope\.ee)$/i],["Lazada",/(^|\.)(lazada\.vn|lzd\.co)$/i],["TikTok Shop",/(^|\.)tiktok\.com$/i],["Tiki",/(^|\.)tiki\.vn$/i],["Vinamilk",/(^|\.)vinamilk\.com\.vn$/i],["Pharmacity",/(^|\.)pharmacity\.vn$/i],["Kingfoodmart",/(^|\.)kingfoodmart\.com$/i],["Kids Plaza",/(^|\.)kidsplaza\.vn$/i],["Con Cưng",/(^|\.)concung\.com$/i],["Mykingdom",/(^|\.)mykingdom\.com\.vn$/i],["Minh Long",/(^|\.)minhlong\.com$/i],["NXB Kim Đồng",/(^|\.)nxbkimdong\.com\.vn$/i],["Lug",/(^|\.)lug\.vn$/i],["K Coffee",/(^|\.)kcoffee\.vn$/i],["Nature Foods",/(^|\.)nfcshop\.com\.vn$/i],["CellphoneS",/(^|\.)cellphones\.com\.vn$/i],["Điện Thoại Vui",/(^|\.)dienthoaivui\.com\.vn$/i],["FPT Shop",/(^|\.)shop\.fpt\.vn$/i],["Bền Computer",/(^|\.)ben\.com\.vn$/i],["Nexhub",/(^|\.)nexhubshop\.vn$/i],["Traveloka",/(^|\.)traveloka\.com$/i],["Trip.com",/(^|\.)vn\.trip\.com$/i],["Klook",/(^|\.)klook\.com$/i],["Vexere",/(^|\.)vexere\.com$/i],["Gotadi",/(^|\.)gotadi\.com$/i],["Atadi",/(^|\.)atadi\.vn$/i]];
+const PLATS=[["Shopee",/(^|\.)(shopee\.vn|shp\.ee|shope\.ee)$/i],["Lazada",/(^|\.)(lazada\.vn|lzd\.co)$/i],["TikTok Shop",/(^|\.)tiktok\.com$/i],["Tiki",/(^|\.)tiki\.vn$/i],["Vinamilk",/(^|\.)vinamilk\.com\.vn$/i],["Pharmacity",/(^|\.)pharmacity\.vn$/i],["Kingfoodmart",/(^|\.)kingfoodmart\.com$/i],["Kids Plaza",/(^|\.)kidsplaza\.vn$/i],["Con Cưng",/(^|\.)concung\.com$/i],["Mykingdom",/(^|\.)mykingdom\.com\.vn$/i],["Minh Long",/(^|\.)minhlong\.com$/i],["NXB Kim Đồng",/(^|\.)nxbkimdong\.com\.vn$/i],["Lug",/(^|\.)lug\.vn$/i],["K Coffee",/(^|\.)kcoffee\.vn$/i],["Nature Foods",/(^|\.)nfcshop\.com\.vn$/i],["Adidas",/(^|\.)adidas\.com\.vn$/i],["CellphoneS",/(^|\.)cellphones\.com\.vn$/i],["Điện Thoại Vui",/(^|\.)dienthoaivui\.com\.vn$/i],["FPT Shop",/(^|\.)shop\.fpt\.vn$/i],["Bền Computer",/(^|\.)ben\.com\.vn$/i],["Nexhub",/(^|\.)nexhubshop\.vn$/i],["Traveloka",/(^|\.)traveloka\.com$/i],["Trip.com",/(^|\.)vn\.trip\.com$/i],["Klook",/(^|\.)klook\.com$/i],["Vexere",/(^|\.)vexere\.com$/i],["Gotadi",/(^|\.)gotadi\.com$/i],["Atadi",/(^|\.)atadi\.vn$/i]];
 let TOKEN=localStorage.getItem("ht_token")||"";
 const fmt=n=>new Intl.NumberFormat("vi-VN").format(n||0)+"đ";
 async function ensureSession(){const r=await fetch("/api/session",{method:"POST",headers:TOKEN?{Authorization:"Bearer "+TOKEN}:{}});const d=await r.json();if(d.token){TOKEN=d.token;localStorage.setItem("ht_token",TOKEN)}return d}
@@ -178,35 +179,36 @@ $("closeSheet").addEventListener("click",()=>$("sheet").classList.remove("open")
 $("sheet").addEventListener("click",e=>{if(e.target.id==="sheet")$("sheet").classList.remove("open")});
 $("sendWithdraw").addEventListener("click",async()=>{const btn=$("sendWithdraw");btn.disabled=true;btn.textContent="Đang gửi...";try{await ensureSession();const r=await fetch("/api/withdraw",{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+TOKEN},body:JSON.stringify({amount:Number($("wdAmount").value.replace(/[^0-9]/g,"")),bank_name:$("wdBank").value,account_number:$("wdAccount").value,account_name:$("wdName").value})});const d=await r.json();if(!r.ok)throw new Error(d.error||"bad");$("withdrawInfo").textContent="Đã gửi yêu cầu rút "+fmt(d.amount)+", chờ duyệt.";loadMe()}catch(e){$("withdrawInfo").textContent="Chưa gửi được. Kiểm số dư, tối thiểu 10.000đ và thông tin ngân hàng."}finally{btn.disabled=false;btn.textContent="Gửi yêu cầu rút"}});
 </script></body></html>`;
-const POLICY = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chính sách hoàn tiền · Vun Vén</title><style>body{margin:0;font-family:system-ui,sans-serif;background:#FFF8D6;color:#2B2200;font-size:13px;line-height:1.6}.wrap{max-width:480px;margin:0 auto;padding:20px 16px 36px}h1{font-size:18px}h2{font-size:14px;margin:20px 0 6px}.card{background:#fff;border:1px solid #F3EAC2;border-radius:14px;padding:14px 16px;margin-top:10px}a{color:#8A5A00;font-weight:700}</style></head><body><main class="wrap"><a href="/">← Hoàn tiền</a><h1>Chính sách hoàn tiền</h1><div class="card"><b>Hoàn 45% hoa hồng sàn trả cho Vun Vén</b>, không phải 45% giá đơn hàng. Giá bạn trả không đổi. Ví dụ sàn trả 20.000đ thì bạn nhận 9.000đ.</div><h2>Điều kiện ghi nhận</h2><div class="card"><ul><li>Mua ngay trong phiên bấm link hoàn tiền, không bấm link quảng cáo khác sau đó.</li><li>Đơn giao thành công, không huỷ, không hoàn hàng.</li><li>Ngành hàng có hoa hồng. Hoa hồng 0% thì tiền hoàn là 0đ.</li><li>Tiền hoàn chỉ tính sau khi sàn xác nhận và duyệt hoa hồng cho Vun Vén.</li></ul></div><h2>Khi nào nhận tiền</h2><div class="card">Sau khi đơn qua thời gian đổi trả và sàn duyệt hoa hồng. Vun Vén đối soát theo mã riêng trong link rồi chuyển khoản ngân hàng Việt Nam. Ví tự động cộng 45% hoa hồng đã xác nhận. Rút từ 10.000đ, chờ Vun Vén duyệt và chuyển khoản.</div><h2>Số tiền hoàn</h2><div class="card">Phụ thuộc hoa hồng sàn duyệt cho từng đơn, Vun Vén không báo số dự kiến. Công thức: bạn nhận 45% hoa hồng sàn trả.</div><h2>Link dán được</h2><div class="card">Link sản phẩm của các sàn và thương hiệu trên trang hoàn tiền, hoặc link rút gọn khi bấm Chia sẻ. Link trang chủ, link shop, link danh mục có thể không ghi nhận được.</div><div class="card">Link tạo ra là link tiếp thị liên kết của Vun Vén. Bạn không trả thêm đồng nào.</div></main></body></html>`;
+const POLICY = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chính sách hoàn tiền · Vun Vén</title><style>body{margin:0;font-family:system-ui,sans-serif;background:#FFF8D6;color:#2B2200;font-size:13px;line-height:1.6}.wrap{max-width:480px;margin:0 auto;padding:20px 16px 36px}h1{font-size:18px}h2{font-size:14px;margin:20px 0 6px}.card{background:#fff;border:1px solid #F3EAC2;border-radius:14px;padding:14px 16px;margin-top:10px}a{color:#8A5A00;font-weight:700}</style></head><body><main class="wrap"><a href="/">← Hoàn tiền</a><h1>Chính sách hoàn tiền</h1><div class="card"><b>Hoàn 45% hoa hồng sàn trả cho Vun Vén</b>, không phải 45% giá đơn hàng. Giá bạn trả không đổi. Ví dụ sàn trả 20.000đ thì bạn nhận 9.000đ.</div><h2>Điều kiện ghi nhận</h2><div class="card"><ul><li>Mua ngay trong phiên bấm link hoàn tiền, không bấm link quảng cáo khác sau đó.</li><li>Đơn giao thành công, không huỷ, không hoàn hàng.</li><li>Ngành hàng có hoa hồng. Hoa hồng 0% thì tiền hoàn là 0đ.</li><li>Tiền hoàn chỉ tính sau khi sàn xác nhận và duyệt hoa hồng cho Vun Vén.</li></ul></div><h2>Khi nào nhận tiền</h2><div class="card">Sau khi đơn qua thời gian đổi trả và sàn duyệt hoa hồng. Vun Vén đối soát theo mã riêng trong link rồi chuyển khoản ngân hàng Việt Nam. Ví tự động cộng 45% hoa hồng đã xác nhận. Rút từ 10.000đ, chờ Vun Vén duyệt và chuyển khoản.</div><h2>Mức hoàn từng thương hiệu</h2><div class="card">Mức Hoàn tới trên mỗi thương hiệu bằng 45% hoa hồng cao nhất thương hiệu đó trả cho Vun Vén. Hoa hồng thật theo ngành hàng, sản phẩm, khách mới hoặc khách cũ và mức trần của từng chương trình, nên tiền hoàn từng đơn có thể thấp hơn mức Hoàn tới. Lazada và TikTok Shop hoa hồng cao nên hoàn nhiều hơn, điện tử và vé máy bay hoa hồng thấp nên hoàn ít hơn.</div><h2>Số tiền hoàn</h2><div class="card">Phụ thuộc hoa hồng sàn duyệt cho từng đơn, Vun Vén không báo số dự kiến. Công thức: bạn nhận 45% hoa hồng sàn trả.</div><h2>Link dán được</h2><div class="card">Link sản phẩm của các sàn và thương hiệu trên trang hoàn tiền, hoặc link rút gọn khi bấm Chia sẻ. Link trang chủ, link shop, link danh mục có thể không ghi nhận được.</div><div class="card">Link tạo ra là link tiếp thị liên kết của Vun Vén. Bạn không trả thêm đồng nào.</div></main></body></html>`;
 const PUB = "5603233075399169102";
 const CAMPS = [
   {name:"shopee", camp:"4751584435713464237", re:/(^|\.)(shopee\.vn|shp\.ee|shope\.ee)$/i},
   {name:"lazada", camp:"5087153089503673507", re:/(^|\.)(lazada\.vn|lzd\.co)$/i},
   {name:"tiktok", camp:"6648523843406889655", re:/(^|\.)tiktok\.com$/i},
   {name:"tiki", camp:"4348614231480407268", re:/(^|\.)tiki\.vn$/i},
-  {name:"vinamilk", camp:"7029539453233564544", re:/(^|\.)vinamilk\\.com\\.vn$/i},
-  {name:"pharmacity", camp:"6984807202822137354", re:/(^|\.)pharmacity\\.vn$/i},
-  {name:"kingfoodmart", camp:"6957824399262393441", re:/(^|\.)kingfoodmart\\.com$/i},
-  {name:"kidsplaza", camp:"6923223911488978831", re:/(^|\.)kidsplaza\\.vn$/i},
-  {name:"concung", camp:"5204532880919025215", re:/(^|\.)concung\\.com$/i},
-  {name:"mykingdom", camp:"6031578642158669564", re:/(^|\.)mykingdom\\.com\\.vn$/i},
-  {name:"minhlong", camp:"5833135818659968932", re:/(^|\.)minhlong\\.com$/i},
-  {name:"kimdong", camp:"5793086865419459158", re:/(^|\.)nxbkimdong\\.com\\.vn$/i},
-  {name:"lug", camp:"5199030632523966380", re:/(^|\.)lug\\.vn$/i},
-  {name:"kcoffee", camp:"6583231108669388391", re:/(^|\.)kcoffee\\.vn$/i},
-  {name:"naturefoods", camp:"6547057752207582032", re:/(^|\.)nfcshop\\.com\\.vn$/i},
-  {name:"cellphones", camp:"6259155740535091857", re:/(^|\.)cellphones\\.com\\.vn$/i},
-  {name:"dienthoaivui", camp:"6685985692750012237", re:/(^|\.)dienthoaivui\\.com\\.vn$/i},
-  {name:"fptshop", camp:"5435099929889863775", re:/(^|\.)shop\\.fpt\\.vn$/i},
-  {name:"bencomputer", camp:"6544141033462679814", re:/(^|\.)ben\\.com\\.vn$/i},
-  {name:"nexhub", camp:"6963715724066451812", re:/(^|\.)nexhubshop\\.vn$/i},
-  {name:"traveloka", camp:"6654251588167732819", re:/(^|\.)traveloka\\.com$/i},
-  {name:"trip", camp:"6455552313033835511", re:/(^|\.)vn\\.trip\\.com$/i},
-  {name:"klook", camp:"4704521809526929067", re:/(^|\.)klook\\.com$/i},
-  {name:"vexere", camp:"5222734619328835827", re:/(^|\.)vexere\\.com$/i},
-  {name:"gotadi", camp:"4348614230663030600", re:/(^|\.)gotadi\\.com$/i},
-  {name:"atadi", camp:"4420497792266085742", re:/(^|\.)atadi\\.vn$/i}
+  {name:"vinamilk", camp:"7029539453233564544", re:/(^|\.)vinamilk\.com\.vn$/i},
+  {name:"pharmacity", camp:"6984807202822137354", re:/(^|\.)pharmacity\.vn$/i},
+  {name:"kingfoodmart", camp:"6957824399262393441", re:/(^|\.)kingfoodmart\.com$/i},
+  {name:"kidsplaza", camp:"6923223911488978831", re:/(^|\.)kidsplaza\.vn$/i},
+  {name:"concung", camp:"5204532880919025215", re:/(^|\.)concung\.com$/i},
+  {name:"mykingdom", camp:"6031578642158669564", re:/(^|\.)mykingdom\.com\.vn$/i},
+  {name:"minhlong", camp:"5833135818659968932", re:/(^|\.)minhlong\.com$/i},
+  {name:"kimdong", camp:"5793086865419459158", re:/(^|\.)nxbkimdong\.com\.vn$/i},
+  {name:"lug", camp:"5199030632523966380", re:/(^|\.)lug\.vn$/i},
+  {name:"kcoffee", camp:"6583231108669388391", re:/(^|\.)kcoffee\.vn$/i},
+  {name:"naturefoods", camp:"6547057752207582032", re:/(^|\.)nfcshop\.com\.vn$/i},
+  {name:"adidas", camp:"5493145244551778830", re:/(^|\.)adidas\.com\.vn$/i},
+  {name:"cellphones", camp:"6259155740535091857", re:/(^|\.)cellphones\.com\.vn$/i},
+  {name:"dienthoaivui", camp:"6685985692750012237", re:/(^|\.)dienthoaivui\.com\.vn$/i},
+  {name:"fptshop", camp:"5435099929889863775", re:/(^|\.)shop\.fpt\.vn$/i},
+  {name:"bencomputer", camp:"6544141033462679814", re:/(^|\.)ben\.com\.vn$/i},
+  {name:"nexhub", camp:"6963715724066451812", re:/(^|\.)nexhubshop\.vn$/i},
+  {name:"traveloka", camp:"6654251588167732819", re:/(^|\.)traveloka\.com$/i},
+  {name:"trip", camp:"6455552313033835511", re:/(^|\.)vn\.trip\.com$/i},
+  {name:"klook", camp:"4704521809526929067", re:/(^|\.)klook\.com$/i},
+  {name:"vexere", camp:"5222734619328835827", re:/(^|\.)vexere\.com$/i},
+  {name:"gotadi", camp:"4348614230663030600", re:/(^|\.)gotadi\.com$/i},
+  {name:"atadi", camp:"4420497792266085742", re:/(^|\.)atadi\.vn$/i}
 ];
 const RATE=0.45, MIN_WITHDRAW=10000;
 const now=()=>Date.now();
