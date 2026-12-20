@@ -7,59 +7,59 @@ const HTML = `<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth}
-body{margin:0;font-family:"Be Vietnam Pro",system-ui,sans-serif;background:#FFF9E3;color:#241B00;font-size:13px;line-height:1.45}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,sans-serif;background:#FFFCEB;color:#2B2200;font-size:13px;line-height:1.45}
 .wrap{max-width:480px;margin:0 auto;padding:0 14px 92px}
-header{display:flex;align-items:center;justify-content:space-between;padding:14px 2px 10px;position:sticky;top:0;background:#FFF9E3;z-index:5}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 2px 10px;position:sticky;top:0;background:#FFFCEB;z-index:5}
 .logo{font-weight:900;font-size:19px}.logo span{color:#D98E00}
-.wallet-pill{background:#241B00;color:#FFC51A;border-radius:999px;padding:7px 11px;font-size:11px;font-weight:800}
-.hero{background:#FFC51A;border-radius:22px;padding:20px 18px 18px}
+.wallet-pill{background:#2B2200;color:#FFE45C;border-radius:999px;padding:7px 11px;font-size:11px;font-weight:800}
+.hero{background:#FFE45C;border-radius:22px;padding:20px 18px 18px}
 .hero small{font-weight:800;font-size:11px;letter-spacing:.04em;text-transform:uppercase}
 .hero h1{margin:4px 0 2px;font-size:26px;line-height:1.15;font-weight:900}
 .hero p{margin:6px 0 0;font-size:12.5px;font-weight:600}
 .box{background:#fff;border-radius:20px;padding:14px;margin-top:12px;box-shadow:0 8px 24px rgba(150,105,0,.12)}
 label{font-size:12px;font-weight:800}
 .paste{display:flex;gap:8px;margin-top:8px}
-input{flex:1;min-width:0;padding:12px;border:1.5px solid #F0D98A;border-radius:13px;font-size:13px;font-family:inherit;background:#FFFDF4}
-input:focus{outline:none;border-color:#241B00;background:#fff}
-button{border:0;border-radius:13px;background:#241B00;color:#FFC51A;font-weight:800;font-size:13px;font-family:inherit;cursor:pointer;padding:12px 14px}
+input{flex:1;min-width:0;padding:12px;border:1.5px solid #F3EAC2;border-radius:13px;font-size:13px;font-family:inherit;background:#FFFDF4}
+input:focus{outline:none;border-color:#2B2200;background:#fff}
+button{border:0;border-radius:13px;background:#2B2200;color:#FFE45C;font-weight:800;font-size:13px;font-family:inherit;cursor:pointer;padding:12px 14px}
 button:active{transform:scale(.98)}button:disabled{opacity:.55}
 .detect{font-size:11px;color:#7A6414;margin-top:7px;min-height:16px;font-weight:600}
 .msg{margin-top:8px;font-size:12px;display:none}.msg.err{display:block;color:#B42318}.msg.ok{display:block;color:#7A5200;font-weight:700}
 .result{display:none;margin-top:10px;background:#FFF3BF;border-radius:13px;padding:11px;word-break:break-all;font-size:12px}
-.result a{color:#7A5200;font-weight:700}.copy{width:100%;margin-top:9px;background:#FFC51A;color:#241B00}
+.result a{color:#7A5200;font-weight:700}.copy{width:100%;margin-top:9px;background:#FFE45C;color:#2B2200}
 h2{font-size:15px;font-weight:900;margin:22px 2px 9px}.sub{font-size:11.5px;color:#7A6414;margin:-4px 2px 9px}
 .brands{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.brand{background:#fff;border:1px solid #F3E3A6;border-radius:16px;padding:11px 4px 9px;text-align:center;font-size:11px;font-weight:800}
+.brand{background:#fff;border:1px solid #F3EAC2;border-radius:16px;padding:11px 4px 9px;text-align:center;font-size:11px;font-weight:800}
 .brand img{width:34px;height:34px;object-fit:contain;display:block;margin:0 auto 6px;border-radius:9px}
 .brand small{display:block;color:#7A6414;font-size:10px;font-weight:700;margin-top:2px}
 .chips{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;background:#fff;border:1px solid #F0D98A;color:#241B00;padding:8px 12px;border-radius:999px;font-size:12px}
-.chip.on{background:#FFC51A;border-color:#FFC51A}
+.chip{flex:0 0 auto;background:#fff;border:1px solid #F3EAC2;color:#2B2200;padding:8px 12px;border-radius:999px;font-size:12px}
+.chip.on{background:#FFE45C;border-color:#FFE45C}
 .deals{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.deal{background:#fff;border:1px solid #F3E3A6;border-radius:16px;overflow:hidden}
+.deal{background:#fff;border:1px solid #F3EAC2;border-radius:16px;overflow:hidden}
 .deal img{width:100%;height:96px;object-fit:cover;display:block;background:#FFF1B8}
 .deal-body{padding:10px}.deal-body b{display:block;font-size:13px;color:#9A6400;line-height:1.3}
 .deal-body span{display:block;font-size:11.5px;font-weight:700;margin-top:3px;line-height:1.35}
 .deal-body small{display:block;font-size:10.5px;color:#7A6414;margin:3px 0 9px;line-height:1.35}
-.deal-btn{width:100%;padding:9px 6px;font-size:11.5px;background:#FFC51A;color:#241B00}
-.card{background:#fff;border:1px solid #F3E3A6;border-radius:16px;padding:13px 14px}
+.deal-btn{width:100%;padding:9px 6px;font-size:11.5px;background:#FFE45C;color:#2B2200}
+.card{background:#fff;border:1px solid #F3EAC2;border-radius:16px;padding:13px 14px}
 .empty{font-size:12px;color:#7A6414}
 .hist{padding:10px 0;border-bottom:1px solid #F7EBC0}.hist:last-child{border:0;padding-bottom:0}.hist:first-child{padding-top:0}
 .hist b{font-size:12px}.hist a{display:block;color:#7A5200;font-size:11px;word-break:break-all;margin-top:2px}.hist small{color:#7A6414;font-size:10.5px}
 .status{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;text-align:center}
-.status div{background:#FFF9E3;border-radius:12px;padding:10px 2px;font-size:10.5px;font-weight:700;color:#7A6414}
-.status b{display:block;font-size:16px;color:#241B00}
+.status div{background:#FFFCEB;border-radius:12px;padding:10px 2px;font-size:10.5px;font-weight:700;color:#7A6414}
+.status b{display:block;font-size:16px;color:#2B2200}
 .wallet{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .wallet b{font-size:18px}.wallet small{display:block;color:#7A6414;font-size:11px;margin-top:2px}
-.withdraw{background:#FFC51A;color:#241B00;white-space:nowrap}
+.withdraw{background:#FFE45C;color:#2B2200;white-space:nowrap}
 .steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
-.step{background:#fff;border:1px solid #F3E3A6;border-radius:16px;padding:12px 8px;text-align:center}
-.step i{display:inline-flex;width:30px;height:30px;border-radius:10px;background:#FFC51A;font-style:normal;font-weight:900;align-items:center;justify-content:center}
+.step{background:#fff;border:1px solid #F3EAC2;border-radius:16px;padding:12px 8px;text-align:center}
+.step i{display:inline-flex;width:30px;height:30px;border-radius:10px;background:#FFE45C;font-style:normal;font-weight:900;align-items:center;justify-content:center}
 .step b{display:block;margin:7px 0 2px;font-size:12px}.step span{font-size:10.5px;color:#7A6414;display:block;line-height:1.4}
 footer{margin-top:24px;text-align:center;font-size:11px;color:#7A6414;line-height:1.8}
 footer a{color:#9A6400;font-weight:800;text-decoration:none}
-nav{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(480px,100%);background:#fff;border-top:1px solid #F3E3A6;display:grid;grid-template-columns:repeat(4,1fr);padding:8px 6px calc(8px + env(safe-area-inset-bottom));z-index:10}
-nav a{text-align:center;text-decoration:none;color:#7A6414;font-size:10.5px;font-weight:800}nav a b{display:block;font-size:16px;line-height:1.2;color:#241B00}
+nav{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(480px,100%);background:#fff;border-top:1px solid #F3EAC2;display:grid;grid-template-columns:repeat(4,1fr);padding:8px 6px calc(8px + env(safe-area-inset-bottom));z-index:10}
+nav a{text-align:center;text-decoration:none;color:#7A6414;font-size:10.5px;font-weight:800}nav a b{display:block;font-size:16px;line-height:1.2;color:#2B2200}
 .sheet{display:none;position:fixed;inset:0;background:rgba(36,27,0,.45);z-index:20;align-items:flex-end;justify-content:center}
 .sheet.open{display:flex}.sheet-box{background:#fff;width:min(480px,100%);border-radius:22px 22px 0 0;padding:18px 16px 26px}
 .sheet-box h3{margin:0 0 6px;font-size:16px}.sheet-box p{font-size:12.5px;color:#7A6414;margin:0 0 14px}.sheet-box button{width:100%}
