@@ -2,7 +2,7 @@ const HTML = `<!doctype html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vun Vén Hoàn Tiền: hoàn 45% hoa hồng sàn</title>
-<meta name="description" content="Dán link Shopee, Lazada, TikTok Shop hoặc Tiki, mua như thường, nhận lại 45% hoa hồng sàn trả cho Vun Vén.">
+<meta name="description" content="Dán link sản phẩm, mua như thường, nhận lại 45% hoa hồng sàn trả cho Vun Vén.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -29,7 +29,7 @@ button:active{transform:scale(.98)}button:disabled{opacity:.55}
 .result a{color:#7A5200;font-weight:700}.copy{width:100%;margin-top:9px;background:#FFE45C;color:#2B2200}
 h2{font-size:15px;font-weight:900;margin:22px 2px 9px}.sub{font-size:11.5px;color:#7A6414;margin:-4px 2px 9px}
 .brands{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.brand{background:#fff;border:1px solid #F3EAC2;border-radius:16px;padding:11px 4px 9px;text-align:center;font-size:11px;font-weight:800}
+.brand{background:#fff;border:1px solid #F3EAC2;border-radius:16px;padding:11px 4px 9px;text-align:center;font-size:11px;font-weight:800;color:#2B2200;width:100%}
 .brand img{width:34px;height:34px;object-fit:contain;display:block;margin:0 auto 6px;border-radius:9px}
 .brand small{display:block;color:#7A6414;font-size:10px;font-weight:700;margin-top:2px}
 .chips{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
@@ -64,10 +64,10 @@ nav a{text-align:center;text-decoration:none;color:#7A6414;font-size:10.5px;font
 .sheet.open{display:flex}.sheet-box{background:#fff;width:min(480px,100%);border-radius:22px 22px 0 0;padding:18px 16px 26px}
 .sheet-box h3{margin:0 0 6px;font-size:16px}.sheet-box p{font-size:12.5px;color:#7A6414;margin:0 0 14px}.sheet-box button{width:100%}
 </style></head><body><main class="wrap" id="top">
-<header><div class="logo">Vun <span>Vén</span></div><div class="wallet-pill">Ví: chờ đối soát</div></header>
+<header><div class="logo">Vun <span>Vén</span></div><div class="wallet-pill" id="walletPill">Ví: 0đ</div></header>
 <section class="hero"><small>Hoàn tiền mua sắm</small><h1>Hoàn 45%<br>hoa hồng sàn</h1><p>Không phải 45% giá đơn. Giá mua không đổi.</p></section>
 <section class="box" id="tao-link"><label for="link">Dán link sản phẩm</label>
-<div class="paste"><input id="link" inputmode="url" autocomplete="off" placeholder="Shopee, Lazada, TikTok, Tiki..."><button id="go">Tạo link</button></div>
+<div class="paste"><input id="link" inputmode="url" autocomplete="off" placeholder="Dán link sản phẩm bất kỳ thương hiệu nào..."><button id="go">Tạo link</button></div>
 <div class="detect" id="detect">Nhận link sản phẩm và link chia sẻ.</div>
 <div class="msg" id="msg" role="status"></div>
 <div class="result" id="result"><a id="out" target="_blank" rel="noopener sponsored"></a><button class="copy" id="copy">Sao chép link</button></div></section>
@@ -78,6 +78,41 @@ nav a{text-align:center;text-decoration:none;color:#7A6414;font-size:10.5px;font
 <div class="brand"><img src="https://www.google.com/s2/favicons?domain=lazada.vn&sz=128" alt="">Lazada<small>Hoàn 45% hoa hồng</small></div>
 <div class="brand"><img src="https://www.google.com/s2/favicons?domain=tiktok.com&sz=128" alt="">TikTok Shop<small>Hoàn 45% hoa hồng</small></div>
 <div class="brand"><img src="https://www.google.com/s2/favicons?domain=tiki.vn&sz=128" alt="">Tiki<small>Hoàn 45% hoa hồng</small></div>
+</section>
+
+
+<h2>Mua sắm · Mẹ bé · Nhà cửa</h2>
+<section class="brands">
+<button class="brand brand-link" data-url="https://vinamilk.com.vn/"><img src="https://www.google.com/s2/favicons?domain=vinamilk.com.vn&sz=128" alt="" loading="lazy">Vinamilk<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://pharmacity.vn/"><img src="https://www.google.com/s2/favicons?domain=pharmacity.vn&sz=128" alt="" loading="lazy">Pharmacity<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://kingfoodmart.com/"><img src="https://www.google.com/s2/favicons?domain=kingfoodmart.com&sz=128" alt="" loading="lazy">Kingfoodmart<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://kidsplaza.vn/"><img src="https://www.google.com/s2/favicons?domain=kidsplaza.vn&sz=128" alt="" loading="lazy">Kids Plaza<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://concung.com/"><img src="https://www.google.com/s2/favicons?domain=concung.com&sz=128" alt="" loading="lazy">Con Cưng<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://mykingdom.com.vn/"><img src="https://www.google.com/s2/favicons?domain=mykingdom.com.vn&sz=128" alt="" loading="lazy">Mykingdom<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://minhlong.com/"><img src="https://www.google.com/s2/favicons?domain=minhlong.com&sz=128" alt="" loading="lazy">Minh Long<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://nxbkimdong.com.vn/"><img src="https://www.google.com/s2/favicons?domain=nxbkimdong.com.vn&sz=128" alt="" loading="lazy">NXB Kim Đồng<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://lug.vn/"><img src="https://www.google.com/s2/favicons?domain=lug.vn&sz=128" alt="" loading="lazy">Lug<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://kcoffee.vn/"><img src="https://www.google.com/s2/favicons?domain=kcoffee.vn&sz=128" alt="" loading="lazy">K Coffee<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://nfcshop.com.vn/"><img src="https://www.google.com/s2/favicons?domain=nfcshop.com.vn&sz=128" alt="" loading="lazy">Nature Foods<small>Hoàn 45% hoa hồng</small></button>
+</section>
+
+<h2>Điện tử</h2>
+<section class="brands">
+<button class="brand brand-link" data-url="https://cellphones.com.vn/"><img src="https://www.google.com/s2/favicons?domain=cellphones.com.vn&sz=128" alt="" loading="lazy">CellphoneS<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://dienthoaivui.com.vn/"><img src="https://www.google.com/s2/favicons?domain=dienthoaivui.com.vn&sz=128" alt="" loading="lazy">Điện Thoại Vui<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://shop.fpt.vn/"><img src="https://www.google.com/s2/favicons?domain=shop.fpt.vn&sz=128" alt="" loading="lazy">FPT Shop<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://ben.com.vn/"><img src="https://www.google.com/s2/favicons?domain=ben.com.vn&sz=128" alt="" loading="lazy">Bền Computer<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://nexhubshop.vn/"><img src="https://www.google.com/s2/favicons?domain=nexhubshop.vn&sz=128" alt="" loading="lazy">Nexhub<small>Hoàn 45% hoa hồng</small></button>
+</section>
+
+<h2>Du lịch · Vé</h2>
+<section class="brands">
+<button class="brand brand-link" data-url="https://traveloka.com/"><img src="https://www.google.com/s2/favicons?domain=traveloka.com&sz=128" alt="" loading="lazy">Traveloka<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://vn.trip.com/"><img src="https://www.google.com/s2/favicons?domain=vn.trip.com&sz=128" alt="" loading="lazy">Trip.com<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://klook.com/"><img src="https://www.google.com/s2/favicons?domain=klook.com&sz=128" alt="" loading="lazy">Klook<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://vexere.com/"><img src="https://www.google.com/s2/favicons?domain=vexere.com&sz=128" alt="" loading="lazy">Vexere<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://gotadi.com/"><img src="https://www.google.com/s2/favicons?domain=gotadi.com&sz=128" alt="" loading="lazy">Gotadi<small>Hoàn 45% hoa hồng</small></button>
+<button class="brand brand-link" data-url="https://atadi.vn/"><img src="https://www.google.com/s2/favicons?domain=atadi.vn&sz=128" alt="" loading="lazy">Atadi<small>Hoàn 45% hoa hồng</small></button>
 </section>
 
 <h2>Danh mục</h2>
@@ -105,54 +140,204 @@ nav a{text-align:center;text-decoration:none;color:#7A6414;font-size:10.5px;font
 
 <h2 id="trang-thai">Trạng thái hoàn</h2>
 <section class="card"><div class="status">
-<div><b>0</b>Đang chờ</div><div><b>0</b>Đã xác nhận</div><div><b>0</b>Đã trả</div><div><b>0</b>Không hợp lệ</div>
-</div><p class="empty" style="margin:10px 0 0">Chưa có dữ liệu đối soát thật. Số sẽ cập nhật khi sàn duyệt hoa hồng.</p></section>
+<div><b id="stPending">0đ</b>Đang chờ</div><div><b id="stConfirmed">0đ</b>Đã xác nhận</div><div><b id="stPaid">0đ</b>Đã trả</div><div><b id="stInvalid">0đ</b>Không hợp lệ</div>
+</div><p class="empty" style="margin:10px 0 0">Tiền hoàn bằng 45% hoa hồng sàn duyệt cho từng đơn.</p></section>
 
 <h2 id="vi">Ví hoàn tiền</h2>
-<section class="card wallet"><div><b>Chờ đối soát</b><small>Chưa hiển thị số dư khi chưa có dữ liệu thật.</small></div><button class="withdraw" id="withdraw">Rút tiền</button></section>
+<section class="card wallet"><div><b id="walletAvailable">0đ</b><small id="customerCode">Mã khách đang tạo...</small></div><button class="withdraw" id="withdraw">Rút tiền</button></section>
 
 <footer><a href="/chinh-sach">Chính sách hoàn tiền</a> · <a href="https://vunven.com">vunven.com</a><br>Hoàn 45% hoa hồng sàn trả cho Vun Vén. Liên hệ <a href="https://www.threads.net/@vunven.deal" target="_blank" rel="noopener">@vunven.deal</a></footer>
 </main>
 <nav><a href="#top"><b>⌂</b>Trang chủ</a><a href="#deal"><b>%</b>Deal</a><a href="#lich-su"><b>↺</b>Lịch sử</a><a href="#vi"><b>₫</b>Ví</a></nav>
-<div class="sheet" id="sheet"><div class="sheet-box"><h3>Rút tiền</h3><p>Ví tự động đang chờ dữ liệu đối soát thật. Khi sàn duyệt hoa hồng, Vun Vén sẽ đối soát theo mã riêng và chuyển khoản ngân hàng Việt Nam.</p><button id="closeSheet">Đã hiểu</button></div></div>
+<div class="sheet" id="sheet"><div class="sheet-box"><h3>Rút tiền</h3><p id="withdrawInfo">Rút từ 10.000đ. Yêu cầu sẽ chờ duyệt.</p><input id="wdAmount" inputmode="numeric" placeholder="Số tiền" style="width:100%;margin-bottom:8px"><input id="wdBank" placeholder="Ngân hàng" style="width:100%;margin-bottom:8px"><input id="wdAccount" inputmode="numeric" placeholder="Số tài khoản" style="width:100%;margin-bottom:8px"><input id="wdName" placeholder="Tên chủ tài khoản" style="width:100%;margin-bottom:10px"><button id="sendWithdraw">Gửi yêu cầu rút</button><button id="closeSheet" style="background:#fff;color:#2B2200;margin-top:8px">Đóng</button></div></div>
 <script>
 const $=id=>document.getElementById(id);
-const PLATS=[["Shopee",/(^|\.)(shopee\.vn|shp\.ee|shope\.ee)$/i],["Lazada",/(^|\.)(lazada\.vn|lzd\.co)$/i],["TikTok Shop",/(^|\.)tiktok\.com$/i],["Tiki",/(^|\.)tiki\.vn$/i]];
-function refCode(){let r=localStorage.getItem("ht_ref");if(!r){r=Math.random().toString(36).slice(2,10);localStorage.setItem("ht_ref",r)}return r}
+const PLATS=[["Shopee",/(^|\.)(shopee\.vn|shp\.ee|shope\.ee)$/i],["Lazada",/(^|\.)(lazada\.vn|lzd\.co)$/i],["TikTok Shop",/(^|\.)tiktok\.com$/i],["Tiki",/(^|\.)tiki\.vn$/i],["Vinamilk",/(^|\.)vinamilk\.com\.vn$/i],["Pharmacity",/(^|\.)pharmacity\.vn$/i],["Kingfoodmart",/(^|\.)kingfoodmart\.com$/i],["Kids Plaza",/(^|\.)kidsplaza\.vn$/i],["Con Cưng",/(^|\.)concung\.com$/i],["Mykingdom",/(^|\.)mykingdom\.com\.vn$/i],["Minh Long",/(^|\.)minhlong\.com$/i],["NXB Kim Đồng",/(^|\.)nxbkimdong\.com\.vn$/i],["Lug",/(^|\.)lug\.vn$/i],["K Coffee",/(^|\.)kcoffee\.vn$/i],["Nature Foods",/(^|\.)nfcshop\.com\.vn$/i],["CellphoneS",/(^|\.)cellphones\.com\.vn$/i],["Điện Thoại Vui",/(^|\.)dienthoaivui\.com\.vn$/i],["FPT Shop",/(^|\.)shop\.fpt\.vn$/i],["Bền Computer",/(^|\.)ben\.com\.vn$/i],["Nexhub",/(^|\.)nexhubshop\.vn$/i],["Traveloka",/(^|\.)traveloka\.com$/i],["Trip.com",/(^|\.)vn\.trip\.com$/i],["Klook",/(^|\.)klook\.com$/i],["Vexere",/(^|\.)vexere\.com$/i],["Gotadi",/(^|\.)gotadi\.com$/i],["Atadi",/(^|\.)atadi\.vn$/i]];
+let TOKEN=localStorage.getItem("ht_token")||"";
+const fmt=n=>new Intl.NumberFormat("vi-VN").format(n||0)+"đ";
+async function ensureSession(){const r=await fetch("/api/session",{method:"POST",headers:TOKEN?{Authorization:"Bearer "+TOKEN}:{}});const d=await r.json();if(d.token){TOKEN=d.token;localStorage.setItem("ht_token",TOKEN)}return d}
+async function loadMe(){try{await ensureSession();const r=await fetch("/api/me",{headers:{Authorization:"Bearer "+TOKEN}});const d=await r.json();if(!r.ok)return;
+$("walletPill").textContent="Ví: "+fmt(d.wallet.available);$("walletAvailable").textContent=fmt(d.wallet.available);
+$("customerCode").textContent="Mã khách "+d.customer_code+" · rút từ "+fmt(d.wallet.min_withdraw);
+$("stPending").textContent=fmt(d.wallet.pending.amount);$("stConfirmed").textContent=fmt(d.wallet.confirmed.amount);$("stPaid").textContent=fmt(d.wallet.paid.amount);$("stInvalid").textContent=fmt(d.wallet.invalid.amount);
+if(d.links&&d.links.length)$("history").innerHTML=d.links.map(x=>'<div class="hist"><b>'+x.platform+'</b> <small>'+new Date(x.created_at).toLocaleString("vi-VN")+'</small><a href="'+x.tracking_url+'" target="_blank" rel="noopener sponsored">'+x.tracking_url+'</a></div>').join("");
+}catch(e){}}
 function detect(){let u;try{u=new URL($("link").value.trim())}catch(e){$("detect").textContent="Nhận link sản phẩm và link chia sẻ.";return null}const p=PLATS.find(x=>x[1].test(u.hostname));$("detect").textContent=p?("Đã nhận diện: "+p[0]):"Link chưa đúng sàn.";return p?u:null}
 $("link").addEventListener("input",detect);
 function saveHist(platform,link){let h=[];try{h=JSON.parse(localStorage.getItem("ht_history")||"[]")}catch(e){}h.unshift({platform,link,time:Date.now()});localStorage.setItem("ht_history",JSON.stringify(h.slice(0,20)));renderHist()}
 function renderHist(){let h=[];try{h=JSON.parse(localStorage.getItem("ht_history")||"[]")}catch(e){}if(!h.length)return;$("history").innerHTML=h.map(x=>'<div class="hist"><b>'+x.platform+'</b> <small>'+new Date(x.time).toLocaleString("vi-VN")+'</small><a href="'+x.link+'" target="_blank" rel="noopener sponsored">'+x.link+'</a></div>').join("")}
-renderHist();
-async function makeLink(url){const r=await fetch("/api/link",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({url,ref:refCode()})});const d=await r.json();if(!r.ok||!d.link)throw new Error("bad");return d}
-$("go").addEventListener("click",async()=>{const msg=$("msg"),btn=$("go");msg.className="msg";$("result").style.display="none";const u=detect();if(!u){msg.className="msg err";msg.textContent="Dán link Shopee, Lazada, TikTok Shop hoặc Tiki nhé.";return}btn.disabled=true;btn.textContent="Đang tạo...";try{const d=await makeLink(u.href);$("out").href=d.link;$("out").textContent=d.link;$("result").style.display="block";msg.className="msg ok";msg.textContent="Xong. Bấm link rồi mua như thường nhé.";saveHist(d.platform||"Hoàn tiền",d.link)}catch(e){msg.className="msg err";msg.textContent="Chưa tạo được link, thử lại sau ít phút nhé."}finally{btn.disabled=false;btn.textContent="Tạo link"}});
+renderHist();loadMe();
+async function makeLink(url){await ensureSession();const r=await fetch("/api/link",{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+TOKEN},body:JSON.stringify({url})});const d=await r.json();if(d.token){TOKEN=d.token;localStorage.setItem("ht_token",TOKEN)}if(!r.ok||!d.link)throw new Error("bad");loadMe();return d}
+$("go").addEventListener("click",async()=>{const msg=$("msg"),btn=$("go");msg.className="msg";$("result").style.display="none";const u=detect();if(!u){msg.className="msg err";msg.textContent="Link này chưa thuộc thương hiệu hoàn tiền nhé.";return}btn.disabled=true;btn.textContent="Đang tạo...";try{const d=await makeLink(u.href);$("out").href=d.link;$("out").textContent=d.link;$("result").style.display="block";msg.className="msg ok";msg.textContent="Xong. Bấm link rồi mua như thường nhé.";saveHist(d.platform||"Hoàn tiền",d.link)}catch(e){msg.className="msg err";msg.textContent="Chưa tạo được link, thử lại sau ít phút nhé."}finally{btn.disabled=false;btn.textContent="Tạo link"}});
 document.querySelectorAll(".deal-btn").forEach(btn=>btn.addEventListener("click",async()=>{btn.disabled=true;btn.textContent="Đang tạo link...";try{const d=await makeLink(btn.dataset.url);saveHist(d.platform||"Shopee",d.link);window.open(d.link,"_blank","noopener");btn.textContent="Đã mở link"}catch(e){btn.textContent="Thử lại sau ít phút"}finally{btn.disabled=false}}));
+document.querySelectorAll(".brand-link").forEach(btn=>btn.addEventListener("click",async()=>{btn.disabled=true;try{const d=await makeLink(btn.dataset.url);saveHist(d.platform||"Hoàn tiền",d.link);window.open(d.link,"_blank","noopener")}catch(e){}finally{btn.disabled=false}}));
 $("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("out").href);$("copy").textContent="Đã sao chép"}catch(e){$("copy").textContent="Giữ link để sao chép"}});
 document.querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{document.querySelectorAll(".chip").forEach(x=>x.classList.remove("on"));c.classList.add("on")}));
 $("withdraw").addEventListener("click",()=>$("sheet").classList.add("open"));
 $("closeSheet").addEventListener("click",()=>$("sheet").classList.remove("open"));
 $("sheet").addEventListener("click",e=>{if(e.target.id==="sheet")$("sheet").classList.remove("open")});
+$("sendWithdraw").addEventListener("click",async()=>{const btn=$("sendWithdraw");btn.disabled=true;btn.textContent="Đang gửi...";try{await ensureSession();const r=await fetch("/api/withdraw",{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+TOKEN},body:JSON.stringify({amount:Number($("wdAmount").value.replace(/[^0-9]/g,"")),bank_name:$("wdBank").value,account_number:$("wdAccount").value,account_name:$("wdName").value})});const d=await r.json();if(!r.ok)throw new Error(d.error||"bad");$("withdrawInfo").textContent="Đã gửi yêu cầu rút "+fmt(d.amount)+", chờ duyệt.";loadMe()}catch(e){$("withdrawInfo").textContent="Chưa gửi được. Kiểm số dư, tối thiểu 10.000đ và thông tin ngân hàng."}finally{btn.disabled=false;btn.textContent="Gửi yêu cầu rút"}});
 </script></body></html>`;
-const POLICY = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chính sách hoàn tiền · Vun Vén</title><style>body{margin:0;font-family:system-ui,sans-serif;background:#FFF8D6;color:#2B2200;font-size:13px;line-height:1.6}.wrap{max-width:480px;margin:0 auto;padding:20px 16px 36px}h1{font-size:18px}h2{font-size:14px;margin:20px 0 6px}.card{background:#fff;border:1px solid #F3EAC2;border-radius:14px;padding:14px 16px;margin-top:10px}a{color:#8A5A00;font-weight:700}</style></head><body><main class="wrap"><a href="/">← Hoàn tiền</a><h1>Chính sách hoàn tiền</h1><div class="card"><b>Hoàn 45% hoa hồng sàn trả cho Vun Vén</b>, không phải 45% giá đơn hàng. Giá bạn trả không đổi. Ví dụ sàn trả 20.000đ thì bạn nhận 9.000đ.</div><h2>Điều kiện ghi nhận</h2><div class="card"><ul><li>Mua ngay trong phiên bấm link hoàn tiền, không bấm link quảng cáo khác sau đó.</li><li>Đơn giao thành công, không huỷ, không hoàn hàng.</li><li>Ngành hàng có hoa hồng. Hoa hồng 0% thì tiền hoàn là 0đ.</li><li>Tiền hoàn chỉ tính sau khi sàn xác nhận và duyệt hoa hồng cho Vun Vén.</li></ul></div><h2>Khi nào nhận tiền</h2><div class="card">Sau khi đơn qua thời gian đổi trả và sàn duyệt hoa hồng. Vun Vén đối soát theo mã riêng trong link rồi chuyển khoản ngân hàng Việt Nam. Đang thử nghiệm nên chưa có ví và rút tiền tự động.</div><h2>Số tiền hoàn</h2><div class="card">Phụ thuộc hoa hồng sàn duyệt cho từng đơn, Vun Vén không báo số dự kiến. Công thức: bạn nhận 45% hoa hồng sàn trả.</div><h2>Link dán được</h2><div class="card">Link sản phẩm Shopee, Lazada, TikTok Shop, Tiki, hoặc link rút gọn khi bấm Chia sẻ. Link trang chủ, link shop, link danh mục có thể không ghi nhận được.</div><div class="card">Link tạo ra là link tiếp thị liên kết của Vun Vén. Bạn không trả thêm đồng nào.</div></main></body></html>`;
+const POLICY = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chính sách hoàn tiền · Vun Vén</title><style>body{margin:0;font-family:system-ui,sans-serif;background:#FFF8D6;color:#2B2200;font-size:13px;line-height:1.6}.wrap{max-width:480px;margin:0 auto;padding:20px 16px 36px}h1{font-size:18px}h2{font-size:14px;margin:20px 0 6px}.card{background:#fff;border:1px solid #F3EAC2;border-radius:14px;padding:14px 16px;margin-top:10px}a{color:#8A5A00;font-weight:700}</style></head><body><main class="wrap"><a href="/">← Hoàn tiền</a><h1>Chính sách hoàn tiền</h1><div class="card"><b>Hoàn 45% hoa hồng sàn trả cho Vun Vén</b>, không phải 45% giá đơn hàng. Giá bạn trả không đổi. Ví dụ sàn trả 20.000đ thì bạn nhận 9.000đ.</div><h2>Điều kiện ghi nhận</h2><div class="card"><ul><li>Mua ngay trong phiên bấm link hoàn tiền, không bấm link quảng cáo khác sau đó.</li><li>Đơn giao thành công, không huỷ, không hoàn hàng.</li><li>Ngành hàng có hoa hồng. Hoa hồng 0% thì tiền hoàn là 0đ.</li><li>Tiền hoàn chỉ tính sau khi sàn xác nhận và duyệt hoa hồng cho Vun Vén.</li></ul></div><h2>Khi nào nhận tiền</h2><div class="card">Sau khi đơn qua thời gian đổi trả và sàn duyệt hoa hồng. Vun Vén đối soát theo mã riêng trong link rồi chuyển khoản ngân hàng Việt Nam. Ví tự động cộng 45% hoa hồng đã xác nhận. Rút từ 10.000đ, chờ Vun Vén duyệt và chuyển khoản.</div><h2>Số tiền hoàn</h2><div class="card">Phụ thuộc hoa hồng sàn duyệt cho từng đơn, Vun Vén không báo số dự kiến. Công thức: bạn nhận 45% hoa hồng sàn trả.</div><h2>Link dán được</h2><div class="card">Link sản phẩm của các sàn và thương hiệu trên trang hoàn tiền, hoặc link rút gọn khi bấm Chia sẻ. Link trang chủ, link shop, link danh mục có thể không ghi nhận được.</div><div class="card">Link tạo ra là link tiếp thị liên kết của Vun Vén. Bạn không trả thêm đồng nào.</div></main></body></html>`;
 const PUB = "5603233075399169102";
 const CAMPS = [
   {name:"shopee", camp:"4751584435713464237", re:/(^|\.)(shopee\.vn|shp\.ee|shope\.ee)$/i},
   {name:"lazada", camp:"5087153089503673507", re:/(^|\.)(lazada\.vn|lzd\.co)$/i},
   {name:"tiktok", camp:"6648523843406889655", re:/(^|\.)tiktok\.com$/i},
-  {name:"tiki", camp:"4348614231480407268", re:/(^|\.)tiki\.vn$/i}
+  {name:"tiki", camp:"4348614231480407268", re:/(^|\.)tiki\.vn$/i},
+  {name:"vinamilk", camp:"7029539453233564544", re:/(^|\.)vinamilk\\.com\\.vn$/i},
+  {name:"pharmacity", camp:"6984807202822137354", re:/(^|\.)pharmacity\\.vn$/i},
+  {name:"kingfoodmart", camp:"6957824399262393441", re:/(^|\.)kingfoodmart\\.com$/i},
+  {name:"kidsplaza", camp:"6923223911488978831", re:/(^|\.)kidsplaza\\.vn$/i},
+  {name:"concung", camp:"5204532880919025215", re:/(^|\.)concung\\.com$/i},
+  {name:"mykingdom", camp:"6031578642158669564", re:/(^|\.)mykingdom\\.com\\.vn$/i},
+  {name:"minhlong", camp:"5833135818659968932", re:/(^|\.)minhlong\\.com$/i},
+  {name:"kimdong", camp:"5793086865419459158", re:/(^|\.)nxbkimdong\\.com\\.vn$/i},
+  {name:"lug", camp:"5199030632523966380", re:/(^|\.)lug\\.vn$/i},
+  {name:"kcoffee", camp:"6583231108669388391", re:/(^|\.)kcoffee\\.vn$/i},
+  {name:"naturefoods", camp:"6547057752207582032", re:/(^|\.)nfcshop\\.com\\.vn$/i},
+  {name:"cellphones", camp:"6259155740535091857", re:/(^|\.)cellphones\\.com\\.vn$/i},
+  {name:"dienthoaivui", camp:"6685985692750012237", re:/(^|\.)dienthoaivui\\.com\\.vn$/i},
+  {name:"fptshop", camp:"5435099929889863775", re:/(^|\.)shop\\.fpt\\.vn$/i},
+  {name:"bencomputer", camp:"6544141033462679814", re:/(^|\.)ben\\.com\\.vn$/i},
+  {name:"nexhub", camp:"6963715724066451812", re:/(^|\.)nexhubshop\\.vn$/i},
+  {name:"traveloka", camp:"6654251588167732819", re:/(^|\.)traveloka\\.com$/i},
+  {name:"trip", camp:"6455552313033835511", re:/(^|\.)vn\\.trip\\.com$/i},
+  {name:"klook", camp:"4704521809526929067", re:/(^|\.)klook\\.com$/i},
+  {name:"vexere", camp:"5222734619328835827", re:/(^|\.)vexere\\.com$/i},
+  {name:"gotadi", camp:"4348614230663030600", re:/(^|\.)gotadi\\.com$/i},
+  {name:"atadi", camp:"4420497792266085742", re:/(^|\.)atadi\\.vn$/i}
 ];
-export default { async fetch(req){
-  const u = new URL(req.url);
-  if(u.pathname === "/api/link" && req.method === "POST"){
-    let b; try{ b = await req.json(); }catch(e){ return Response.json({error:"bad"},{status:400}); }
-    let t; try{ t = new URL(b.url); }catch(e){ return Response.json({error:"bad_url"},{status:400}); }
-    const plat = CAMPS.find(c => c.re.test(t.hostname));
-    if(!plat) return Response.json({error:"unsupported_platform"},{status:400});
-    if(plat.name === "lazada" && !t.searchParams.has("referer")) t.searchParams.set("referer","at-kol");
-    const ref = String(b.ref||"guest").replace(/[^a-z0-9]/gi,"").slice(0,16) || "guest";
-    const link = "https://go.isclix.com/deep_link/" + PUB + "/" + plat.camp + "?url=" + encodeURIComponent(t.href) + "&sub1=hoantien_" + plat.name + "_" + ref + "&utm_source=hoantien&utm_medium=cashback";
-    return Response.json({link, platform:plat.name});
+const RATE=0.45, MIN_WITHDRAW=10000;
+const now=()=>Date.now();
+const rid=(n=12)=>{const a=new Uint8Array(n);crypto.getRandomValues(a);return [...a].map(x=>x.toString(36).padStart(2,'0')).join('').slice(0,n*1.4).replace(/[^a-z0-9]/g,'').slice(0,20)};
+async function sha(s){const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+const json=(o,s=200)=>Response.json(o,{status:s,headers:{'cache-control':'no-store'}});
+async function customer(req,env,create=false){
+  const auth=req.headers.get('authorization')||'';
+  const token=auth.startsWith('Bearer ')?auth.slice(7):'';
+  if(token){const c=await env.DB.prepare('SELECT * FROM customers WHERE token_hash=?').bind(await sha(token)).first();if(c){await env.DB.prepare('UPDATE customers SET last_seen_at=? WHERE id=?').bind(now(),c.id).run();return {customer:c,token}}}
+  if(!create)return null;
+  const id='c'+rid(16), code='VV-'+rid(8).toUpperCase(), newToken=rid(28)+rid(28);
+  await env.DB.prepare('INSERT INTO customers(id,code,token_hash,created_at,last_seen_at) VALUES(?,?,?,?,?)').bind(id,code,await sha(newToken),now(),now()).run();
+  return {customer:{id,code},token:newToken,created:true};
+}
+async function wallet(env,cid){
+  const tx=await env.DB.prepare("SELECT state,COUNT(*) n,COALESCE(SUM(cashback),0) amount FROM transactions WHERE customer_id=? GROUP BY state").bind(cid).all();
+  const wd=await env.DB.prepare("SELECT state,COALESCE(SUM(amount),0) amount,COUNT(*) n FROM withdrawals WHERE customer_id=? GROUP BY state").bind(cid).all();
+  const by={pending:{n:0,amount:0},confirmed:{n:0,amount:0},invalid:{n:0,amount:0}};
+  for(const r of tx.results||[]) if(by[r.state]) by[r.state]={n:r.n,amount:r.amount};
+  let reserved=0,paid=0,paidN=0;
+  for(const r of wd.results||[]){if(r.state==='pending_approval'||r.state==='approved')reserved+=r.amount;if(r.state==='paid'){paid+=r.amount;paidN=r.n}}
+  return {pending:by.pending,confirmed:by.confirmed,invalid:by.invalid,paid:{n:paidN,amount:paid},reserved,available:Math.max(0,by.confirmed.amount-reserved-paid),min_withdraw:MIN_WITHDRAW,rate:RATE};
+}
+function mapState(raw,isConfirmed){
+  const s=String(raw??'').toLowerCase();
+  if(['0','13','rejected','cancelled','canceled','invalid'].includes(s))return 'invalid';
+  if((s==='1'||s==='approved'||s==='confirmed')&&(isConfirmed===1||isConfirmed===true||String(isConfirmed)==='1'))return 'confirmed';
+  return 'pending';
+}
+async function upsertTx(env,r){
+  const sub=r._extra?.sub_params||r.sub_params||{};
+  const utm=String(r.utm_source||'');
+  const sub1=String(r.sub1||sub.sub1||'');
+  let link=null;
+  if(utm)link=await env.DB.prepare('SELECT * FROM links WHERE id=?').bind(utm).first();
+  if(!link&&sub1)link=await env.DB.prepare('SELECT * FROM links WHERE sub_id=?').bind(sub1).first();
+  if(!link)return false;
+  const commission=Math.max(0,Math.round(Number(r.commission||r.payout||0)));
+  const cashback=Math.floor(commission*RATE);
+  const state=mapState(r.status,r.is_confirmed);
+  const tid=String(r.transaction_id||r.id||'');
+  if(!tid)return false;
+  await env.DB.prepare(`INSERT INTO transactions(transaction_id,customer_id,link_id,merchant,order_value,commission,cashback,raw_status,is_confirmed,state,transaction_time,updated_at,raw_json)
+    VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(transaction_id) DO UPDATE SET customer_id=excluded.customer_id,link_id=excluded.link_id,merchant=excluded.merchant,order_value=excluded.order_value,commission=excluded.commission,cashback=excluded.cashback,raw_status=excluded.raw_status,is_confirmed=excluded.is_confirmed,state=excluded.state,transaction_time=excluded.transaction_time,updated_at=excluded.updated_at,raw_json=excluded.raw_json`)
+    .bind(tid,link.customer_id,link.id,String(r.merchant||link.platform),Math.round(Number(r.transaction_value||r.order_value||0)),commission,cashback,String(r.status??''),Number(r.is_confirmed||0),state,String(r.transaction_time||r.time||''),now(),JSON.stringify(r).slice(0,8000)).run();
+  return true;
+}
+async function syncAccessTrade(env){
+  if(!env.AT_API_TOKEN)return {skipped:'missing_token'};
+  let matched=0,received=0;
+  const until=new Date(), since=new Date(Date.now()-90*864e5);
+  for(let page=1;page<=20;page++){
+    const u=new URL('https://api.accesstrade.vn/v1/transactions');
+    u.searchParams.set('since',since.toISOString());u.searchParams.set('until',until.toISOString());u.searchParams.set('page',page);u.searchParams.set('limit','100');
+    const r=await fetch(u,{headers:{Authorization:'Token '+env.AT_API_TOKEN,'Content-Type':'application/json'}});
+    if(!r.ok)throw new Error('sync_http_'+r.status);
+    const d=await r.json(), rows=d.data||[];received+=rows.length;
+    for(const row of rows)if(await upsertTx(env,row))matched++;
+    if(rows.length<100)break;
   }
-  if(u.pathname==="/chinh-sach") return new Response(POLICY,{headers:{"content-type":"text/html;charset=utf-8","cache-control":"public,max-age=60"}});
-  return new Response(HTML,{headers:{"content-type":"text/html;charset=utf-8","cache-control":"public,max-age=60"}});
-}};
+  await env.DB.prepare('INSERT INTO sync_runs(source,received,matched,created_at) VALUES(?,?,?,?)').bind('api',received,matched,now()).run();
+  return {received,matched};
+}
+const adminOk=(req,env)=>env.ADMIN_SECRET&&req.headers.get('x-admin-secret')===env.ADMIN_SECRET;
+export default {
+  async scheduled(event,env,ctx){ctx.waitUntil(syncAccessTrade(env).catch(()=>{}))},
+  async fetch(req,env){
+    const u=new URL(req.url);
+    try{
+      if(u.pathname==='/api/session'&&req.method==='POST'){const s=await customer(req,env,true);return json({token:s.token,customer_code:s.customer.code,created:!!s.created})}
+      if(u.pathname==='/api/me'&&req.method==='GET'){
+        const s=await customer(req,env);if(!s)return json({error:'unauthorized'},401);
+        const links=await env.DB.prepare('SELECT id,platform,tracking_url,created_at FROM links WHERE customer_id=? ORDER BY created_at DESC LIMIT 20').bind(s.customer.id).all();
+        const txs=await env.DB.prepare('SELECT transaction_id,merchant,order_value,commission,cashback,state,transaction_time FROM transactions WHERE customer_id=? ORDER BY updated_at DESC LIMIT 50').bind(s.customer.id).all();
+        const wds=await env.DB.prepare('SELECT id,amount,state,created_at FROM withdrawals WHERE customer_id=? ORDER BY created_at DESC LIMIT 20').bind(s.customer.id).all();
+        return json({customer_code:s.customer.code,wallet:await wallet(env,s.customer.id),links:links.results,transactions:txs.results,withdrawals:wds.results});
+      }
+      if(u.pathname==='/api/link'&&req.method==='POST'){
+        const s=await customer(req,env,true);const b=await req.json().catch(()=>({}));
+        let t;try{t=new URL(b.url)}catch(e){return json({error:'bad_url'},400)}
+        const plat=CAMPS.find(c=>c.re.test(t.hostname));if(!plat)return json({error:'unsupported_platform'},400);
+        if(plat.name==='lazada'&&!t.searchParams.has('referer'))t.searchParams.set('referer','at-kol');
+        const linkId='l'+rid(16), subId='vv_'+s.customer.id.slice(1,9)+'_'+linkId.slice(1,11);
+        const link='https://go.isclix.com/deep_link/'+PUB+'/'+plat.camp+'?url='+encodeURIComponent(t.href)+'&sub1='+subId+'&sub2='+plat.name+'&sub3='+s.customer.id+'&utm_source='+linkId+'&utm_medium=cashback&utm_campaign=hoantien';
+        await env.DB.prepare('INSERT INTO links(id,customer_id,platform,target_url,tracking_url,sub_id,created_at) VALUES(?,?,?,?,?,?,?)').bind(linkId,s.customer.id,plat.name,t.href,link,subId,now()).run();
+        return json({link,platform:plat.name,link_id:linkId,customer_code:s.customer.code,token:s.created?s.token:undefined});
+      }
+      if(u.pathname==='/api/withdraw'&&req.method==='POST'){
+        const s=await customer(req,env);if(!s)return json({error:'unauthorized'},401);
+        const b=await req.json().catch(()=>({}));const amount=Math.round(Number(b.amount||0));
+        const w=await wallet(env,s.customer.id);
+        if(amount<MIN_WITHDRAW)return json({error:'below_minimum',min_withdraw:MIN_WITHDRAW},400);
+        if(amount>w.available)return json({error:'insufficient_balance',available:w.available},400);
+        if(!b.bank_name||!b.account_number||!b.account_name)return json({error:'missing_bank'},400);
+        const id='w'+rid(16);
+        await env.DB.prepare('INSERT INTO withdrawals(id,customer_id,amount,bank_name,account_number,account_name,state,created_at,updated_at) VALUES(?,?,?,?,?,?,?,?,?)')
+          .bind(id,s.customer.id,amount,String(b.bank_name).slice(0,80),String(b.account_number).replace(/\s/g,'').slice(0,40),String(b.account_name).slice(0,100),'pending_approval',now(),now()).run();
+        return json({id,state:'pending_approval',amount,wallet:await wallet(env,s.customer.id)});
+      }
+      if(u.pathname.startsWith('/api/postback/')){
+        if(!env.POSTBACK_SECRET||u.pathname!=='/api/postback/'+env.POSTBACK_SECRET)return json({error:'not_found'},404);
+        const q=Object.fromEntries(u.searchParams);let body={};
+        if(req.method==='POST')body=await req.json().catch(async()=>Object.fromEntries(new URLSearchParams(await req.text())));
+        const r={...q,...body};r.sub_params={sub1:r.sub1||r.sub_id||''};
+        const matched=await upsertTx(env,r);
+        await env.DB.prepare('INSERT INTO sync_runs(source,received,matched,created_at) VALUES(?,?,?,?)').bind('postback',1,matched?1:0,now()).run();
+        return json({ok:true,matched});
+      }
+      if(u.pathname==='/api/admin/sync'&&req.method==='POST'){
+        if(!adminOk(req,env))return json({error:'unauthorized'},401);
+        const b=await req.json().catch(()=>({}));let matched=0;const rows=b.transactions||[];
+        for(const r of rows)if(await upsertTx(env,r))matched++;
+        await env.DB.prepare('INSERT INTO sync_runs(source,received,matched,created_at) VALUES(?,?,?,?)').bind('admin',rows.length,matched,now()).run();
+        return json({received:rows.length,matched});
+      }
+      if(u.pathname==='/api/admin/withdrawals'&&req.method==='GET'){
+        if(!adminOk(req,env))return json({error:'unauthorized'},401);
+        const rows=await env.DB.prepare('SELECT w.*,c.code customer_code FROM withdrawals w JOIN customers c ON c.id=w.customer_id ORDER BY w.created_at DESC LIMIT 100').all();
+        return json({withdrawals:rows.results});
+      }
+      if(u.pathname==='/api/admin/withdrawal'&&req.method==='POST'){
+        if(!adminOk(req,env))return json({error:'unauthorized'},401);
+        const b=await req.json().catch(()=>({}));
+        if(!['approved','paid','rejected'].includes(b.state))return json({error:'bad_state'},400);
+        const r=await env.DB.prepare('UPDATE withdrawals SET state=?,updated_at=?,note=? WHERE id=?').bind(b.state,now(),String(b.note||''),String(b.id||'')).run();
+        return json({ok:r.meta.changes>0});
+      }
+      if(u.pathname==='/api/health')return json({ok:true,db:!!env.DB,api_sync:!!env.AT_API_TOKEN,postback:!!env.POSTBACK_SECRET,rate:RATE});
+      if(u.pathname==='/chinh-sach')return new Response(POLICY,{headers:{'content-type':'text/html;charset=utf-8','cache-control':'public,max-age=60'}});
+      return new Response(HTML,{headers:{'content-type':'text/html;charset=utf-8','cache-control':'public,max-age=60'}});
+    }catch(e){return json({error:'server_error'},500)}
+  }
+};
