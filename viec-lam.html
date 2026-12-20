@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=20261221a">
+<link rel="icon" href="assets/favicon.svg?v=20261220b" type="image/svg+xml">
+<title>Việc làm — Vun Vén</title>
+<meta name="description" content="Vun Vén giới thiệu việc làm theo nhu cầu. Mục mới, sắp có tin thật.">
+</head>
+<body data-page="simple" data-active="viec-lam">
+<div id="site-header"></div>
+<main class="wrap">
+  <div class="crumbs"><a href="./">Trang chủ</a> › Việc làm</div>
+  <section class="sample-hero">
+    <div><h1>Việc làm</h1><p>CTV giới thiệu việc theo ngành, khu vực, ca làm.</p></div>
+    <span class="sample-tag">Sắp có tin thật</span>
+  </section>
+
+  <div class="sample-chips" role="tablist" aria-label="Nhóm việc">
+    <button class="sample-chip on" data-f="all" type="button">Tất cả</button>
+    <button class="sample-chip" data-f="ban-hang" type="button">Bán hàng</button>
+    <button class="sample-chip" data-f="cskh" type="button">CSKH</button>
+    <button class="sample-chip" data-f="van-phong" type="button">Văn phòng</button>
+    <button class="sample-chip" data-f="part-time" type="button">Part-time</button>
+  </div>
+
+  <section class="sample-grid" id="sampleGrid">
+    <article class="sample-card" data-type="ban-hang"><div class="ph"><img src="assets/img/cat-van-phong.jpg" alt="Ảnh minh hoạ việc làm" loading="lazy"><span class="mau">MẪU</span></div><div class="b"><h3>Bán hàng mẫu</h3><p>Ảnh minh hoạ. Chưa có công ty, lương thật.</p><div class="soon">Sắp có tin</div></div></article>
+    <article class="sample-card" data-type="cskh"><div class="ph"><img src="assets/img/kn-man-hinh.jpg" alt="Ảnh minh hoạ việc làm" loading="lazy"><span class="mau">MẪU</span></div><div class="b"><h3>CSKH mẫu</h3><p>Ảnh minh hoạ. Chưa có công ty, lương thật.</p><div class="soon">Sắp có tin</div></div></article>
+    <article class="sample-card" data-type="van-phong"><div class="ph"><img src="assets/img/cat-khoi-nghiep.jpg" alt="Ảnh minh hoạ việc làm" loading="lazy"><span class="mau">MẪU</span></div><div class="b"><h3>Văn phòng mẫu</h3><p>Ảnh minh hoạ. Chưa có công ty, lương thật.</p><div class="soon">Sắp có tin</div></div></article>
+    <article class="sample-card" data-type="part-time"><div class="ph"><img src="assets/img/cat-sinh-vien.jpg" alt="Ảnh minh hoạ việc làm" loading="lazy"><span class="mau">MẪU</span></div><div class="b"><h3>Part-time mẫu</h3><p>Ảnh minh hoạ. Chưa có công ty, lương thật.</p><div class="soon">Sắp có tin</div></div></article>
+  </section>
+
+  <section class="need-box">
+    <h2>Gửi nhu cầu tìm việc</h2>
+    <p>Form mẫu, sắp mở nhận chính thức. Điền xong bấm gửi để tạo nội dung nhu cầu, copy lưu lại.</p>
+    <form class="need-form" id="needForm">
+      <label>Tên<input name="ten" required autocomplete="name" placeholder="Tên của bạn"></label>
+      <label>Số điện thoại<input name="sdt" required inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx"></label>
+      <label>Nhóm việc<select name="loai"><option>Bán hàng</option><option>CSKH</option><option>Văn phòng</option><option>Part-time</option><option>Khác</option></select></label>
+      <label>Lương mong muốn<input name="ngansach" placeholder="Ví dụ: 9 triệu"></label>
+      <label class="full">Khu vực, kinh nghiệm, ca làm được<textarea name="nhucau" placeholder="Ví dụ: ở TP.HCM, 1 năm bán hàng, làm được ca tối"></textarea></label>
+      <button type="submit">Gửi nhu cầu</button>
+    </form>
+    <div class="need-ok" id="needOk"><b>Đã tạo nội dung nhu cầu (mẫu).</b><pre id="needText"></pre><button type="button" id="copyNeed">Copy nội dung</button></div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/data.js"></script>
+<script src="assets/prices.js"></script>
+<script src="assets/app.js?v=20261221a"></script>
+<script>
+document.querySelectorAll(".sample-chip").forEach(function(c){c.addEventListener("click",function(){document.querySelectorAll(".sample-chip").forEach(function(x){x.classList.remove("on")});c.classList.add("on");document.querySelectorAll(".sample-card").forEach(function(card){card.style.display=(c.dataset.f==="all"||card.dataset.type===c.dataset.f)?"":"none"})})});
+document.getElementById("needForm").addEventListener("submit",function(e){e.preventDefault();var f=new FormData(e.target);var t="Nhu cầu tìm việc\nTên: "+f.get("ten")+"\nSĐT: "+f.get("sdt")+"\nNhóm việc: "+f.get("loai")+"\nLương mong muốn: "+(f.get("ngansach")||"chưa ghi")+"\nChi tiết: "+(f.get("nhucau")||"chưa ghi");document.getElementById("needText").textContent=t;document.getElementById("needOk").classList.add("show");try{localStorage.setItem("vv_need_vieclam",t)}catch(_){}});
+document.getElementById("copyNeed").addEventListener("click",function(){var t=document.getElementById("needText").textContent;if(navigator.clipboard)navigator.clipboard.writeText(t);this.textContent="Đã copy"});
+</script>
+</body>
+</html>

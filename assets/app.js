@@ -142,6 +142,10 @@ function renderChrome(active) {
       </nav>
     </div>
     <nav class="navrow"><ul style="max-width:1320px">
+      <li><a href="https://hoantien.vunven.com">Hoàn tiền</a></li>
+      <li><a href="./#deal">Deal</a></li>
+      <li><a href="can-ho-dich-vu.html" class="${active === "can-ho" ? "on" : ""}">Căn hộ dịch vụ</a></li>
+      <li><a href="viec-lam.html" class="${active === "viec-lam" ? "on" : ""}">Việc làm</a></li>
       <li><a href="danh-muc.html" class="${active === "all" ? "on" : ""}">Tất cả</a></li>
       ${PERSONAS.map(p => `<li><a href="danh-muc.html?nhom=${p.id}" class="${active === p.id ? "on" : ""}">${esc(p.name)}</a></li>`).join("")}
       ${SHOW.reviews ? `<li><a href="./#review">Review</a></li>` : ""}
@@ -162,7 +166,7 @@ function renderChrome(active) {
         <div><a href="./" class="logo"><span class="mark">${ICON.leaf}</span>Vun Vén</a><p class="about">Mua ít mà chất. Vun Vén chọn giúp bạn món thật sự cần cho từng giai đoạn, so giá ở 3 sàn và nói thật cả khi không nên mua.</p></div>
         <div><h4>Mua theo nhu cầu</h4><ul>${PERSONAS.slice(0, 5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
         <div><h4 aria-hidden="true">&nbsp;</h4><ul>${PERSONAS.slice(5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
-        <div><h4>Vun Vén</h4><ul>${SHOW.reviews ? `<li><a href="./#review">Bài review</a></li>` : ""}<li><a href="./#cach-chon">Cách tụi mình chọn đồ</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li>${SHOW.newsletter ? `<li><a href="#nl">Nhận báo giá tốt</a></li>` : ""}</ul></div>
+        <div><h4>Vun Vén</h4><ul><li><a href="https://hoantien.vunven.com">Hoàn tiền</a></li><li><a href="./#deal">Deal</a></li><li><a href="can-ho-dich-vu.html">Căn hộ dịch vụ</a></li><li><a href="viec-lam.html">Việc làm</a></li>${SHOW.reviews ? `<li><a href="./#review">Bài review</a></li>` : ""}<li><a href="./#cach-chon">Cách tụi mình chọn đồ</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li>${SHOW.newsletter ? `<li><a href="#nl">Nhận báo giá tốt</a></li>` : ""}</ul></div>
       </div>
       <div class="disclose">
         <span>Một số liên kết là link tiếp thị liên kết (affiliate): Vun Vén có thể nhận hoa hồng khi bạn mua, bạn không trả thêm đồng nào. Giá mang tính tham khảo.</span>
@@ -437,4 +441,4 @@ function initProduct() {
 }
 
 /* ---------- khởi động theo trang ---------- */
-({ home: initHome, listing: initListing, review: initReview, product: initProduct })[document.body.dataset.page]?.();
+({ home: initHome, listing: initListing, review: initReview, product: initProduct, simple: () => renderChrome(document.body.dataset.active || "") })[document.body.dataset.page]?.();
