@@ -162,7 +162,7 @@ function renderChrome(active) {
         <div><a href="./" class="logo"><span class="mark">${ICON.leaf}</span>Vun Vén</a><p class="about">Hoàn tiền và deal giá tốt, gọn một chỗ.</p></div>
         <div><h4>Mua theo nhu cầu</h4><ul>${PERSONAS.slice(0, 5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
         <div><h4 aria-hidden="true">&nbsp;</h4><ul>${PERSONAS.slice(5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
-        <div><h4>Vun Vén</h4><ul>${SHOW.reviews ? `<li><a href="./#review">Bài review</a></li>` : ""}<li><a href="./#cach-chon">Cách tụi mình chọn đồ</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li>${SHOW.newsletter ? `<li><a href="#nl">Nhận báo giá tốt</a></li>` : ""}</ul></div>
+        <div><h4>Vun Vén</h4><ul>${SHOW.reviews ? `<li><a href="./#review">Bài review</a></li>` : ""}<li><a href="./#cach-chon">Cách tụi mình chọn đồ</a></li><li><a href="huong-dan-dat-trip-com.html">Hướng dẫn đặt Trip.com</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li>${SHOW.newsletter ? `<li><a href="#nl">Nhận báo giá tốt</a></li>` : ""}</ul></div>
       </div>
       <div class="disclose">
         <span>Một số liên kết là link tiếp thị liên kết (affiliate): Vun Vén có thể nhận hoa hồng khi bạn mua, bạn không trả thêm đồng nào. Giá mang tính tham khảo.</span>
@@ -438,4 +438,4 @@ function initProduct() {
 }
 
 /* ---------- khởi động theo trang ---------- */
-({ home: initHome, listing: initListing, review: initReview, product: initProduct })[document.body.dataset.page]?.();
+({ home: initHome, listing: initListing, review: initReview, product: initProduct, guide: () => renderChrome("du-lich") })[document.body.dataset.page]?.();
