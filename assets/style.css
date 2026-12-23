@@ -638,6 +638,8 @@ body{font-size:13.5px;line-height:1.5}
 .empty-box{margin:0;padding:18px 14px;border:1px dashed #E3D48A;border-radius:12px;background:#fff;color:var(--muted);font-size:13.5px;text-align:center}
 .posts .empty-box{grid-column:1/-1}
 .rows{display:grid;gap:8px}
+.sample{display:inline-block;margin-bottom:3px;padding:2px 9px;border-radius:999px;background:var(--ink);color:var(--y500);font-size:11.5px;font-weight:700;font-style:normal}
+div.row:hover{border-color:var(--line)}
 .row{display:flex;align-items:center;gap:12px;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:12px}
 .row:hover{border-color:var(--champ)}
 .row img{width:64px;height:64px;object-fit:cover;border-radius:8px;flex:none}
@@ -713,6 +715,38 @@ body{font-size:13.5px;line-height:1.5}
 .guide .mon p{margin:0}
 @media (max-width:520px){.guide .mon{gap:12px}.guide .mon img{width:96px;height:96px}}
 .guide .hinh figcaption,.guide .vid figcaption{margin-top:8px;font-size:13.5px;color:var(--soft);text-align:center}
+
+/* ---------- menu chính cùng hàng với logo ---------- */
+.mainnav{display:flex;align-items:center;gap:2px}
+.mainnav a{padding:7px 9px;border-radius:999px;font-size:13.5px;font-weight:600;white-space:nowrap}
+.mainnav a:hover{background:var(--paper)}
+.mainnav a.on{background:var(--y500)}
+.hdr .logo,.cat-btn,.hdr-act{flex:none}
+.hdr .search{min-width:0}
+.megamenu{left:auto;right:16px;top:calc(100% + 4px)}
+.megamenu a.on{background:var(--y100)}
+.megamenu .all{grid-column:1/-1;justify-content:center;color:var(--rose)}
+/* hẹp hơn 1080px: ô tìm xuống hàng riêng để menu không bị ép */
+@media (max-width:1080px){
+  .hdr-main{flex-wrap:wrap;height:auto;padding-top:8px;padding-bottom:8px;gap:7px 10px}
+  .hdr .logo{order:1}
+  .mainnav{order:2}
+  .cat-btn{order:3;margin-left:auto;display:flex}
+  .hdr-act{order:4;margin-left:0}
+  .search{order:5;flex-basis:100%}
+}
+@media (max-width:860px){
+  .cat-btn{width:40px;height:40px;padding:0;justify-content:center;border:0}
+  .cat-btn span,.hdr-act .lbl{display:none}
+}
+@media (max-width:720px){
+  .mainnav{order:5;flex-basis:100%;justify-content:space-between;gap:0;margin:0 -4px}
+  .mainnav a{padding:8px 5px;font-size:clamp(11.5px,3.45vw,13.5px)}
+  .search{order:6}
+  .megamenu{left:14px;right:14px;width:auto;max-height:70vh;overflow-y:auto}
+  .megamenu.open{display:grid!important}
+  .megamenu a{min-width:0;gap:8px;padding:7px;font-size:13px}
+}
 
 /* ---------- font tieng Viet 2026-12-21: mot font Be Vietnam Pro, dau khong bi cat ---------- */
 html{font-family:var(--font);text-rendering:optimizeLegibility;-webkit-text-size-adjust:100%}

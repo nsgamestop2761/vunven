@@ -10,8 +10,12 @@ const SHOW_OLD_HOME = false;
 /* ---------- 1. Kiếm thêm thu nhập (tin tuyển dụng) ----------
    { title: "Tên việc", pay: "Mức trả", place: "Nơi làm", time: "Giờ làm",
      desc: "Mô tả 1–2 câu", date: "23/12/2026", link: "link ứng tuyển" }
-   Chỉ bắt buộc title và link. Hết tuyển thì xoá dòng đó.            */
-const JOBS = [];
+   Chỉ bắt buộc title và link. Hết tuyển thì xoá dòng đó.
+   mau: true = tin mẫu, có nhãn "Tin mẫu", không có nút liên hệ. Có tin thật là tin mẫu tự ẩn. */
+const JOBS = [
+  { mau: true, title: "Phụ đóng gói hàng theo giờ", pay: "30.000₫/giờ", place: "Phường A, thành phố B", time: "Ca tối, 18:00 đến 21:00",
+    desc: "Xếp hàng vào hộp, dán nhãn. Không cần kinh nghiệm." }
+];
 
 /* ---------- 2. Vun vén nhà ----------
    Tin cho thuê (dán vào trong HOMES = [ ... ], ngăn nhau bằng dấu phẩy):
@@ -26,8 +30,14 @@ const JOBS = [];
    Nên có thêm: dien_tich_thuc_te_m2, ai_chiu_thue_phi, quy_hoach, duong_vao, so_phong_ngu, so_tang
 
    Ô bắt buộc bỏ trống thì trang ghi "Chưa ghi". Qua ngay_het_han thì tin tự ẩn.
+   mau: true = tin mẫu, tự ẩn khi có tin thật.
    Nhà đã cho thuê hoặc đã bán: thêm  xong: true                                      */
-const HOMES = [];
+const HOMES = [
+  { mau: true, loai: "thue", tieu_de: "Phòng trọ có gác, vệ sinh riêng", gia_thang: "3.000.000₫/tháng", dien_tich_m2: "20", phuong_xa: "Phường A", tinh_thanh: "thành phố B",
+    gia_dien: "3.500₫/kWh", gia_nuoc: "100.000₫/người", phi_khac: "Wifi, rác 100.000₫/tháng", tien_coc: "1 tháng",
+    gac: true, ve_sinh_rieng: true, gio_giac: "Tự do", cho_de_xe: "Có, miễn phí", nau_an: true,
+    ngay_dang: "Ngày đăng tin", ngay_het_han: "Ngày tin tự ẩn", vai_tro_nguoi_dang: "Chủ nhà" }
+];
 
 /* Link nhận tin nhà (Zalo, form…). Có link thì nút "Gửi tin nhà" và dòng báo tin sai mới hiện */
 const HOME_CONTACT = "";

@@ -133,15 +133,22 @@ function compareTable(p) {
 
 /* ---------- header & footer ---------- */
 function renderChrome(active) {
-  const hdr = document.getElementById("site-header");
+  const hdr = document.getElementById("site-header"), at = document.body.dataset.page === "home" ? "" : "./";
   if (hdr) hdr.innerHTML = `
   <div class="topbar"><b>Hoàn tiền · Deal</b> · Giá mua không đổi</div>
   <header class="hdr">
     <div class="wrap hdr-main" style="position:relative">
       <a href="./" class="logo"><img src="assets/logo.svg?v=20261223" alt="Vun Vén" width="266" height="64"></a>
-      <button class="cat-btn" id="catBtn" aria-expanded="false">${ICON.menu} Danh mục</button>
+      <nav class="mainnav" aria-label="Menu chính">
+        <a href="${CASHBACK}">Hoàn tiền</a>
+        <a href="${at}#kiem-them">Kiếm thêm thu nhập</a>
+        <a href="${at}#vun-ven-nha">Vun vén nhà</a>
+        <a href="blog.html"${["blog", "guide"].includes(document.body.dataset.page) ? ' class="on"' : ""}>Blog</a>
+      </nav>
+      <button class="cat-btn" id="catBtn" aria-expanded="false" aria-label="Danh mục sản phẩm">${ICON.menu}<span>Danh mục</span></button>
       <div class="megamenu" id="megamenu">
-        ${PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}"><img src="${imgSrc(p.img)}" alt="">${esc(p.name)}</a>`).join("")}
+        ${PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}"${active === p.id ? ' class="on"' : ""}><img src="${imgSrc(p.img)}" alt="">${esc(p.name)}</a>`).join("")}
+        <a href="danh-muc.html" class="all">Tất cả sản phẩm →</a>
       </div>
       <form class="search" action="danh-muc.html" role="search">
         <label class="sr" for="q">Tìm sản phẩm</label>
@@ -153,12 +160,6 @@ function renderChrome(active) {
         ${SHOW.newsletter ? `<a href="#nl" aria-label="Báo giá tốt">${ICON.mail}<span class="lbl">Báo giá tốt</span></a>` : ""}
       </nav>
     </div>
-    <nav class="navrow"><ul style="max-width:1320px">
-      ${active === "home" ? `<li><a href="https://hoantien.vunven.com">Hoàn tiền</a></li><li><a href="#kiem-them">Kiếm thêm thu nhập</a></li><li><a href="#vun-ven-nha">Vun vén nhà</a></li><li><a href="#blog">Blog</a></li>` : `      <li><a href="danh-muc.html" class="${active === "all" ? "on" : ""}">Tất cả</a></li>
-      <li><a href="blog.html" class="${active === "blog" ? "on" : ""}">Blog</a></li>
-      ${PERSONAS.map(p => `<li><a href="danh-muc.html?nhom=${p.id}" class="${active === p.id ? "on" : ""}">${esc(p.name)}</a></li>`).join("")}
-      ${SHOW.reviews ? `<li><a href="./#review">Review</a></li>` : ""}`}
-    </ul></nav>
   </header>`;
 
   const ftr = document.getElementById("site-footer");
@@ -223,9 +224,14 @@ const emptyBox = text => `<p class="empty-box">${esc(text)}</p>`;
 const outLink = url => /^https?:/.test(url) ? ' target="_blank" rel="noopener"' : "";
 const metaLine = list => list.filter(Boolean).map(esc).join(" · ");
 
+/* có tin thật thì bỏ tin mẫu */
+const realFirst = list => list.some(x => !x.mau) ? list.filter(x => !x.mau) : list;
+const sampleTag = '<i class="sample">Tin mẫu</i>';
+
 function drawJobs() {
-  document.getElementById("jobs").innerHTML = JOBS.length ? `<div class="rows">${JOBS.map(j => `
-    <a class="row" href="${esc(j.link)}"${outLink(j.link)}><span><b>${esc(j.title)}</b>${j.desc ? `<span class="d">${esc(j.desc)}</span>` : ""}<small>${metaLine([j.place, j.time, j.date])}</small></span>${j.pay ? `<strong>${esc(j.pay)}</strong>` : ""}</a>`).join("")}</div>`
+  const jobs = realFirst(JOBS);
+  document.getElementById("jobs").innerHTML = jobs.length ? `<div class="rows">${jobs.map(j => `
+    <${j.mau ? "div class=\"row\"" : `a class="row" href="${esc(j.link)}"${outLink(j.link)}`}><span>${j.mau ? sampleTag : ""}<b>${esc(j.title)}</b>${j.desc ? `<span class="d">${esc(j.desc)}</span>` : ""}<small>${metaLine([j.place, j.time, j.date])}</small></span>${j.pay ? `<strong>${esc(j.pay)}</strong>` : ""}</${j.mau ? "div" : "a"}>`).join("")}</div>`
     : emptyBox("Chưa có tin tuyển dụng.");
 }
 
@@ -243,23 +249,23 @@ function homeCard(x) {
   const facts = [...HOME_FIELDS[x.loai], ["vai_tro_nguoi_dang", "Người đăng", 1], ["ngay_dang", "Ngày đăng", 1], ["ngay_het_han", "Tin hết hạn", 1]]
     .filter(([k, , must]) => must || (x[k] !== undefined && x[k] !== ""));
   const phone = /^[\d\s.+()-]+$/.test(x.lien_he || ""), owner = /^chủ nhà$/i.test(x.vai_tro_nguoi_dang || "");
-  return `<details class="home-item"><summary>${pics[0] ? `<img src="${esc(imgSrc(pics[0]))}" alt="" loading="lazy">` : ""}<span><b>${esc(x.tieu_de)}</b><strong>${esc((rent ? x.gia_thang : x.gia_ban) || "Chưa ghi giá")}</strong><small>${metaLine([area && `${area} m²`, [x.phuong_xa, x.tinh_thanh].filter(Boolean).join(", ")])}</small>${x.xong ? `<em>${rent ? "Đã cho thuê" : "Đã bán"}</em>` : ""}</span></summary>
+  return `<details class="home-item"><summary>${pics[0] ? `<img src="${esc(imgSrc(pics[0]))}" alt="" loading="lazy">` : ""}<span>${x.mau ? sampleTag : ""}<b>${esc(x.tieu_de)}</b><strong>${esc((rent ? x.gia_thang : x.gia_ban) || "Chưa ghi giá")}</strong><small>${metaLine([area && `${area} m²`, [x.phuong_xa, x.tinh_thanh].filter(Boolean).join(", ")])}</small>${x.xong ? `<em>${rent ? "Đã cho thuê" : "Đã bán"}</em>` : ""}</span></summary>
     ${pics.length > 1 ? `<div class="home-pics">${pics.slice(1).map(p => `<img src="${esc(imgSrc(p))}" alt="" loading="lazy">`).join("")}</div>` : ""}
     <dl>${facts.map(([k, l]) => `<div><dt>${l}</dt><dd>${esc(x[k] === undefined || x[k] === "" ? "Chưa ghi" : val(x[k]))}</dd></div>`).join("")}</dl>
-    ${x.lien_he && !x.xong ? `<a class="btn gold block" href="${esc(phone ? "tel:" + x.lien_he.replace(/[^\d+]/g, "") : x.lien_he)}"${phone ? "" : outLink(x.lien_he)}>${phone ? "Gọi" : "Nhắn"} ${owner ? "chủ nhà" : "người đăng"}</a>` : ""}</details>`;
+    ${x.mau ? '<p class="hint">Tin mẫu để bạn xem cách trình bày, không có căn nhà này.</p>' : x.lien_he && !x.xong ? `<a class="btn gold block" href="${esc(phone ? "tel:" + x.lien_he.replace(/[^\d+]/g, "") : x.lien_he)}"${phone ? "" : outLink(x.lien_he)}>${phone ? "Gọi" : "Nhắn"} ${owner ? "chủ nhà" : "người đăng"}</a>` : ""}</details>`;
 }
 
 function drawHomes() {
   const box = document.getElementById("homes"), T = HOME_TEXT, TABS = [["thue", "Cho thuê"], ["ban", "Bán"]];
-  const live = HOMES.filter(x => HOME_FIELDS[x.loai] && !expired(x.ngay_het_han));
+  const live = realFirst(HOMES.filter(x => HOME_FIELDS[x.loai] && !expired(x.ngay_het_han))), real = live.some(x => !x.mau);
   let cur = live.some(x => x.loai === "thue") || !live.length ? "thue" : "ban";
   const draw = () => {
     const rows = live.filter(x => x.loai === cur);
-    box.innerHTML = `${live.length ? `<p class="hint">${esc(T.about)}</p>` : ""}<div class="chips">${TABS.map(([k, l]) => `<button type="button" data-type="${k}" aria-pressed="${k === cur}">${l}</button>`).join("")}</div>
+    box.innerHTML = `${real ? `<p class="hint">${esc(T.about)}</p>` : ""}<div class="chips">${TABS.map(([k, l]) => `<button type="button" data-type="${k}" aria-pressed="${k === cur}">${l}</button>`).join("")}</div>
       ${rows.length ? `<div class="rows">${rows.map(homeCard).join("")}</div>` : emptyBox(HOME_CONTACT ? T.emptyAsk : T.empty)}
       ${HOME_CONTACT ? `<a class="btn block" href="${esc(HOME_CONTACT)}"${outLink(HOME_CONTACT)}>Gửi tin nhà</a>` : ""}
       <p class="hint warn">${esc(T.deposit)}</p>
-      ${HOME_CONTACT && live.length ? `<p class="hint"><a href="${esc(HOME_CONTACT)}"${outLink(HOME_CONTACT)}>${esc(T.report)}</a></p>` : ""}
+      ${HOME_CONTACT && real ? `<p class="hint"><a href="${esc(HOME_CONTACT)}"${outLink(HOME_CONTACT)}>${esc(T.report)}</a></p>` : ""}
       ${askBox(HOME_ASK[cur === "thue" ? 0 : 1])}`;
   };
   box.onclick = e => { const b = e.target.closest("[data-type]"); if (b) { cur = b.dataset.type; draw(); box.querySelector(`[data-type=${cur}]`).focus(); } };
@@ -439,7 +445,7 @@ function initListing() {
 
   document.getElementById("filters").addEventListener("change", e => {
     const t = e.target;
-    if (t.name === "nhom") { st.nhom = t.value; const u = new URL(location); t.value === "all" ? u.searchParams.delete("nhom") : u.searchParams.set("nhom", t.value); history.replaceState(null, "", u); document.querySelectorAll(".navrow a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === (t.value === "all" ? "danh-muc.html" : `danh-muc.html?nhom=${t.value}`))); }
+    if (t.name === "nhom") { st.nhom = t.value; const u = new URL(location); t.value === "all" ? u.searchParams.delete("nhom") : u.searchParams.set("nhom", t.value); history.replaceState(null, "", u); document.querySelectorAll(".megamenu a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === (t.value === "all" ? "danh-muc.html" : `danh-muc.html?nhom=${t.value}`))); }
     if (t.name === "price") st.price = t.value;
     if (t.name === "shop") st.shops = [...document.querySelectorAll('input[name="shop"]:checked')].map(x => x.value);
     if (["top", "ship", "sale"].includes(t.name)) st[t.name] = t.checked;

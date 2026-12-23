@@ -31,6 +31,12 @@ const livePrice = id => {
   if (!v.length) fail(`không có giá thật cho sản phẩm "${id}"`);
   return Math.min(...v).toLocaleString("vi-VN") + "₫";
 };
+/* {{mua:id|Tên món}} → link tiếp thị mở thẳng món đó trên sàn, lấy từ assets/prices.js */
+const buyLink = (id, text) => {
+  const o = REAL.items[id] || {}, link = (o.tiktok || Object.values(o)[0] || {}).link;
+  if (!link) fail(`không có link mua cho sản phẩm "${id}"`);
+  return `[${text}](${link})`;
+};
 const imgPath = n => /^https?:|\//.test(n) ? n : `assets/img/${n}.jpg`;
 const abs = p => /^https?:/.test(p) ? p : `${SITE}/${p}`;
 
@@ -151,6 +157,21 @@ ${body}
 </html>
 `;
 
+/* ---------- khung hoàn tiền cuối mỗi bài: lấy mức hoàn từ khung ở trang chủ để hai chỗ luôn khớp ---------- */
+const HOAN = "https://hoantien.vunven.com";
+const home = read("index.html"), pick = re => (re.exec(home) || fail("không đọc được khung hoàn tiền trong index.html"))[1];
+const cashbackCard = `<aside class="cashback-card" aria-label="Hoàn tiền" style="margin:32px 0 16px">
+<div class="cb-main">
+<div class="cb-row"><h2>Bạn muốn được hoàn tiền?</h2></div>
+<p style="margin:6px 0 10px">Trước khi mua, bạn dán link món hàng vào trang hoàn tiền rồi mua qua link mới.</p>
+${pick(/(<div class="cb-offer">.*?<\/div>)/)}
+${pick(/(<p class="cb-rates">.*?<\/p>)/)}
+${pick(/(<p class="cb-note">.*?<\/p>)/)}
+</div>
+<a class="cb-cta" href="${HOAN}">Dán link nhận hoàn</a>
+</aside>
+`;
+
 /* ---------- đọc và viết từng bài ---------- */
 const NEED = ["tieu_de", "mo_ta", "loai", "ngay", "anh"];
 const src = join(ROOT, "bai-viet");
@@ -160,14 +181,15 @@ const posts = (existsSync(src) ? readdirSync(src) : []).filter(f => f.endsWith("
   const p = { slug: f.slice(0, -3), body: m[2] };
   for (const l of m[1].split("\n")) { const k = /^(\w+):\s*(.*)$/.exec(l); if (k) p[k[1]] = k[2].trim(); }
   for (const k of NEED) if (!p[k]) fail(`${f}: thiếu "${k}"`);
-  if (/shorten\.asia|isclix|shope\.ee|s\.shopee|s\.lazada/.test(raw)) p.tiep_thi = "co";   /* có link tiếp thị thì luôn báo */
+  if (/shorten\.asia|isclix|shope\.ee|s\.shopee|s\.lazada/.test(raw) || /\{\{mua:/.test(raw)) p.tiep_thi = "co";   /* có link tiếp thị thì luôn báo */
   if (!/^[a-z0-9-]+$/.test(p.slug)) fail(`${f}: tên file chỉ dùng chữ thường không dấu, số và gạch nối`);
   return p;
 }).filter(p => DRAFT_DIR || p.nhap !== "co");
 
 for (const p of posts) {
-  const md = p.body.replace(/\{\{gia:([\w-]+)\}\}/g, (_, id) => livePrice(id)).replace(/\{\{ngay_gia\}\}/g, priceDate);
+  const md = p.body.replace(/\{\{gia:([\w-]+)\}\}/g, (_, id) => livePrice(id)).replace(/\{\{mua:([\w-]+)\|([^}]+)\}\}/g, (_, id, t) => buyLink(id, t.trim())).replace(/\{\{ngay_gia\}\}/g, priceDate);
   if (!DRAFT_DIR && /CẦN KIỂM TRA/.test(md)) fail(`${p.slug}: còn chỗ ghi CẦN KIỂM TRA`);
+  if (/\{\{(gia|mua)/.test(md)) fail(`${p.slug}: viết sai {{gia:id}} hoặc {{mua:id|Tên món}}`);
   const list = blocks(md), url = `${SITE}/blog/${p.slug}`;
   if (p.video && !list.some(b => b.t === "video")) list.splice(list.findIndex(b => b.t === "p") + 1, 0, { t: "video" });
   const first = list.findIndex(b => b.t === "p") + 1;
@@ -179,7 +201,7 @@ for (const p of posts) {
   const note = notes ? `<p class="g-note">${notes}</p>\n` : "";
   const [btn, href] = (p.nut || "").split("|").map(x => x.trim());
   const buy = /^https?:/.test(href || "") && !/^https:\/\/([\w-]+\.)?vunven\.com/.test(href);
-  const cta = btn && href ? `<div class="cta-box"><a class="btn dark" href="${esc(href)}"${buy ? ' target="_blank" rel="nofollow sponsored noopener"' : ""}>${esc(btn)}</a></div>\n` : "";
+  const cta = btn && href && !href.startsWith(HOAN) ? `<div class="cta-box"><a class="btn dark" href="${esc(href)}"${buy ? ' target="_blank" rel="nofollow sponsored noopener"' : ""}>${esc(btn)}</a></div>\n` : "";
   const cover = imgPath(p.anh);
   const ld = { "@context": "https://schema.org", "@graph": [
     { "@type": "Article", headline: p.tieu_de, description: p.mo_ta, image: [abs(cover)], mainEntityOfPage: url, datePublished: vnDate(p.ngay), dateModified: vnDate(upd), inLanguage: "vi-VN", articleSection: p.loai,
@@ -193,8 +215,8 @@ for (const p of posts) {
 <h1>${esc(p.tieu_de)}</h1>
 <p class="meta">Vun Vén · Cập nhật <time datetime="${vnDate(upd)}">${upd}</time> · Đọc khoảng ${mins} phút</p>
 ${p.video ? "" : `<figure class="art-cover"><img src="${esc(cover)}" alt="${esc(p.anh_mo_ta || "")}" width="780" height="439" fetchpriority="high"></figure>\n`}<div class="prose">
-${render(list.slice(0, first), p)}${toc}${render(list.slice(first), p)}${cta}${note}</div>
-</article>` }));
+${render(list.slice(0, first), p)}${toc}${render(list.slice(first), p)}${cta}</div>
+${cashbackCard}${note}</article>` }));
 }
 
 /* ---------- thêm bài mới vào BLOG trong assets/noi-dung.js (bài đã có thì chỉ sửa tên, tóm tắt, ngày; giữ nguyên ghim) ---------- */

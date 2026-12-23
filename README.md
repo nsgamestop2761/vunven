@@ -70,10 +70,12 @@ nhap: co
 - Trong bài, một dòng `{{hinh:ten}} Chú thích` chèn hình `assets/img/blog/ten.svg`. Dòng `{{mon:id}} Đoạn chữ` đặt ảnh thật của sản phẩm cạnh đoạn đó.
 - `video`: không bắt buộc. Link YouTube hoặc TikTok đầy đủ. Có video thì phải có `kenh`.
 - `tiep_thi: co`: bài có link tiếp thị, trang tự thêm câu báo ở cuối bài. Bài có `{{gia:id}}` thì tự thêm ngày lấy giá ở đó luôn.
+- Khung hoàn tiền ở cuối bài do script tự thêm, mức hoàn lấy từ khung ở `index.html`. Sửa mức ở trang chủ thì chạy lại script.
 - `nhap: co`: đang viết, script bỏ qua. Xoá dòng này khi đăng.
 - `cap_nhat: 05/01/2027`: thêm khi sửa bài cũ.
 
 Dùng được: `**đậm**`, `[chữ](link)`, danh sách, bảng `| a | b |`, khung ghi chú `> ...`.
+`{{mua:massage|Máy massage cổ vai gáy}}` đặt link vào tên món, bấm là mở thẳng món đó trên TikTok Shop. Món nào nhắc tới để mua thì dùng cách này, đừng đặt link ở giá.
 `{{gia:massage}}` tự điền giá thật của sản phẩm, `{{ngay_gia}}` điền ngày lấy giá.
 Bài còn chữ "CẦN KIỂM TRA" thì script không cho đăng. Xem thử bài nháp: `node scripts/tao-blog.mjs --nhap=D:\xem-thu`.
 File `.md` nằm trong thư mục web nên ai có link cũng mở được sau khi đăng. Đừng để ghi chú riêng ở đó.
