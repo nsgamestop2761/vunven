@@ -11,7 +11,8 @@ const ICON = {
   shield: '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke-linecap="round"/></svg>',
   book: '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 21a2 2 0 0 1 2-2h13v2H6"/><path d="M9 7h6M9 11h6" stroke-linecap="round"/></svg>',
   tag: '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg>',
-  leaf: '<svg viewBox="0 0 24 24"><circle cx="12" cy="15.6" r="5.6" fill="#FFFCEB"/><circle cx="12" cy="15.6" r="4.3" fill="none" stroke="#8A5A00" stroke-width=".9" opacity=".85"/><text x="12" y="18" text-anchor="middle" font-family="Be Vietnam Pro,Arial,sans-serif" font-weight="800" font-size="6.6" fill="#8A5A00">đ</text><path d="M12 10.2V6.6" stroke="#8A5A00" stroke-width="1.6" stroke-linecap="round"/><path d="M12 8C10.5 5.3 8.2 4.5 6 4.9c.3 2.6 2.6 4.2 6 3.1z" fill="#8A5A00"/><path d="M12 7.1c1.3-2.8 3.5-3.9 6-3.5-.2 2.7-2.4 4.5-6 3.5z" fill="#FFC400"/></svg>',
+  /* biểu tượng đồng xu + 2 lá, không nền (bản đầy đủ: assets/favicon.svg) */
+  leaf: '<svg viewBox="12 4 40 56" aria-hidden="true"><g transform="translate(32 29.5) scale(.72) translate(-32 -41)"><path d="M32 41C31 27 23.5 17.5 10 16C10.5 30 18.5 39.5 32 41Z" fill="#2B2200"/><path d="M32 41C32.5 24.5 40 13 55 10C55.5 26 47.5 38.5 32 41Z" fill="#8A5A00"/></g><path d="M17 42A15 15 0 1 0 47 42A15 15 0 1 0 17 42ZM30.64 49.2Q29.48 49.2 28.62 48.73Q27.76 48.26 27.18 47.47Q26.6 46.68 26.32 45.7Q26.04 44.72 26.04 43.7Q26.04 42.68 26.32 41.7Q26.6 40.72 27.18 39.93Q27.76 39.14 28.62 38.67Q29.48 38.2 30.64 38.2Q31.68 38.2 32.33 38.54Q32.98 38.88 33.31 39.23Q33.64 39.58 33.68 39.66H33.84V37.6H31.3V35.46H33.84V33.8H37.26V35.46H38.84V37.6H37.26V49H33.84V47.74H33.68Q33.64 47.82 33.31 48.18Q32.98 48.54 32.33 48.87Q31.68 49.2 30.64 49.2ZM31.72 46.46Q32.46 46.46 32.95 46.05Q33.44 45.64 33.69 45.01Q33.94 44.38 33.94 43.7Q33.94 43.02 33.69 42.39Q33.44 41.76 32.95 41.35Q32.46 40.94 31.72 40.94Q30.98 40.94 30.48 41.35Q29.98 41.76 29.74 42.39Q29.5 43.02 29.5 43.7Q29.5 44.38 29.74 45.01Q29.98 45.64 30.48 46.05Q30.98 46.46 31.72 46.46Z" fill="#2B2200" fill-rule="evenodd"/></svg>',
   scale: '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 20h10M5 7h14"/><path d="m5 7-3 6a3 3 0 0 0 6 0L5 7zM19 7l-3 6a3 3 0 0 0 6 0l-3-6z"/></svg>',
   filter: '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>'
 };
@@ -20,6 +21,12 @@ const ICON = {
 const fmt = n => n.toLocaleString("vi-VN") + "₫";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const imgSrc = name => /^https?:|\//.test(name) ? name : `assets/img/${name}.jpg`;
+/* ảnh sản phẩm: có ảnh thật thì hiện, chưa có thì nói rõ */
+const photoHTML = (p, attrs = "") => p.photo ? `<img src="${esc(imgSrc(p.photo))}" alt="${esc(p.name)}" ${attrs}>`
+  : p.noPhoto ? `<span class="nophoto">${ICON.leaf}<small>Chưa có ảnh thật</small></span>`
+  : `<img src="${imgSrc(p.img)}" alt="Ảnh minh hoạ: ${esc(p.name)}" ${attrs}><span class="illus">Ảnh minh hoạ</span>`;
+/* món có nhiều phân loại: giá đang có là giá thấp nhất */
+const priceHTML = p => `${p.range ? '<small class="from">Từ </small>' : ""}${fmt(p.price)}`;
 const mfmt = n => n >= 1e6 ? (n / 1e6).toFixed(n % 1e6 ? 1 : 0).replace(".", ",").replace(",0", "") + " triệu" : Math.round(n / 1000) + "k";
 const kfmt = n => n >= 1000 ? (n / 1000).toFixed(1).replace(".", ",").replace(",0", "") + "k" : String(n);
 const off = p => p.oldPrice ? Math.round((1 - p.price / p.oldPrice) * 100) : 0;
@@ -48,6 +55,8 @@ PERSONAS.forEach(per => per.products.forEach(p => {
 const SHOW = { samples: false, reviews: false, newsletter: false };
 const isReal = p => Object.values(p.link || {}).some(u => /^https?:\/\//i.test(u));
 if (!SHOW.samples) PERSONAS.forEach(per => { per.products = per.products.filter(isReal); });
+/* món hết hàng nằm cuối nhóm */
+PERSONAS.forEach(per => per.products.sort((x, y) => !!x.outOfStock - !!y.outOfStock));
 const ALL = PERSONAS.flatMap(per => per.products.map(p => ({ ...p, persona: per.id })));
 const productById = id => ALL.find(p => p.id === id);
 const personaById = id => PERSONAS.find(p => p.id === id);
@@ -56,6 +65,9 @@ const shopsOf = p => Object.keys(SHOPS).filter(k => p.link && p.link[k]);
 const mainHref = p => `san-pham.html?id=${p.id}`;
 const isExternal = () => false;
 const gap = p => (p.maxPrice || p.price) - p.price;
+/* Chữ "so giá", "rẻ nhất" chỉ hiện khi món có giá thật từ 2 sàn trở lên */
+const multi = p => p.offers.length > 1;
+const CASHBACK = "https://hoantien.vunven.com";
 const EXT = 'target="_blank" rel="nofollow sponsored noopener"';
 
 /* ---------- saved (yêu thích) ---------- */
@@ -88,18 +100,18 @@ function productCard(p) {
   return `
   <article class="pcard">
     <a class="pimg" href="${mainHref(p)}" ${isExternal(p) ? EXT : ""}>
-      <img src="${imgSrc(p.img)}" alt="${esc(p.name)}" loading="lazy" width="640" height="640">
-      ${p.badge ? `<span class="pbadge ${p.badge === "Bán chạy" ? "" : "alt"}">${esc(p.badge)}</span>` : ""}
+      ${photoHTML(p, 'loading="lazy" width="640" height="640"')}
+      ${p.outOfStock ? `<span class="pbadge oos">Tạm hết hàng</span>` : p.badge ? `<span class="pbadge ${p.badge === "Bán chạy" ? "" : "alt"}">${esc(p.badge)}</span>` : ""}
       ${SHOW.reviews && p.review ? `<span class="rv-flag">${ICON.check.replace('class="i"', 'width="14" height="14"')} Có bài review</span>` : ""}
     </a>
     <button class="heart ${Saved.has(p.id) ? "on" : ""}" data-save="${p.id}" aria-pressed="${Saved.has(p.id)}" aria-label="Lưu ${esc(p.name)}">${ICON.heart}</button>
     <div class="pbody">
       <a class="ptitle" href="${mainHref(p)}" ${isExternal(p) ? EXT : ""}>${esc(p.name)}</a>
       <div class="rate">${rateLine(p)}</div>
-      <div class="price"><b>${fmt(p.price)}</b>${p.oldPrice ? `<em>-${d}%</em><s>${fmt(p.oldPrice)}</s>` : ""}</div>
+      <div class="price"><b>${priceHTML(p)}</b>${p.oldPrice ? `<em>-${d}%</em><s>${fmt(p.oldPrice)}</s>` : ""}</div>
       ${p.oldPrice ? `<div class="save">Tiết kiệm ${mfmt(p.oldPrice - p.price)} so với giá gốc</div>` : ""}
       <div class="pmeta"><span>${p.offers.length > 1 ? "Rẻ nhất ở" : "Có trên"} <b>${SHOPS[p.bestShop].name}</b></span>${p.freeship ? `<span>·</span><span class="ship">Freeship</span>` : ""}</div>
-      <a class="cmp-btn" href="${mainHref(p)}">${ICON.scale}${p.offers.length > 1 ? `So giá ${p.offers.length} sàn${gap(p) ? ` · chênh ${mfmt(gap(p))}` : ""}` : "Xem chi tiết"}</a>
+      <a class="cmp-btn" href="${mainHref(p)}">${p.offers.length > 1 ? `${ICON.scale}So giá ${p.offers.length} sàn${gap(p) ? ` · chênh ${mfmt(gap(p))}` : ""}` : "Xem chi tiết"}</a>
     </div>
   </article>`;
 }
@@ -108,11 +120,11 @@ function productCard(p) {
 function compareTable(p) {
   return `
   <div class="cmp-table">
-    <div class="cmp-h"><b>${ICON.scale} ${p.offers.length > 1 ? `So giá ${p.offers.length} sàn` : "Giá hiện tại"}</b><span>${p.live ? `Tự cập nhật ${UPDATED_AT}` : `Giá nhập tay ${PRICE_UPDATED}`}</span></div>
+    <div class="cmp-h"><b>${multi(p) ? ICON.scale : ICON.tag} ${p.offers.length > 1 ? `So giá ${p.offers.length} sàn` : "Giá hiện tại"}</b><span>${p.live ? `Cập nhật ${UPDATED_AT}` : `Giá nhập tay ${PRICE_UPDATED}`}</span></div>
     ${p.offers.map(([k, v], i) => `
     <a class="cmp-row ${i === 0 ? "best" : ""}" href="${esc(p.link[k])}" ${EXT}>
       <span class="sn">${SHOPS[k].name}${i === 0 && p.offers.length > 1 ? `<em>Rẻ nhất</em>` : ""}${p.notes && p.notes[k] ? `<small>${esc(p.notes[k])}</small>` : ""}</span>
-      <span class="pr"><b>${fmt(v)}</b>${i ? `<small>đắt hơn ${mfmt(v - p.price)}</small>` : p.offers.length > 1 ? `<small>tiết kiệm tới ${mfmt(gap(p))}</small>` : ""}</span>
+      <span class="pr"><b>${v === p.price ? priceHTML(p) : fmt(v)}</b>${i ? `<small>đắt hơn ${mfmt(v - p.price)}</small>` : p.offers.length > 1 ? `<small>tiết kiệm tới ${mfmt(gap(p))}</small>` : ""}</span>
       <span class="go">Đến sàn ›</span>
     </a>`).join("")}
     <p class="cmp-note">Giá trên sàn đổi theo giờ và voucher — bấm vào để xem giá mới nhất trước khi đặt.</p>
@@ -126,7 +138,7 @@ function renderChrome(active) {
   <div class="topbar"><b>Hoàn tiền · Deal</b> · Giá mua không đổi</div>
   <header class="hdr">
     <div class="wrap hdr-main" style="position:relative">
-      <a href="./" class="logo"><span class="mark">${ICON.leaf}</span>Vun Vén</a>
+      <a href="./" class="logo"><img src="assets/logo.svg?v=20261223" alt="Vun Vén" width="266" height="64"></a>
       <button class="cat-btn" id="catBtn" aria-expanded="false">${ICON.menu} Danh mục</button>
       <div class="megamenu" id="megamenu">
         ${PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}"><img src="${imgSrc(p.img)}" alt="">${esc(p.name)}</a>`).join("")}
@@ -142,9 +154,10 @@ function renderChrome(active) {
       </nav>
     </div>
     <nav class="navrow"><ul style="max-width:1320px">
-      <li><a href="danh-muc.html" class="${active === "all" ? "on" : ""}">Tất cả</a></li>
+      ${active === "home" ? `<li><a href="https://hoantien.vunven.com">Hoàn tiền</a></li><li><a href="#kiem-them">Kiếm thêm thu nhập</a></li><li><a href="#vun-ven-nha">Vun vén nhà</a></li><li><a href="#blog">Blog</a></li>` : `      <li><a href="danh-muc.html" class="${active === "all" ? "on" : ""}">Tất cả</a></li>
+      <li><a href="blog.html" class="${active === "blog" ? "on" : ""}">Blog</a></li>
       ${PERSONAS.map(p => `<li><a href="danh-muc.html?nhom=${p.id}" class="${active === p.id ? "on" : ""}">${esc(p.name)}</a></li>`).join("")}
-      ${SHOW.reviews ? `<li><a href="./#review">Review</a></li>` : ""}
+      ${SHOW.reviews ? `<li><a href="./#review">Review</a></li>` : ""}`}
     </ul></nav>
   </header>`;
 
@@ -159,17 +172,30 @@ function renderChrome(active) {
   <footer class="ftr">
     <div class="wrap">
       <div class="fcols">
-        <div><a href="./" class="logo"><span class="mark">${ICON.leaf}</span>Vun Vén</a><p class="about">Hoàn tiền và deal giá tốt, gọn một chỗ.</p></div>
+        <div><a href="./" class="logo"><img src="assets/logo.svg?v=20261223" alt="Vun Vén" width="266" height="64"></a><p class="about">Hoàn tiền và deal giá tốt, gọn một chỗ.</p></div>
         <div><h4>Mua theo nhu cầu</h4><ul>${PERSONAS.slice(0, 5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
         <div><h4 aria-hidden="true">&nbsp;</h4><ul>${PERSONAS.slice(5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
-        <div><h4>Vun Vén</h4><ul>${SHOW.reviews ? `<li><a href="./#review">Bài review</a></li>` : ""}<li><a href="./#cach-chon">Cách tụi mình chọn đồ</a></li><li><a href="huong-dan-dat-trip-com.html">Hướng dẫn đặt Trip.com</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li>${SHOW.newsletter ? `<li><a href="#nl">Nhận báo giá tốt</a></li>` : ""}</ul></div>
+        <div><h4>Vun Vén</h4><ul>${SHOW.reviews ? `<li><a href="./#review">Bài review</a></li>` : ""}<li><a href="./#kiem-them">Kiếm thêm thu nhập</a></li><li><a href="./#vun-ven-nha">Vun vén nhà</a></li><li><a href="blog.html">Blog</a></li><li><a href="danh-muc.html">Tất cả sản phẩm</a></li><li><a href="huong-dan-dat-trip-com.html">Hướng dẫn đặt Trip.com</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li>${SHOW.newsletter ? `<li><a href="#nl">Nhận báo giá tốt</a></li>` : ""}</ul></div>
       </div>
       <div class="disclose">
         <span>Một số liên kết là link tiếp thị liên kết (affiliate): Vun Vén có thể nhận hoa hồng khi bạn mua, bạn không trả thêm đồng nào. Giá mang tính tham khảo.</span>
-        <span>© 2026 Vun Vén · Ảnh minh hoạ: Unsplash</span>
+        <span>© 2026 Vun Vén · Ảnh sản phẩm: từ shop trên TikTok Shop · Ảnh nhóm: Unsplash</span>
       </div>
     </div>
   </footer>`;
+
+  /* thanh menu dưới trên điện thoại, có ở mọi trang */
+  if (!document.querySelector(".bottom-nav")) {
+    const home = document.body.dataset.page === "home", saved = new URLSearchParams(location.search).get("saved") === "1";
+    const on = c => c ? 'class="on" aria-current="page"' : "";
+    const nav = document.createElement("nav");
+    nav.className = "bottom-nav"; nav.setAttribute("aria-label", "Điều hướng");
+    nav.innerHTML = `<a href="./" ${on(home)}><b>⌂</b>Trang chủ</a>
+      <a href="danh-muc.html" ${on(document.body.dataset.page === "listing" && !saved)}><b>%</b>Deal</a>
+      <a href="https://hoantien.vunven.com"><b>₫</b>Hoàn tiền</a>
+      <a href="danh-muc.html?saved=1" ${on(saved)}><b>♡</b>Đã lưu</a>`;
+    document.body.appendChild(nav);
+  }
 
   const btn = document.getElementById("catBtn"), mm = document.getElementById("megamenu");
   if (btn) {
@@ -186,8 +212,115 @@ function renderChrome(active) {
 /* =========================================================
    TRANG CHỦ
    ========================================================= */
+/* link YouTube/TikTok đầy đủ → khung nhúng; link khác trả về null */
+function videoEmbed(url) {
+  let m = /(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/.exec(url || "");
+  if (m) return { src: `https://www.youtube-nocookie.com/embed/${m[1]}`, thumb: `https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg`, tall: /\/shorts\//.test(url) };
+  m = /tiktok\.com\/(?:@[\w.-]+\/video|player\/v1)\/(\d+)/.exec(url || "");
+  return m ? { src: `https://www.tiktok.com/player/v1/${m[1]}`, thumb: "", tall: true } : null;
+}
+const emptyBox = text => `<p class="empty-box">${esc(text)}</p>`;
+const outLink = url => /^https?:/.test(url) ? ' target="_blank" rel="noopener"' : "";
+const metaLine = list => list.filter(Boolean).map(esc).join(" · ");
+
+function drawJobs() {
+  document.getElementById("jobs").innerHTML = JOBS.length ? `<div class="rows">${JOBS.map(j => `
+    <a class="row" href="${esc(j.link)}"${outLink(j.link)}><span><b>${esc(j.title)}</b>${j.desc ? `<span class="d">${esc(j.desc)}</span>` : ""}<small>${metaLine([j.place, j.time, j.date])}</small></span>${j.pay ? `<strong>${esc(j.pay)}</strong>` : ""}</a>`).join("")}</div>`
+    : emptyBox("Chưa có tin tuyển dụng.");
+}
+
+/* [khoá, nhãn, bắt buộc] */
+const HOME_FIELDS = {
+  thue: [["gia_dien", "Điện", 1], ["gia_nuoc", "Nước", 1], ["phi_khac", "Phí khác", 1], ["tien_coc", "Tiền cọc", 1], ["gac", "Gác"], ["ve_sinh_rieng", "Vệ sinh riêng"], ["gio_giac", "Giờ giấc"], ["cho_de_xe", "Chỗ để xe"], ["nau_an", "Nấu ăn"], ["thu_cung", "Thú cưng"], ["noi_that", "Nội thất"], ["ngay_vao_o", "Ngày vào ở"], ["thoat_nan", "Lối thoát nạn"]],
+  ban: [["gia_moi_m2", "Giá mỗi m²", 1], ["giay_to", "Giấy tờ", 1], ["dang_the_chap", "Đang thế chấp", 1], ["kieu_dung_ten", "Đứng tên", 1], ["dien_tich_thuc_te_m2", "Diện tích thực tế (m²)"], ["ai_chiu_thue_phi", "Thuế, phí"], ["quy_hoach", "Quy hoạch"], ["duong_vao", "Đường vào"], ["so_phong_ngu", "Phòng ngủ"], ["so_tang", "Số tầng"]]
+};
+const expired = s => { const m = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(s || ""); return !!m && new Date(+m[3], m[2] - 1, +m[1] + 1) <= new Date(); };
+const askBox = x => `<details class="ck"><summary>${esc(x.title)}</summary><ul>${x.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>${x.note ? `<p>${esc(x.note)}</p>` : ""}</details>`;
+
+function homeCard(x) {
+  const rent = x.loai === "thue", pics = [].concat(x.anh || []).filter(Boolean), area = rent ? x.dien_tich_m2 : x.dien_tich_theo_so_m2;
+  const val = v => v === true ? "Có" : v === false ? "Không" : v;
+  const facts = [...HOME_FIELDS[x.loai], ["vai_tro_nguoi_dang", "Người đăng", 1], ["ngay_dang", "Ngày đăng", 1], ["ngay_het_han", "Tin hết hạn", 1]]
+    .filter(([k, , must]) => must || (x[k] !== undefined && x[k] !== ""));
+  const phone = /^[\d\s.+()-]+$/.test(x.lien_he || ""), owner = /^chủ nhà$/i.test(x.vai_tro_nguoi_dang || "");
+  return `<details class="home-item"><summary>${pics[0] ? `<img src="${esc(imgSrc(pics[0]))}" alt="" loading="lazy">` : ""}<span><b>${esc(x.tieu_de)}</b><strong>${esc((rent ? x.gia_thang : x.gia_ban) || "Chưa ghi giá")}</strong><small>${metaLine([area && `${area} m²`, [x.phuong_xa, x.tinh_thanh].filter(Boolean).join(", ")])}</small>${x.xong ? `<em>${rent ? "Đã cho thuê" : "Đã bán"}</em>` : ""}</span></summary>
+    ${pics.length > 1 ? `<div class="home-pics">${pics.slice(1).map(p => `<img src="${esc(imgSrc(p))}" alt="" loading="lazy">`).join("")}</div>` : ""}
+    <dl>${facts.map(([k, l]) => `<div><dt>${l}</dt><dd>${esc(x[k] === undefined || x[k] === "" ? "Chưa ghi" : val(x[k]))}</dd></div>`).join("")}</dl>
+    ${x.lien_he && !x.xong ? `<a class="btn gold block" href="${esc(phone ? "tel:" + x.lien_he.replace(/[^\d+]/g, "") : x.lien_he)}"${phone ? "" : outLink(x.lien_he)}>${phone ? "Gọi" : "Nhắn"} ${owner ? "chủ nhà" : "người đăng"}</a>` : ""}</details>`;
+}
+
+function drawHomes() {
+  const box = document.getElementById("homes"), T = HOME_TEXT, TABS = [["thue", "Cho thuê"], ["ban", "Bán"]];
+  const live = HOMES.filter(x => HOME_FIELDS[x.loai] && !expired(x.ngay_het_han));
+  let cur = live.some(x => x.loai === "thue") || !live.length ? "thue" : "ban";
+  const draw = () => {
+    const rows = live.filter(x => x.loai === cur);
+    box.innerHTML = `${live.length ? `<p class="hint">${esc(T.about)}</p>` : ""}<div class="chips">${TABS.map(([k, l]) => `<button type="button" data-type="${k}" aria-pressed="${k === cur}">${l}</button>`).join("")}</div>
+      ${rows.length ? `<div class="rows">${rows.map(homeCard).join("")}</div>` : emptyBox(HOME_CONTACT ? T.emptyAsk : T.empty)}
+      ${HOME_CONTACT ? `<a class="btn block" href="${esc(HOME_CONTACT)}"${outLink(HOME_CONTACT)}>Gửi tin nhà</a>` : ""}
+      <p class="hint warn">${esc(T.deposit)}</p>
+      ${HOME_CONTACT && live.length ? `<p class="hint"><a href="${esc(HOME_CONTACT)}"${outLink(HOME_CONTACT)}>${esc(T.report)}</a></p>` : ""}
+      ${askBox(HOME_ASK[cur === "thue" ? 0 : 1])}`;
+  };
+  box.onclick = e => { const b = e.target.closest("[data-type]"); if (b) { cur = b.dataset.type; draw(); box.querySelector(`[data-type=${cur}]`).focus(); } };
+  draw();
+}
+
+function drawChecklist() {
+  const box = document.getElementById("homeCheck"), KEY = "vv-nha";
+  if (!HOME_CHECKLIST.length) { box.innerHTML = emptyBox("Danh sách đang soạn."); return; }
+  let done; try { done = new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch { done = new Set(); }
+  const key = (g, i) => `${g.group}|${i.name}`, keys = g => g.items.map(i => key(g, i)), all = HOME_CHECKLIST.flatMap(keys);
+  const has = list => `${list.filter(k => done.has(k)).length}/${list.length}`;
+  box.innerHTML = `<p class="hint">${esc(HOME_TEXT.checkIntro)}</p><div class="ck-top"><b id="ckCount"></b><button type="button" id="ckClear">Bỏ hết dấu</button></div>`
+    + HOME_CHECKLIST.map(g => `<details class="ck"><summary>${esc(g.group)} <small data-count></small></summary><p>${esc(g.note)}</p>${g.items.map(i =>
+      `<div class="ck-row"><label><input type="checkbox" value="${esc(key(g, i))}"><span><b>${esc(i.name)}</b><small>${esc(i.note)}</small></span></label>${i.link ? `<a href="${esc(i.link)}" ${EXT}>Xem món</a>` : ""}</div>`).join("")}</details>`).join("")
+    + askBox(HOME_SKIP)
+    + (HOME_CHECKLIST.some(g => g.items.some(i => i.link)) ? `<p class="hint">${esc(HOME_TEXT.affiliate)}</p>` : "");
+  const sync = () => {
+    box.querySelectorAll("input").forEach(i => { i.checked = done.has(i.value); });
+    box.querySelectorAll("[data-count]").forEach((el, n) => { el.textContent = has(keys(HOME_CHECKLIST[n])); });
+    document.getElementById("ckCount").textContent = `Đã có ${has(all)} món`;
+    document.getElementById("ckClear").hidden = !all.some(k => done.has(k));
+  };
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify([...done])); } catch {} sync(); };
+  box.onchange = e => { e.target.checked ? done.add(e.target.value) : done.delete(e.target.value); save(); };
+  document.getElementById("ckClear").onclick = () => { done.clear(); save(); };
+  sync();
+}
+
+/* bấm mới tải video để trang nhẹ (trang chủ và bài blog) */
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-video]"); if (!b) return;
+  const d = document.createElement("div");
+  d.className = "ph" + (b.dataset.tall === "true" ? " tall" : "");
+  d.innerHTML = `<iframe src="${esc(b.dataset.video)}" title="${esc(b.getAttribute("aria-label"))}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  b.replaceWith(d);
+});
+
+function drawBlog() {
+  const box = document.getElementById("blogPosts"), all = document.getElementById("blogAll");
+  if (BLOG_PAGE) { all.href = BLOG_PAGE; all.hidden = false; }
+  if (!BLOG.length) { box.innerHTML = emptyBox("Chưa có bài nào."); return; }
+  const top = BLOG.filter(b => b.pinned).slice(0, 3), latest = BLOG.filter(b => !top.includes(b)).slice(0, 3);
+  box.innerHTML = [...top, ...latest].map(b => {
+    const v = videoEmbed(b.video), img = b.cover ? imgSrc(b.cover) : v ? v.thumb : "";
+    const pic = `${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : `<span class="nophoto">${ICON.leaf}</span>`}${top.includes(b) ? `<span class="pbadge">${esc(PINNED_LABEL)}</span>` : ""}`;
+    const text = `<span class="kicker">${esc(b.kind || "Review")}</span><h3>${esc(b.title)}</h3>${b.desc ? `<p>${esc(b.desc)}</p>` : ""}<div class="m">${metaLine([b.channel && `Video: ${b.channel}`, b.date])}</div>`;
+    const link = b.url ? `href="${esc(b.url)}"${outLink(b.url)}` : "";
+    return `<article class="post">
+      ${v ? `<button type="button" class="ph" data-video="${esc(v.src)}" data-tall="${v.tall}" aria-label="Xem video: ${esc(b.title)}">${pic}<span class="play" aria-hidden="true">▶</span></button>` : link ? `<a class="ph" ${link} tabindex="-1" aria-hidden="true">${pic}</a>` : `<div class="ph">${pic}</div>`}
+      ${link ? `<a class="b" ${link}>${text}</a>` : `<div class="b">${text}</div>`}</article>`;
+  }).join("");
+}
+
 function initHome() {
   renderChrome("home");
+  drawJobs(); drawHomes(); drawChecklist(); drawBlog();
+
+  const old = document.getElementById("oldHome");
+  if (!SHOW_OLD_HOME) return;
+  if (old) old.replaceWith(old.content);
   const whoEl=document.getElementById("whoChips"); if(whoEl) whoEl.innerHTML = PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a>`).join("");
   document.getElementById("tiles").innerHTML = PERSONAS.map(p => `
     <a class="tile" href="danh-muc.html?nhom=${p.id}"><img src="${imgSrc(p.img)}" alt="" loading="lazy"><span class="lbl"><b>${esc(p.name)}</b><small>${p.products.length} món chọn lọc</small></span></a>`).join("");
@@ -210,14 +343,19 @@ function initHome() {
     else st.closest(".stat").remove();
   }
 
-  const best = [...ALL].filter(p => p.badge === "Bán chạy" || p.sold >= 100000).sort((a, b) => pop(b) - pop(a)).slice(0, 5);
-  document.getElementById("bestGrid").innerHTML = best.map(productCard).join("");
-
-  const discounted = [...ALL].filter(p => p.oldPrice).sort((a, b) => off(b) - off(a));
-  const deals = [...discounted, ...[...ALL].filter(p => !p.oldPrice).sort((a, b) => pop(b) - pop(a))].slice(0, 5);
+  const discounted = [...ALL].filter(p => p.oldPrice && !p.outOfStock).sort((a, b) => off(b) - off(a));
+  const deals = [...discounted, ...[...ALL].filter(p => !p.oldPrice && !p.outOfStock).sort((a, b) => pop(b) - pop(a))].slice(0, 5);
+  document.getElementById("dealDate").textContent = `giá ngày ${UPDATED_AT.split(" ").pop()}`;
   const dealGrid = document.getElementById("dealGrid");
   if (deals.length) dealGrid.innerHTML = deals.map(productCard).join("");
   else dealGrid.closest("section").remove();
+
+  /* "Được tin dùng": bỏ những món đã hiện ở "Giá tốt hôm nay" */
+  const shown = new Set(deals.map(p => p.id));
+  const best = [...ALL].filter(p => !shown.has(p.id) && !p.outOfStock && (p.badge === "Bán chạy" || p.sold >= 100000)).sort((a, b) => pop(b) - pop(a)).slice(0, 5);
+  const bestGrid = document.getElementById("bestGrid");
+  if (best.length) bestGrid.innerHTML = best.map(productCard).join("");
+  else bestGrid.closest("section").remove();
 
   if (!SHOW.reviews) { const rv = document.getElementById("review"); if (rv) rv.remove(); return; }
 
@@ -233,6 +371,13 @@ function initHome() {
 /* =========================================================
    TRANG DANH MỤC
    ========================================================= */
+/* mô tả và địa chỉ chính riêng cho từng nhóm */
+function setMeta(desc, path) {
+  const put = (sel, tag, attrs) => { let el = document.head.querySelector(sel); if (!el) { el = document.createElement(tag); document.head.appendChild(el); } for (const k in attrs) el.setAttribute(k, attrs[k]); };
+  put('meta[name="description"]', "meta", { name: "description", content: desc });
+  put('link[rel="canonical"]', "link", { rel: "canonical", href: `https://vunven.com/${path}` });
+}
+
 function initListing() {
   const params = new URLSearchParams(location.search);
   const st = { nhom: personaById(params.get("nhom")) ? params.get("nhom") : "all", q: (params.get("q") || "").trim(), saved: params.get("saved") === "1", price: "all", shops: [], top: false, ship: false, sale: false, sort: "rel" };
@@ -242,13 +387,17 @@ function initListing() {
   const priceOk = (v, p) => v === "all" || (v === "lt500" ? p < 5e5 : v === "gt2tr" ? p > 2e6 : p >= 5e5 && p <= 2e6);
   const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d");
 
+  /* lọc theo sàn, xếp theo chênh giá: chỉ hiện khi có giá từ nhiều sàn */
+  const usedShops = Object.entries(SHOPS).filter(([k]) => ALL.some(p => p.offers.some(o => o[0] === k)));
+  if (!ALL.some(multi)) document.querySelector('#sort option[value="gap"]').remove();
+
   document.getElementById("filters").innerHTML = `
     <div class="fgroup"><h3>Nhu cầu</h3>
       <label><input type="radio" name="nhom" value="all" ${st.nhom === "all" ? "checked" : ""}> Tất cả</label>
       ${PERSONAS.map(p => `<label><input type="radio" name="nhom" value="${p.id}" ${st.nhom === p.id ? "checked" : ""}> ${esc(p.name)}</label>`).join("")}
     </div>
     <div class="fgroup"><h3>Giá</h3>${PRICES.map(([v, l]) => `<label><input type="radio" name="price" value="${v}" ${v === "all" ? "checked" : ""}> ${l}</label>`).join("")}</div>
-    <div class="fgroup"><h3>Sàn</h3>${Object.entries(SHOPS).map(([k, s]) => `<label><input type="checkbox" name="shop" value="${k}"> ${s.name}</label>`).join("")}</div>
+    ${usedShops.length > 1 ? `<div class="fgroup"><h3>Sàn</h3>${usedShops.map(([k, s]) => `<label><input type="checkbox" name="shop" value="${k}"> ${s.name}</label>`).join("")}</div>` : ""}
     <div class="fgroup"><h3>Tuỳ chọn</h3>
       ${ALL.some(p => p.oldPrice) ? `<label><input type="checkbox" name="sale"> Đang giảm giá</label>` : ""}
       <label><input type="checkbox" name="ship"> Freeship</label>
@@ -264,13 +413,14 @@ function initListing() {
     if (st.saved) { title = "Đồ bạn đã lưu"; desc = "Bấm vào trái tim trên mỗi sản phẩm để lưu lại xem sau. Danh sách lưu trên trình duyệt này."; }
     head.innerHTML = `${per && !st.q && !st.saved ? `<img src="${imgSrc(per.img)}" alt="">` : ""}
       <div style="flex:1"><h1>${esc(title)}</h1><p>${esc(desc)}</p>${per && !st.q && !st.saved ? `<div class="chips">${per.needs.map(n => `<span class="chip">${esc(n)}</span>`).join("")}</div>` : ""}</div>
-      ${per && !st.q && !st.saved ? (() => { const ps = per.products, need = ps.slice(0, 2).reduce((a, x) => a + x.price, 0), all = ps.reduce((a, x) => a + x.price, 0), saved = ps.reduce((a, x) => a + (x.oldPrice ? x.oldPrice - x.price : 0), 0);
-        return `<div class="budget"><small>Ngân sách gợi ý</small><div><b>${fmt(need)}</b><span>2 món cần nhất</span></div><div><b>${fmt(all)}</b><span>đủ cả bộ ${ps.length} món</span></div>${saved ? `<em>Đang rẻ hơn giá gốc ${mfmt(saved)}</em>` : ""}</div>`; })() : ""}`;
+      ${per && !st.q && !st.saved ? (() => { const ps = per.products.filter(x => !x.outOfStock), from = ps.some(x => x.range) ? "Từ " : "", need = ps.slice(0, 2).reduce((a, x) => a + x.price, 0), all = ps.reduce((a, x) => a + x.price, 0), saved = ps.reduce((a, x) => a + (x.oldPrice ? x.oldPrice - x.price : 0), 0);
+        return `<div class="budget"><small>Ngân sách gợi ý</small><div><b>${from}${fmt(need)}</b><span>2 món cần nhất</span></div><div><b>${from}${fmt(all)}</b><span>đủ cả bộ ${ps.length} món</span></div>${saved ? `<em>Đang rẻ hơn giá gốc ${mfmt(saved)}</em>` : ""}</div>`; })() : ""}`;
     const sk = document.getElementById("skipBox");
     sk.innerHTML = per && !st.q && !st.saved ? `<h3>Đừng phí tiền vào…</h3><ul>${per.skip.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
     sk.style.display = sk.innerHTML ? "" : "none";
     document.getElementById("crumbName").textContent = st.saved ? "Đã lưu" : per ? per.name : "Tất cả";
     document.title = `${title} — Vun Vén`;
+    setMeta(desc, per && !st.q && !st.saved ? `danh-muc?nhom=${per.id}` : "danh-muc");
 
     const savedIds = Saved.get();
     let list = ALL.filter(p =>
@@ -317,16 +467,16 @@ function initReview() {
     <div class="crumbs"><a href="./">Trang chủ</a> › <a href="danh-muc.html?nhom=${per.id}">${esc(per.name)}</a> › Review</div>
     <div class="pdp">
       <div class="gallery">
-        <div class="main"><img src="${imgSrc(p.img)}" alt="${esc(p.name)}"></div>
+        <div class="main">${photoHTML(p)}</div>
         <button class="heart ${Saved.has(p.id) ? "on" : ""}" data-save="${p.id}" aria-label="Lưu">${ICON.heart}</button>
       </div>
       <div class="buybox">
-        ${p.badge ? `<span class="tag">${esc(p.badge)}</span>` : ""}
+        ${p.outOfStock ? `<span class="tag">Tạm hết hàng</span>` : p.badge ? `<span class="tag">${esc(p.badge)}</span>` : ""}
         <h1>${esc(p.name)}</h1>
         <div class="by">${rateLine(p)} · <span>Vun Vén chấm <b>${r.score}/10</b></span></div>
         <div class="pricebox">
-          <div class="note" style="margin:0 0 2px">Giá tốt nhất hiện tại · ${SHOPS[p.bestShop].name}</div>
-          <div class="bprice"><b>${fmt(p.price)}</b>${p.oldPrice ? `<em>-${d}%</em><s>${fmt(p.oldPrice)}</s>` : ""}</div>
+          <div class="note" style="margin:0 0 2px">${multi(p) ? "Giá tốt nhất" : "Giá"} · ${SHOPS[p.bestShop].name}</div>
+          <div class="bprice"><b>${priceHTML(p)}</b>${p.oldPrice ? `<em>-${d}%</em><s>${fmt(p.oldPrice)}</s>` : ""}</div>
         </div>
         ${compareTable(p)}
         <div class="buybtns">
@@ -381,7 +531,7 @@ function initReview() {
       <div class="posts">${REVIEWS.filter(x => x.id !== r.id).map(x => { const xp = productById(x.product), xper = personaById(xp.persona); return `<a class="post" href="review.html?id=${x.id}"><div class="ph"><img src="${imgSrc(xp.img)}" alt="" loading="lazy"></div><div class="b"><span class="kicker">Review · ${esc(xper.name)}</span><h3>${esc(x.title)}</h3><div class="m"><span class="score-chip">${x.score}/10</span><span>${x.readTime} phút đọc</span></div></div></a>`; }).join("")}</div>
     </section>
   </div>
-  <div class="sticky-buy"><b>${fmt(p.price)}</b><a class="btn dark" href="${esc(p.link[p.bestShop])}" ${EXT}>Rẻ nhất ở ${SHOPS[p.bestShop].name}</a></div>`;
+  <div class="sticky-buy"><b>${priceHTML(p)}</b><a class="btn dark" href="${esc(p.link[p.bestShop])}" ${EXT}>${p.outOfStock ? "Xem ở" : multi(p) ? "Rẻ nhất ở" : "Mua ở"} ${SHOPS[p.bestShop].name}</a></div>`;
 }
 
 /* =========================================================
@@ -393,27 +543,29 @@ function initProduct() {
   if (!p) { location.replace("danh-muc.html"); return; }
   const per = personaById(p.persona), r = SHOW.reviews && p.review && reviewById(p.review), d = off(p);
   renderChrome(per.id);
-  document.title = `So giá ${p.name} — Vun Vén`;
+  document.title = `${multi(p) ? "So giá " : ""}${p.name} — Vun Vén`;
   const related = ALL.filter(x => x.persona === per.id && x.id !== p.id);
   const rank = per.products.findIndex(x => x.id === p.id) + 1;
   document.getElementById("app").innerHTML = `
   <div class="wrap">
-    <div class="crumbs"><a href="./">Trang chủ</a> › <a href="danh-muc.html?nhom=${per.id}">${esc(per.name)}</a> › So giá</div>
+    <div class="crumbs"><a href="./">Trang chủ</a> › <a href="danh-muc.html?nhom=${per.id}">${esc(per.name)}</a> › ${multi(p) ? "So giá" : "Sản phẩm"}</div>
     <div class="pdp">
       <div class="gallery">
-        <div class="main"><img src="${imgSrc(p.img)}" alt="${esc(p.name)}"></div>
+        <div class="main">${photoHTML(p)}</div>
         <button class="heart ${Saved.has(p.id) ? "on" : ""}" data-save="${p.id}" aria-label="Lưu">${ICON.heart}</button>
       </div>
       <div class="buybox">
-        ${p.badge ? `<span class="tag">${esc(p.badge)}</span>` : ""}
+        ${p.outOfStock ? `<span class="tag">Tạm hết hàng</span>` : p.badge ? `<span class="tag">${esc(p.badge)}</span>` : ""}
         <h1>${esc(p.name)}</h1>
         <div class="by">${rateLine(p)}</div>
         <div class="pricebox">
-          <div class="note" style="margin:0 0 2px">Giá tốt nhất hiện tại · ${SHOPS[p.bestShop].name}</div>
-          <div class="bprice"><b>${fmt(p.price)}</b>${p.oldPrice ? `<em>-${d}%</em><s>${fmt(p.oldPrice)}</s>` : ""}</div>
+          <div class="note" style="margin:0 0 2px">${multi(p) ? "Giá tốt nhất" : "Giá"} · ${SHOPS[p.bestShop].name}</div>
+          <div class="bprice"><b>${priceHTML(p)}</b>${p.oldPrice ? `<em>-${d}%</em><s>${fmt(p.oldPrice)}</s>` : ""}</div>
         </div>
         ${compareTable(p)}
         <div class="buybtns">
+          ${p.noCashback ? `<div class="cb-box"><p>Món này hiện chưa có hoàn tiền.</p></div>` : `<div class="cb-box"><a class="btn block" id="cbGo" href="${CASHBACK}">Nhận hoàn tiền món này</a>
+            <p id="cbNote">Mua thẳng từ trang này có thể không được hoàn. Muốn hoàn thì tạo link ở trang hoàn tiền trước.</p></div>`}
           ${r ? `<a class="btn block" href="review.html?id=${r.id}">${ICON.book} Đọc review trước khi mua · ${r.score}/10</a>` : ""}
           <button class="save-btn ${Saved.has(p.id) ? "on" : ""}" data-save="${p.id}">${ICON.heart} Lưu lại, đợi giá tốt hơn</button>
         </div>
@@ -434,8 +586,31 @@ function initProduct() {
       <div class="grid g4">${related.slice(0, 4).map(productCard).join("")}</div>
     </section>
   </div>
-  <div class="sticky-buy"><b>${fmt(p.price)}</b><a class="btn dark" href="${esc(p.link[p.bestShop])}" ${EXT}>Rẻ nhất ở ${SHOPS[p.bestShop].name}</a></div>`;
+  <div class="sticky-buy"><b>${priceHTML(p)}</b><a class="btn dark" href="${esc(p.link[p.bestShop])}" ${EXT}>${p.outOfStock ? "Xem ở" : multi(p) ? "Rẻ nhất ở" : "Mua ở"} ${SHOPS[p.bestShop].name}</a></div>`;
+
+  /* Nút hoàn tiền: copy sẵn link gốc của món rồi mở trang hoàn tiền để khách dán */
+  if (!p.noCashback) fetch("data/nguon-gia.json").then(x => x.json()).then(src => {
+    const link = (src[p.id] || {})[p.bestShop];
+    if (!link) return;
+    const go = document.getElementById("cbGo");
+    go.textContent = "Copy link, qua nhận hoàn tiền";
+    document.getElementById("cbNote").textContent = "Qua trang hoàn tiền, dán link vừa copy rồi mua. Mua thẳng từ trang này có thể không được hoàn.";
+    go.addEventListener("click", async e => {
+      e.preventDefault();
+      try { await navigator.clipboard.writeText(link); location.href = CASHBACK; }
+      catch { prompt("Copy link này rồi dán ở trang hoàn tiền:", link); location.href = CASHBACK; }
+    });
+  }).catch(() => {});
+}
+
+/* ---------- blog (trang do scripts/tao-blog.mjs tạo) ---------- */
+function initBlog() {
+  renderChrome("blog");
+  document.querySelector(".art-toc")?.addEventListener("click", e => {
+    const a = e.target.closest("a"), el = a && document.getElementById(a.hash.slice(1));
+    if (el) { e.preventDefault(); el.scrollIntoView(); }
+  });
 }
 
 /* ---------- khởi động theo trang ---------- */
-({ home: initHome, listing: initListing, review: initReview, product: initProduct, guide: () => renderChrome("du-lich") })[document.body.dataset.page]?.();
+({ home: initHome, listing: initListing, review: initReview, product: initProduct, guide: () => renderChrome("du-lich"), blog: initBlog })[document.body.dataset.page]?.();

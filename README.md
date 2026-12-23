@@ -32,6 +32,52 @@ Tín đồ skincare · Cô dâu sắp cưới · Mới ra ở riêng · Dân xê
    Danh sách "Đừng phí tiền vào…" của từng nhóm nằm ở trường `skip` trong `assets/data.js`.
 5. **Ô đăng ký email** chưa lưu dữ liệu — gắn với Mailchimp / Google Form khi cần.
 
+## Blog
+
+Mỗi bài là một file `bai-viet/ten-bai.md` (tên file không dấu, thành địa chỉ `vunven.com/blog/ten-bai`). Viết xong chạy:
+
+`node scripts/tao-blog.mjs`
+
+Script tạo `blog/ten-bai.html`, trang danh sách `blog.html`, sitemap, và thêm bài vào `BLOG` trong `assets/noi-dung.js`.
+Muốn ghim bài thì thêm `pinned: true` vào bài đó trong `BLOG` rồi chạy lại script.
+
+```
+---
+tieu_de: Máy massage cổ vai gáy có đáng mua không?
+mo_ta: Một câu tóm tắt, hiện trên Google.
+loai: Review
+ngay: 29/12/2026
+anh: sp/massage
+video: https://www.youtube.com/watch?v=...
+kenh: Tên kênh
+tiep_thi: co
+nut: Mua ở TikTok Shop | https://shorten.asia/...
+nhap: co
+---
+Đoạn đầu trả lời luôn câu hỏi ở tiêu đề.
+
+## Ưu điểm và nhược điểm
+### Ưu điểm
+- ...
+### Nhược điểm
+- ...
+
+## Hỏi nhanh đáp gọn
+**Câu hỏi?** Trả lời.
+```
+
+- `anh`: tên file trong `assets/img`, bỏ `.jpg`.
+- Trong bài, một dòng `{{hinh:ten}} Chú thích` chèn hình `assets/img/blog/ten.svg`. Dòng `{{mon:id}} Đoạn chữ` đặt ảnh thật của sản phẩm cạnh đoạn đó.
+- `video`: không bắt buộc. Link YouTube hoặc TikTok đầy đủ. Có video thì phải có `kenh`.
+- `tiep_thi: co`: bài có link tiếp thị, trang tự thêm câu báo ở cuối bài. Bài có `{{gia:id}}` thì tự thêm ngày lấy giá ở đó luôn.
+- `nhap: co`: đang viết, script bỏ qua. Xoá dòng này khi đăng.
+- `cap_nhat: 05/01/2027`: thêm khi sửa bài cũ.
+
+Dùng được: `**đậm**`, `[chữ](link)`, danh sách, bảng `| a | b |`, khung ghi chú `> ...`.
+`{{gia:massage}}` tự điền giá thật của sản phẩm, `{{ngay_gia}}` điền ngày lấy giá.
+Bài còn chữ "CẦN KIỂM TRA" thì script không cho đăng. Xem thử bài nháp: `node scripts/tao-blog.mjs --nhap=D:\xem-thu`.
+File `.md` nằm trong thư mục web nên ai có link cũng mở được sau khi đăng. Đừng để ghi chú riêng ở đó.
+
 ## Đăng lên mạng
 
 GitHub Pages: Settings → Pages → Deploy from branch → chọn branch & thư mục `/ (root)`.
