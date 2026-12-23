@@ -747,14 +747,17 @@ const cardInfo = c => {
   const has = v => v !== undefined && v !== null && v !== "", no = "Chưa rõ", kind = c.hoantien || (c.hoan ? "Có hoàn tiền" : "Chưa tìm thấy");
   const vnd = n => `${n.toLocaleString("vi-VN")}₫`, amt = n => kind === "Hoàn bằng điểm" ? `${n.toLocaleString("vi-VN")} điểm` : vnd(n);
   const free = (v, y) => v && (/^(miễn|hoàn|giảm)/i.test(v) ? v : `${y}: ${v[0].toLowerCase()}${v.slice(1)}`);
-  const pays = !["Không có", "Chưa tìm thấy"].includes(kind), [d, m, y] = (c.han || "").slice(0, 10).split("/").map(Number);
+  const [d, m, y] = (c.han || "").slice(0, 10).split("/").map(Number);
+  /* thể lệ đã hết hạn thì không hiện mức hoàn như ưu đãi đang chạy */
+  const old = [c.kiemgc, c.luuy].map(s => /thể lệ[^.]*đã hết hạn[^.,]*/i.exec(s || "")?.[0]).find(Boolean) || "", expired = !!old || /hết hạn/.test(c.han || "") || !!(y && new Date(y, m - 1, d + 1) < new Date());
+  const pays = !expired && !["Không có", "Chưa tìm thấy"].includes(kind);
   /* không có mức chi tối thiểu thì lấy câu nói về mức chi trong hoan, trangc */
   const spend = [c.hoan, c.trangc].filter(Boolean).join(". ").split(/(?<=[.;])\s+/).filter(s => /(chi|ăn uống) (từ|dưới|trên|ít hơn|\d)/i.test(s) && /triệu/.test(s) && /tháng|kỳ/.test(s)).join(" ");
   return {
-    kind, pays, pct: has(c.hmax) ? `${String(c.hmax).replace(".", ",")}%` : "",
+    kind, pays, old: expired ? old || "Thể lệ đã hết hạn" : "", hoan: expired && /\d/.test(c.hoan || "") ? `Mức cũ: ${c.hoan}` : c.hoan, pct: has(c.hmax) && !expired ? `${String(c.hmax).replace(".", ",")}%` : "",
     label: { "Có hoàn tiền": "Hoàn tới", "Hoàn bằng điểm": "Tích điểm tới", "Tích dặm bay": "Tích dặm tới", "Ưu đãi ngắn hạn": "Ưu đãi ngắn hạn, tới" }[kind],
-    word: { "Có hoàn tiền": "Có hoàn tiền", "Không có": "Không hoàn tiền", "Chưa tìm thấy": "Chưa tìm thấy mức hoàn" }[kind] || kind,
-    unsure: !!c.nguonhoan, expired: /hết hạn/.test(c.han || "") || (y && new Date(y, m - 1, d + 1) < new Date()),
+    word: expired ? "Thể lệ đã hết hạn" : { "Có hoàn tiền": "Có hoàn tiền", "Không có": "Không hoàn tiền", "Chưa tìm thấy": "Chưa tìm thấy mức hoàn" }[kind] || kind,
+    unsure: !!c.nguonhoan, expired,
     cap: has(c.tran) ? [`Tới ${amt(c.tran)}${kind === "Ưu đãi ngắn hạn" ? "" : "/tháng"}`, c.trangc] : [c.trangc || no, ""],
     tier: c.min === 0 && /triệu/.test(`${c.hoan} ${c.trangc}`),
     min: c.min === 0 ? /triệu/.test(`${c.hoan} ${c.trangc}`) ? "Không bắt buộc, nhưng mức cao nhất cần chi nhiều hơn" : "Không yêu cầu" : has(c.min) ? `Từ ${vnd(c.min)}/tháng` : spend || no,
@@ -764,22 +767,22 @@ const cardInfo = c => {
     point: kind !== "Hoàn bằng điểm" ? "" : has(c.giadiem) ? `1 điểm bằng ${vnd(c.giadiem)}` : "Chưa rõ 1 điểm đổi được bao nhiêu",
     open: !c.tt || c.tt === "Đang mở" || c.mau,
     ok: c.kiem === "Khớp nguồn ngân hàng", clash: c.kiem === "Nguồn ngân hàng lệch nhau",
-    check: c.kiem === "Khớp nguồn ngân hàng" ? `Đã đối chiếu ${(c.kiemngay || "").split("-").reverse().join("/")}`.trim() : c.kiem === "Nguồn ngân hàng lệch nhau" ? "Nguồn lệch nhau" : "Đang dò lại"
+    check: c.kiem === "Khớp nguồn ngân hàng" ? `Đã đối chiếu ${(c.kiemngay || "").split("-").reverse().join("/")}`.trim() : c.kiem === "Nguồn ngân hàng lệch nhau" ? "Nguồn lệch nhau" : "Chưa xác nhận đủ"
   };
 };
 /* thẻ đã đối chiếu với ngân hàng lên trước, trong mỗi nhóm thì hoàn tiền trước, điểm sau; thẻ hết hạn, chưa thấy mức hoàn, không hoàn xuống cuối */
 const cardRank = c => { const i = cardInfo(c); const n = i.ok ? 0 : i.clash ? 1 : 2; return !i.pays ? (i.kind === "Không có" ? 16 : 13) + n : i.unsure || i.expired ? 9 + n : n * 3 + ({ "Có hoàn tiền": 0, "Hoàn bằng điểm": 1 }[i.kind] ?? 2); };
 function cardBox(c, on, need) {
-  const i = cardInfo(c), text = need === "online" && c.online ? `Mua online: ${c.online}` : c.hoan === "Chưa tìm thấy" ? "" : c.hoan;
+  const i = cardInfo(c), text = need === "online" && c.online ? `Mua online: ${c.online}` : c.hoan === "Chưa tìm thấy" ? "" : i.hoan;
   const row = (k, v, sub) => { const long = v.length > 34; return `<div><dt>${k}</dt><dd${v === "Chưa rõ" ? ' class="no"' : ""}>${long ? `<small>${esc(v)}</small>` : esc(v)}${sub ? `<small>${esc(sub)}</small>` : ""}</dd></div>`; };
-  const more = [["Hoàn tiền", c.hoan], ["Đổi điểm", i.point], ["Mua online", c.online], ["Thể lệ tới", c.han], ["Mức hoàn lấy từ", c.nguonhoan], ["Mạng thẻ", c.mang], ["Tuổi", c.tuoi], ["Miễn lãi", c.ml], ["Lãi, ghi thêm", c.laigc], ["Phí ngoại tệ", c.nt], ["Rút tiền mặt", c.rut], ["Trả chậm", c.cham], ["Lưu ý", c.luuy]].filter(([, v]) => v);
-  const note = [i.expired ? "Thể lệ đã hết hạn." : "", c.kiemgc ? `${i.clash ? "Ngân hàng ghi không khớp nhau: " : ""}${c.kiemgc}.` : ""].filter(Boolean).join(" ");
+  const more = [["Hoàn tiền", i.hoan], ["Đổi điểm", i.point], ["Mua online", c.online], ["Thể lệ tới", c.han], ["Mức hoàn lấy từ", c.nguonhoan], ["Mạng thẻ", c.mang], ["Tuổi", c.tuoi], ["Miễn lãi", c.ml], ["Lãi, ghi thêm", c.laigc], ["Phí ngoại tệ", c.nt], ["Rút tiền mặt", c.rut], ["Trả chậm", c.cham], ["Lưu ý", c.luuy]].filter(([, v]) => v);
+  const note = [c.tt === "Cần hỏi lại" ? "Chưa chắc thẻ còn mở, hỏi ngân hàng trước." : "", i.expired && !(c.kiemgc || "").includes(i.old) ? `${i.old}.` : "", c.kiemgc ? `${i.clash ? "Ngân hàng ghi không khớp nhau: " : ""}${c.kiemgc}.` : ""].filter(Boolean).join(" ");
   return `<article class="cc">
     <div class="cc-face${i.pays ? "" : " off"}"><span class="cc-bank">${esc(c.nh)}<i class="cc-kiem${i.ok ? " ok" : ""}">${i.check}</i></span><h2>${esc(c.ten)}</h2>
       <p class="cc-pct">${i.pct && i.pays ? `<small>${need && need !== "mien-phi" ? "Mức cao nhất, tính mọi nhóm chi" : i.label}</small><b>${i.pct}</b>` : `<strong>${i.word}</strong>`}</p></div>
     ${text || note ? `<div class="cc-mid">${note ? `<p class="cc-note">${esc(note)}</p>` : ""}${text ? `<p class="cc-for">${esc(text)}</p>` : ""}</div>` : ""}
     <dl>${i.pays ? row("Hoàn tối đa", ...i.cap) + row("Phải chi", i.min) : ""}${row("Phí năm", i.fee, [i.feeNote, i.free].filter(Boolean).join(". "))}${row("Lãi", i.rate)}${i.cond ? row("Điều kiện", i.cond) : ""}</dl>
-    ${i.open ? "" : '<p class="cc-ask">Hỏi ngân hàng xem còn mở không.</p>'}
+    ${i.open && (i.ok || i.clash) ? "" : `<p class="cc-ask">${i.ok || i.clash ? "" : "Chưa xác nhận đủ, hỏi ngân hàng trước khi mở. "}${i.open ? "" : "Hỏi ngân hàng xem còn mở không."}</p>`}
     <button type="button" class="cc-cmp" data-cmp="${c.id}" aria-pressed="${on}" aria-label="So sánh ${esc(c.ten)}">So sánh</button>
     <details><summary>Chi tiết</summary>${more.map(([k, v]) => `<p><b>${k}:</b> ${esc(v)}</p>`).join("")}<p>${[["Trang thẻ", c.ng], ["Thể lệ hoàn tiền", c.ngh], ["Biểu phí", c.ngp]].filter(([, u], n, a) => u && a.findIndex(x => x[1] === u) === n).map(([k, u]) => `<a href="${esc(u)}"${outLink(u)}>${k}</a>`).join(" · ")}${c.ngay ? `<br>Xem ngày ${esc(c.ngay.split("-").reverse().join("/"))}` : ""}</p></details>
   </article>`;
@@ -810,7 +813,7 @@ function initCards() {
   };
   const draw = () => {
     const w = flat(name).split(/\s+/).filter(Boolean), rank = new Map(all.map(c => [c, cardRank(c)]));
-    const list = all.filter(c => (!only || only.names.includes(c.ten)) && (!st.nhu || c.nhu?.includes(st.nhu)) && (!st.nh || c.nh === st.nh) && w.every(x => flat(`${c.nh} ${c.ten} ${c.so || ""}`).includes(x)))
+    const list = all.filter(c => (!only || only.names.includes(c.ten)) && (!st.nhu || c.nhu?.includes(st.nhu) && (st.nhu === "mien-phi" || !cardInfo(c).expired)) && (!st.nh || c.nh === st.nh) && w.every(x => flat(`${c.nh} ${c.ten} ${c.so || ""}`).includes(x)))
       .sort((a, b) => st.xep ? num(a.ptn, 1e12) - num(b.ptn, 1e12) || rank.get(a) - rank.get(b) : rank.get(a) - rank.get(b) || num(b.hmax, -1) - num(a.hmax, -1));
     box.querySelectorAll("[data-nhu]").forEach(b => b.setAttribute("aria-pressed", b.dataset.nhu === st.nhu));
     box.querySelectorAll("select").forEach(s => { s.value = st[s.name]; });
@@ -831,7 +834,7 @@ function initCards() {
   };
   const compare = () => {
     const cs = picked.map(id => all.find(c => c.id === id)), is = cs.map(cardInfo), no = "Chưa rõ";
-    const rows = [["Đối chiếu với ngân hàng", (c, i) => esc(i.check) + (c.kiemgc ? `<br>${esc(c.kiemgc)}` : "")], ["Hoàn tới", (c, i) => i.pct && i.pays ? `<b class="big">${i.pct}</b>${i.kind === "Có hoàn tiền" ? "" : `<br>${esc(i.kind)}`}${i.expired ? "<br>Thể lệ hết hạn" : i.unsure ? "<br>Chưa xác nhận" : ""}` : esc(i.word)], ["Hoàn cho", c => esc(c.hoan || no)], ["Hoàn tối đa", (c, i) => i.pays ? [...i.cap, i.point].filter(Boolean).map(esc).join("<br>") : i.kind === "Không có" ? "Không có" : no], ["Phải chi", (c, i) => i.pays ? esc(i.min) : i.kind === "Không có" ? "Không có" : no],
+    const rows = [["Đối chiếu với ngân hàng", (c, i) => esc(i.check) + (c.kiemgc ? `<br>${esc(c.kiemgc)}` : "")], ["Hoàn tới", (c, i) => i.pct && i.pays ? `<b class="big">${i.pct}</b>${i.kind === "Có hoàn tiền" ? "" : `<br>${esc(i.kind)}`}${i.expired ? "<br>Thể lệ hết hạn" : i.unsure ? "<br>Chưa xác nhận" : ""}` : esc(i.word)], ["Hoàn cho", (c, i) => esc(i.hoan || no)], ["Hoàn tối đa", (c, i) => i.pays ? [...i.cap, i.point].filter(Boolean).map(esc).join("<br>") : i.kind === "Không có" ? "Không có" : no], ["Phải chi", (c, i) => i.pays ? esc(i.min) : i.kind === "Không có" ? "Không có" : no],
       ["Phí năm", (c, i) => [i.fee, i.feeNote].filter(Boolean).map(esc).join("<br>")], ["Miễn phí năm", (c, i) => esc(i.free || (c.ptn === 0 ? "Luôn miễn phí" : no))], ["Lãi", (c, i) => esc(i.rate)], ["Điều kiện", (c, i) => esc(i.cond || no)], ["Phí ngoại tệ", c => esc(c.nt || no)]];
     $(".cdlg-in").innerHTML = `<table class="ctab n${cs.length}"><thead><tr>${cs.map(c => `<th scope="col"><small>${esc(c.nh)}</small>${esc(c.ten)}</th>`).join("")}</tr></thead>${rows.map(([k, f]) => `<tbody><tr><th colspan="${cs.length}" scope="rowgroup">${k}</th></tr><tr>${cs.map((c, n) => `<td>${f(c, is[n]).replace(/([^<])\/(tháng|năm|kỳ)/g, "$1<wbr>/$2")}</td>`).join("")}</tr></tbody>`).join("")}</table>`;
     dlg.showModal();
