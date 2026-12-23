@@ -7,25 +7,44 @@
 /* true = trang chủ hiện lại các mục cũ (Giá tốt, Mua theo nhu cầu, Chỉ mua cái cần, Được tin dùng, Mẹo ngắn) */
 const SHOW_OLD_HOME = false;
 
+/* ---------- Các ô ở trang chủ ----------
+   Mục nào làm xong thì điền link, chữ "Sắp có" tự mất. */
+const HUB = [
+  { icon: "viec", name: "Vun vén thu nhập", line: "Việc làm thêm, tuyển dụng", link: "viec-lam.html" },
+  { icon: "nha", name: "Vun vén nhà", line: "Nhà cho thuê, nhà bán, đồ cần sắm", link: "nha.html" },
+  { icon: "khoe", name: "Vun vén sức khoẻ", line: "Gói bảo hiểm nào hợp với bạn", link: "" },
+  { icon: "the", name: "Vun vén thẻ", line: "Thẻ tín dụng nào hợp với bạn", link: "" },
+  { icon: "blog", name: "Vun vén kinh nghiệm", line: "Review đồ, hướng dẫn mua online", link: "blog.html" }
+];
+
 /* ---------- 1. Kiếm thêm thu nhập (tin tuyển dụng) ----------
    { title: "Tên việc", pay: "Mức trả", place: "Nơi làm", time: "Giờ làm",
+     kind: "Bán thời gian", viec: ["Việc cần làm"], can: ["Yêu cầu"], duoc: ["Quyền lợi"],
      desc: "Mô tả 1–2 câu", photo: "tên file trong assets/img hoặc URL", date: "23/12/2026", link: "link ứng tuyển" }
    Chỉ bắt buộc title và link. Hết tuyển thì xoá dòng đó.
    mau: true = tin mẫu, có nhãn "Tin mẫu", không có nút liên hệ. Có tin thật là tin mẫu tự ẩn. */
 const JOBS = [
-  { mau: true, photo: "assets/img/mau/dong-goi.svg", title: "Phụ đóng gói hàng theo giờ", pay: "30.000₫/giờ", place: "Phường A, thành phố B", time: "Ca tối, 18:00 đến 21:00",
-    desc: "Xếp hàng vào hộp, dán nhãn. Không cần kinh nghiệm." }
+  { mau: true, photo: "assets/img/mau/dong-goi.svg", title: "Phụ đóng gói hàng theo giờ", pay: "30.000₫/giờ", kind: "Bán thời gian", place: "Quận mẫu", time: "Ca tối, 18:00 đến 21:00",
+    desc: "Xếp hàng vào hộp, dán nhãn. Không cần kinh nghiệm.",
+    viec: ["Lấy hàng theo phiếu, xếp vào hộp", "Dán nhãn, để đúng kệ chờ giao"],
+    can: ["Đi được ít nhất 3 buổi một tuần", "Bê được thùng khoảng 10 kg"],
+    duoc: ["Trả công cuối mỗi tuần", "Có người chỉ việc buổi đầu"] },
+  { mau: true, photo: "assets/img/mau/quan-nuoc.svg", title: "Phụ quán nước buổi sáng", pay: "28.000₫/giờ", kind: "Bán thời gian", place: "Quận mẫu", time: "Ca sáng, 6:00 đến 11:00",
+    desc: "Nhận món, pha nước theo công thức có sẵn, dọn bàn.",
+    viec: ["Ghi món, tính tiền", "Pha nước theo công thức của quán", "Dọn bàn, rửa ly"],
+    can: ["Dậy sớm được", "Chưa biết pha thì quán chỉ"],
+    duoc: ["Ăn sáng tại quán", "Đổi ca được nếu báo trước một ngày"] }
 ];
 
 /* ---------- 2. Vun vén nhà ----------
    Tin cho thuê (dán vào trong HOMES = [ ... ], ngăn nhau bằng dấu phẩy):
-   { loai: "thue", tieu_de: "", gia_thang: "", dien_tich_m2: "", phuong_xa: "", tinh_thanh: "",
+   { loai: "thue", tieu_de: "", gia_thang: "", dien_tich_m2: "", quan: "Quận 1", phuong_xa: "tên phường mới", loai_nha: "Phòng trọ", mo_ta: "",
      gia_dien: "", gia_nuoc: "", phi_khac: "", tien_coc: "", anh: ["ảnh 1", "ảnh 2"] (tên file trong assets/img hoặc URL, ảnh đầu là ảnh chính),
      ngay_dang: "23/12/2026", ngay_het_han: "23/01/2027", lien_he: "số điện thoại hoặc link", vai_tro_nguoi_dang: "Chủ nhà" }
    Nên có thêm: gac, ve_sinh_rieng, gio_giac, cho_de_xe, nau_an, thu_cung, noi_that, ngay_vao_o, thoat_nan
 
    Tin bán:
-   { loai: "ban", tieu_de: "", gia_ban: "", gia_moi_m2: "", dien_tich_theo_so_m2: "", phuong_xa: "", tinh_thanh: "",
+   { loai: "ban", tieu_de: "", gia_ban: "", gia_moi_m2: "", dien_tich_theo_so_m2: "", quan: "Quận 1", phuong_xa: "tên phường mới", loai_nha: "Phòng trọ", mo_ta: "",
      giay_to: "", dang_the_chap: "", kieu_dung_ten: "", anh: [""], ngay_dang: "", ngay_het_han: "", lien_he: "", vai_tro_nguoi_dang: "" }
    Nên có thêm: dien_tich_thuc_te_m2, ai_chiu_thue_phi, quy_hoach, duong_vao, so_phong_ngu, so_tang
 
@@ -33,12 +52,23 @@ const JOBS = [
    mau: true = tin mẫu, tự ẩn khi có tin thật.
    Nhà đã cho thuê hoặc đã bán: thêm  xong: true                                      */
 const HOMES = [
-  { mau: true, loai: "thue", tieu_de: "Phòng trọ có gác, vệ sinh riêng", gia_thang: "3.000.000₫/tháng", dien_tich_m2: "20", phuong_xa: "Phường A", tinh_thanh: "thành phố B",
+  { mau: true, loai: "thue", loai_nha: "Phòng trọ", tieu_de: "Phòng trọ có gác, vệ sinh riêng", gia_thang: "3.000.000₫/tháng", dien_tich_m2: "20", quan: "Quận mẫu", phuong_xa: "Phường A",
     gia_dien: "3.500₫/kWh", gia_nuoc: "100.000₫/người", phi_khac: "Wifi, rác 100.000₫/tháng", tien_coc: "1 tháng",
     gac: true, ve_sinh_rieng: true, gio_giac: "Tự do", cho_de_xe: "Có, miễn phí", nau_an: true,
     anh: ["assets/img/mau/phong.svg", "assets/img/mau/bep.svg", "assets/img/mau/ve-sinh.svg"],
+    ngay_dang: "Ngày đăng tin", ngay_het_han: "Ngày tin tự ẩn", vai_tro_nguoi_dang: "Chủ nhà" },
+  { mau: true, loai: "ban", loai_nha: "Nhà riêng", tieu_de: "Nhà một trệt một lầu, 2 phòng ngủ", gia_ban: "2,5 tỷ", gia_moi_m2: "50 triệu/m²", dien_tich_theo_so_m2: "50", quan: "Quận mẫu", phuong_xa: "Phường B",
+    giay_to: "Sổ riêng", dang_the_chap: "Không", kieu_dung_ten: "Một người", so_phong_ngu: "2", so_tang: "2", duong_vao: "Hẻm xe máy",
+    anh: ["assets/img/mau/nha.svg", "assets/img/mau/bep.svg"],
     ngay_dang: "Ngày đăng tin", ngay_het_han: "Ngày tin tự ẩn", vai_tro_nguoi_dang: "Chủ nhà" }
 ];
+
+/* Các quận để chọn (tên cũ, vì mọi người còn quen gọi vậy). Tin ghi quan: "..." đúng y tên ở đây.
+   Quận nào có tin thì tự hiện số tin và lên đầu. */
+const HOME_CITY = "TP.HCM";
+const HOME_DISTRICTS = ["Quận 1", "Quận 2", "Quận 3", "Quận 4", "Quận 5", "Quận 6", "Quận 7", "Quận 8", "Quận 9", "Quận 10", "Quận 11", "Quận 12", "Bình Tân", "Bình Thạnh", "Gò Vấp", "Phú Nhuận", "Tân Bình", "Tân Phú", "Thủ Đức", "Bình Chánh", "Cần Giờ", "Củ Chi", "Hóc Môn", "Nhà Bè"];
+/* Quận có từ bấy nhiêu tin trở lên mới hiện bộ lọc */
+const HOME_FILTER_MIN = 5;
 
 /* Link nhận tin nhà (Zalo, form…). Có link thì nút "Gửi tin nhà" và dòng báo tin sai mới hiện */
 const HOME_CONTACT = "";

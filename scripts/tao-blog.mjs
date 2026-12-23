@@ -242,11 +242,11 @@ const card = b => {
   return `<article class="post"><a class="ph" href="${esc(b.url)}" tabindex="-1" aria-hidden="true">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ""}${top.includes(b) ? `<span class="pbadge">${esc(PINNED_LABEL)}</span>` : ""}${v ? '<span class="play" aria-hidden="true">▶</span>' : ""}</a><a class="b" href="${esc(b.url)}"><span class="kicker">${esc(b.kind || "Review")}</span><h2>${esc(b.title)}</h2>${b.desc ? `<p>${esc(b.desc)}</p>` : ""}<div class="m">${[b.channel && `Video: ${b.channel}`, b.date].filter(Boolean).map(esc).join(" · ")}</div></a></article>`;
 };
 write("blog.html", page({
-  title: "Blog Vun Vén: mua khôn, hoàn tiền, review đồ", desc: "Hướng dẫn mua online, nhận hoàn tiền và review đồ. Nói cả khi không nên mua.",
+  title: "Vun vén kinh nghiệm: mua khôn, hoàn tiền, review đồ", desc: "Hướng dẫn mua online, nhận hoàn tiền và review đồ. Nói cả khi không nên mua.",
   url: `${SITE}/blog`, img: `${SITE}/assets/img/hero-1.jpg`, type: "website",
   body: `<div class="wrap blog-list">
 <nav class="crumbs" aria-label="Đường dẫn"><a href="./">Trang chủ</a> <span>/</span> <span aria-current="page">Blog</span></nav>
-<h1>Blog</h1>
+<h1><i class="ti t-blog" data-i="blog"></i>Vun vén kinh nghiệm</h1>
 <p class="lead">Mua khôn, nhận hoàn tiền, review đồ. Nói cả khi không nên mua.</p>
 <div class="posts">
 ${[...top, ...listAll.filter(b => !top.includes(b))].filter(b => b.url).map(card).join("\n")}
