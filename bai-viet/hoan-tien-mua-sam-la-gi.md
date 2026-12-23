@@ -1,11 +1,12 @@
 ---
 tieu_de: Hoàn tiền mua sắm là gì? Tiền ở đâu ra?
-mo_ta: Vì sao mua hàng qua link lại được trả lại tiền, một đơn được khoảng bao nhiêu, phải chờ gì và lúc nào thì mất.
+mo_ta: Hoàn tiền mua sắm là gì, có lừa đảo không, một đơn trên Shopee, Lazada, TikTok Shop được khoảng bao nhiêu và lúc nào thì mất.
 loai: Hiểu hoàn tiền
 ngay: 23/12/2026
-anh: hero-1
-anh_mo_ta: Mua sắm online
+anh: bia-hoan-tien
+anh_mo_ta: Hình vẽ túi hàng và đồng tiền được trả lại
 tiep_thi: co
+doc_tiep: qua-tet-bieu-bo-me, kiem-tra-hang-truoc-khi-nhan, huong-dan-dat-trip-com
 ---
 Bạn nghe “mua hàng xong được trả lại tiền” mà thấy nghi thì nghi đúng rồi. Không ai tự nhiên cho tiền cả.
 
@@ -47,3 +48,11 @@ Từ mốc đầu tới mốc sau mất bao lâu thì tuỳ sàn, tuỳ cả ch�
 ## Đừng nhầm với “trả hàng hoàn tiền”
 
 Trên Shopee cũng có chữ hoàn tiền, nhưng đó là khi hàng lỗi, bạn gửi trả và lấy lại tiền đã mua. Ở đây thì bạn giữ món đồ, và được chia thêm chút hoa hồng. Bạn đã trả hàng rồi thì khoản chia này cũng mất.
+
+## Hỏi nhanh đáp gọn
+
+**App hoàn tiền có lừa đảo không?** Có chỗ thật, có chỗ lừa. Chỗ nào bắt bạn nạp tiền trước, đóng phí để rút, hoặc làm “nhiệm vụ” chốt đơn ảo thì bạn tránh xa. Hoàn tiền thật thì bạn chỉ mua món mình cần, trả tiền cho sàn như bình thường.
+
+**Trang hoàn tiền có cần mật khẩu Shopee của bạn không?** Không. Bạn chỉ dán link món hàng. Ai hỏi mật khẩu hay mã OTP thì bạn dừng lại.
+
+**Bạn có được hoàn tiền khi mua bằng mã giảm giá không?** Tuỳ mã và tuỳ chương trình của sàn, nên mình không hứa trước được. Nếu mã giảm nhiều hơn khoản hoàn thì bạn cứ ưu tiên dùng mã.

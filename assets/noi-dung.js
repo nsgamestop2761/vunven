@@ -8,7 +8,8 @@
 const SHOW_OLD_HOME = false;
 
 /* ---------- Các ô ở trang chủ ----------
-   Mục nào làm xong thì điền link, chữ "Sắp có" tự mất. */
+   Ô chưa có link thì chưa hiện. Ô nhà, việc chỉ hiện khi có tin thật (không có mau: true).
+   Có tin thật thì đổi thêm homes, jobs trong SHOW ở assets/app.js, và noindex thành index ở nha.html, viec-lam.html. */
 const HUB = [
   { icon: "viec", name: "Vun vén thu nhập", line: "Việc làm thêm, tuyển dụng", link: "viec-lam.html" },
   { icon: "nha", name: "Vun vén nhà", line: "Nhà cho thuê, nhà bán, đồ cần sắm", link: "nha.html" },
@@ -175,13 +176,13 @@ const PINNED_LABEL = "Đọc nhiều";   /* đổi chữ trên bài ghim ở đ�
 const BLOG_PAGE = "blog.html";   /* link của chữ "Xem tất cả" */
 const BLOG = [
   { title: "Hoàn tiền mua sắm là gì? Tiền ở đâu ra?",
-    desc: "Vì sao mua hàng qua link lại được trả lại tiền, một đơn được khoảng bao nhiêu, phải chờ gì và lúc nào thì mất.",
+    desc: "Hoàn tiền mua sắm là gì, có lừa đảo không, một đơn trên Shopee, Lazada, TikTok Shop được khoảng bao nhiêu và lúc nào thì mất.",
     kind: "Hiểu hoàn tiền",
     date: "23/12/2026",
     url: "blog/hoan-tien-mua-sam-la-gi.html",
-    cover: "hero-1" },
-  { title: "Quà Tết biếu bố mẹ nên mua gì cho khỏi bị cất tủ?",
-    desc: "Khi nào nên biếu tiền, khi nào nên mua đồ, và bốn món dưới 400.000₫ bố mẹ có thể dùng thật. Kèm hạn đặt hàng trước Tết 2027.",
+    cover: "bia-hoan-tien" },
+  { title: "Mua gì biếu bố mẹ ngày Tết cho khỏi bị cất tủ?",
+    desc: "Quà Tết biếu bố mẹ: khi nào nên biếu tiền, khi nào nên mua đồ, bốn món dưới 400.000₫ bố mẹ có thể dùng thật. Kèm hạn đặt hàng trước Tết 2027.",
     kind: "Mua theo nhu cầu",
     date: "23/12/2026",
     url: "blog/qua-tet-bieu-bo-me.html",

@@ -1,11 +1,12 @@
 ---
-tieu_de: Quà Tết biếu bố mẹ nên mua gì cho khỏi bị cất tủ?
-mo_ta: Khi nào nên biếu tiền, khi nào nên mua đồ, và bốn món dưới 400.000₫ bố mẹ có thể dùng thật. Kèm hạn đặt hàng trước Tết 2027.
+tieu_de: Mua gì biếu bố mẹ ngày Tết cho khỏi bị cất tủ?
+mo_ta: Quà Tết biếu bố mẹ: khi nào nên biếu tiền, khi nào nên mua đồ, bốn món dưới 400.000₫ bố mẹ có thể dùng thật. Kèm hạn đặt hàng trước Tết 2027.
 loai: Mua theo nhu cầu
 ngay: 23/12/2026
 anh: cat-bieu-bo-me
-anh_mo_ta: Quà biếu bố mẹ
+anh_mo_ta: Hộp quà và đồ dùng biếu bố mẹ ngày Tết
 tiep_thi: co
+doc_tiep: am-sieu-toc-moi-mua, inox-304-va-316, hoan-tien-mua-sam-la-gi
 nut: Xem nhóm Quà biếu bố mẹ | danh-muc.html?nhom=bieu-bo-me
 ---
 Hồi 2015, một chị ở Gia Lâm [kể trên VietNamNet](https://vietnamnet.vn/bieu-tet-me-chong-chi-thich-tien-tuoi-thoc-that-219035.html) chuyện mua hai chiếc áo dạ biếu bố mẹ chồng. Hai cụ không ưng, bảo áo quần còn bao nhiêu cái chưa mặc tới, bắt đem trả. Chị phải nhờ người bán lại, lỗ gần 500.000₫. Từ đó chị biếu tiền, và không nghe ai phàn nàn nữa.
@@ -16,7 +17,13 @@ Bạn vẫn muốn xách về một món gì đó? Hôm nào gọi điện, bạ
 
 {{hinh:tet-tien-hay-qua}}
 
-## Mấy món dễ được dùng
+## Bạn nên biếu Tết bố mẹ bao nhiêu tiền?
+
+Mình không tìm được khảo sát nào đủ tin để nói “người ta thường biếu chừng này”. Bạn cứ tính từ túi mình: trừ tiền xe về quê, tiền phòng tháng sau và khoản phải trả trước, phần còn lại mới chia. Đừng vay để biếu, bố mẹ biết thì còn xót hơn.
+
+Hai vợ chồng thì nên chốt với nhau con số cho hai bên nội ngoại từ trước, khỏi giận nhau đúng mấy ngày Tết.
+
+## Bạn nên mua món gì để bố mẹ dùng thật?
 
 {{mon:am}} **{{mua:am|Ấm siêu tốc}}**, nếu ấm ở nhà đã cũ. Cái này lõi inox 304, sôi thì tự ngắt, giá {{gia:am}}. Nó chứa tới 3,2 lít nên hợp nhà đông người hay pha trà tiếp khách. Nhà chỉ còn hai ông bà thì bạn nên kiếm ấm nhỏ hơn, vì đổ đầy là hơn ba ký, nhấc lên rót khá nặng tay.
 
@@ -28,7 +35,7 @@ Bạn vẫn muốn xách về một món gì đó? Hôm nào gọi điện, bạ
 
 Nếu bố hoặc mẹ đang phải theo dõi huyết áp mà nhà chưa có máy đo, thì món đó đáng tiền hơn cả bốn món trên. Bạn chọn loại quấn bắp tay, vòng quấn vừa tay người dùng, rồi mang theo lần khám tới để so với máy của bác sĩ. Mình chưa tìm được máy nào đủ thông tin để gợi ý.
 
-## Mấy món nên nghĩ lại
+## Món nào bạn nên nghĩ lại?
 
 Ghế massage chục triệu to bằng cái ghế sofa, mà không ai ngồi thì thành chỗ vắt quần áo. Bạn dẫn bố mẹ ra cửa hàng ngồi thử vài bữa đã.
 
@@ -36,7 +43,7 @@ Thực phẩm chức năng cũng vậy, nhất là loại ai đó giới thiệu
 
 Những món phải cài app mới chạy cũng nên nghĩ lại. Bạn về phố rồi thì ai chỉ bố mẹ bấm?
 
-## Đặt trước giữa tháng 1
+## Bạn nên đặt quà Tết trước ngày nào?
 
 Mùng 1 Tết tới rơi vào 06/02/2027. Các hãng giao hàng chưa báo lịch nghỉ, nhưng [theo thông lệ mọi năm](https://sobanhang.com/lich-nghi-tet-nguyen-dan-2027-va-lich-ngung-nhan-don-dvvc/) thì đơn gửi đi tỉnh khác sẽ ngừng nhận quanh 29/01 tới 01/02. Đồ điện thì bạn nên đặt trước giữa tháng 1, để lỡ có lỗi thì còn kịp đổi.
 

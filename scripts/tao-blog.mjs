@@ -94,7 +94,7 @@ function render(list, post) {
     else if (b.t === "video") h += videoHTML(post);
     else if (b.t === "hinh") h += `<figure class="hinh">${svg(b.f)}${b.s ? `<figcaption>${inline(b.s)}</figcaption>` : ""}</figure>\n`;
     else if (b.t === "mon") h += `<div class="mon"><img src="${esc(photo(b.id))}" alt="${esc(byId(b.id).name)}" width="132" height="132" loading="lazy"><p>${inline(b.s)}</p></div>\n`;
-    else if (b.t === "table") h += `<div class="tbl"><table><thead><tr>${b.a[0].map(c => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>${b.a.slice(1).map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>\n`;
+    else if (b.t === "table") h += `<div class="tbl"><table${b.a[0].length < 4 ? ' style="min-width:0"' : ""}><thead><tr>${b.a[0].map(c => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>${b.a.slice(1).map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>\n`;
     else h += `<${b.t}>${b.a.map(x => `<li>${inline(x)}</li>`).join("")}</${b.t}>\n`;
   }
   return h;
@@ -186,10 +186,17 @@ const posts = (existsSync(src) ? readdirSync(src) : []).filter(f => f.endsWith("
   return p;
 }).filter(p => DRAFT_DIR || p.nhap !== "co");
 
+/* "doc_tiep: slug, slug" ở đầu bài → khối "Đọc tiếp". Bài chưa đăng thì tự bỏ qua. */
+const titleOf = s => (posts.find(p => p.slug === s) || {}).tieu_de || (BLOG.find(b => (b.url || "").replace(/^blog\/|\.html$/g, "") === s) || {}).title;
+const related = p => {
+  const a = (p.doc_tiep || "").split(",").map(s => s.trim()).filter(s => s && s !== p.slug && titleOf(s));
+  return a.length ? `<nav class="art-toc" aria-label="Đọc tiếp"><b>Đọc tiếp</b><ol>${a.map(s => `<li><a href="${BLOG.some(b => b.url === `${s}.html`) ? s : `blog/${s}`}">${esc(titleOf(s))}</a></li>`).join("")}</ol></nav>\n` : "";
+};
 for (const p of posts) {
   const md = p.body.replace(/\{\{gia:([\w-]+)\}\}/g, (_, id) => livePrice(id)).replace(/\{\{mua:([\w-]+)\|([^}]+)\}\}/g, (_, id, t) => buyLink(id, t.trim())).replace(/\{\{ngay_gia\}\}/g, priceDate);
   if (!DRAFT_DIR && /CẦN KIỂM TRA/.test(md)) fail(`${p.slug}: còn chỗ ghi CẦN KIỂM TRA`);
   if (/\{\{(gia|mua)/.test(md)) fail(`${p.slug}: viết sai {{gia:id}} hoặc {{mua:id|Tên món}}`);
+  for (const [, s] of md.matchAll(/\]\(blog\/([\w-]+)/g)) if (!posts.some(x => x.slug === s)) fail(`${p.slug}: có link tới bài "${s}" chưa đăng`);
   const list = blocks(md), url = `${SITE}/blog/${p.slug}`;
   if (p.video && !list.some(b => b.t === "video")) list.splice(list.findIndex(b => b.t === "p") + 1, 0, { t: "video" });
   const first = list.findIndex(b => b.t === "p") + 1;
@@ -208,14 +215,14 @@ for (const p of posts) {
       author: { "@type": "Organization", name: "Vun Vén" }, publisher: { "@type": "Organization", name: "Vun Vén", logo: { "@type": "ImageObject", url: `${SITE}/assets/icon-512.png` } } },
     { "@type": "BreadcrumbList", itemListElement: [["Trang chủ", `${SITE}/`], ["Blog", `${SITE}/blog`], [p.tieu_de, url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) } ] };
   write(`blog/${p.slug}.html`, page({
-    base: "../", title: `${p.tieu_de} | Vun Vén`, desc: p.mo_ta, url, img: abs(cover), type: "article",
+    base: "../", title: p.tieu_de.length > 52 ? p.tieu_de : `${p.tieu_de} | Vun Vén`, desc: p.mo_ta, url, img: abs(cover), type: "article",
     extra: `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>\n`,
     body: `<article class="guide wrap">
 <nav class="crumbs" aria-label="Đường dẫn"><a href="./">Trang chủ</a> <span>/</span> <a href="blog.html">Blog</a> <span>/</span> <span aria-current="page">${esc(p.loai)}</span></nav>
 <h1>${esc(p.tieu_de)}</h1>
 <p class="meta">Vun Vén · Cập nhật <time datetime="${vnDate(upd)}">${upd}</time> · Đọc khoảng ${mins} phút</p>
 ${p.video ? "" : `<figure class="art-cover"><img src="${esc(cover)}" alt="${esc(p.anh_mo_ta || "")}" width="780" height="439" fetchpriority="high"></figure>\n`}<div class="prose">
-${render(list.slice(0, first), p)}${toc}${render(list.slice(first), p)}${cta}</div>
+${render(list.slice(0, first), p)}${toc}${render(list.slice(first), p)}${cta}${related(p)}</div>
 ${cashbackCard}${note}</article>` }));
 }
 
