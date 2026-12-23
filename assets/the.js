@@ -1,6 +1,6 @@
 /* VUN VÉN: TRANG THẺ (the-tin-dung.html). File này do nhap/tao-the.mjs tạo ra, đừng sửa tay. */
 const CARD_NEEDS = [["online", "Mua online"], ["sieu-thi", "Đi chợ, siêu thị"], ["an-uong", "Ăn uống"], ["du-lich", "Du lịch"], ["y-te-hoc", "Y tế, học phí"], ["mien-phi", "Miễn phí năm"]];
-const MCC_FILE = "assets/mcc.json?v=2026122317";
+const MCC_FILE = "assets/mcc.json?v=2026122318";
 /* So sánh có sẵn theo nhu cầu: { ten: "Mua online", the: ["tên thẻ", "tên thẻ"] }. Chỉ dùng thẻ đã xác nhận với ngân hàng. */
 const CARD_SETS = [];
 const CARD_TEXT = "<div class=\"cinfo\"><details><summary>Tính lãi trước, hoàn tiền sau</summary><p>Nợ 10 triệu trong một tháng thì tiền lãi khoảng 167.000₫ ở mức 20%/năm, và 400.000₫ ở mức 48%/năm. Trong khi đó nhiều thẻ chỉ hoàn tối đa 200.000₫ đến 600.000₫ một tháng.</p><p>Trả mức tối thiểu vẫn bị tính lãi. Tháng nào cũng khó trả hết thì chưa nên mở thẻ.</p></details><details><summary>Hỏi gì trước khi ký?</summary><ol><li>Hoàn tối đa bao nhiêu một tháng, phải chi đủ bao nhiêu?</li><li>Hoàn bằng tiền hay bằng điểm, điểm hết hạn khi nào?</li><li>Năm sau phí bao nhiêu, làm sao để được miễn?</li><li>Lãi bao nhiêu một năm, trả trễ một ngày mất bao nhiêu?</li><li>Đóng thẻ sớm có mất phí không?</li></ol></details></div><p class=\"hint\">Vun Vén xem phí, lãi và mức hoàn ngày 23/12/2026, lấy từ trang và biểu phí của ngân hàng. Các mức này có thể đổi bất kỳ lúc nào, nên bạn xem lại trang ngân hàng trước khi mở. Ngân hàng là bên duyệt thẻ. Trang này để tham khảo, không phải tư vấn tài chính cho riêng bạn.</p>";
