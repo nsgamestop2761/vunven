@@ -9,18 +9,18 @@ const SHOW_OLD_HOME = false;
 
 /* ---------- 1. Kiếm thêm thu nhập (tin tuyển dụng) ----------
    { title: "Tên việc", pay: "Mức trả", place: "Nơi làm", time: "Giờ làm",
-     desc: "Mô tả 1–2 câu", date: "23/12/2026", link: "link ứng tuyển" }
+     desc: "Mô tả 1–2 câu", photo: "tên file trong assets/img hoặc URL", date: "23/12/2026", link: "link ứng tuyển" }
    Chỉ bắt buộc title và link. Hết tuyển thì xoá dòng đó.
    mau: true = tin mẫu, có nhãn "Tin mẫu", không có nút liên hệ. Có tin thật là tin mẫu tự ẩn. */
 const JOBS = [
-  { mau: true, title: "Phụ đóng gói hàng theo giờ", pay: "30.000₫/giờ", place: "Phường A, thành phố B", time: "Ca tối, 18:00 đến 21:00",
+  { mau: true, photo: "assets/img/mau/dong-goi.svg", title: "Phụ đóng gói hàng theo giờ", pay: "30.000₫/giờ", place: "Phường A, thành phố B", time: "Ca tối, 18:00 đến 21:00",
     desc: "Xếp hàng vào hộp, dán nhãn. Không cần kinh nghiệm." }
 ];
 
 /* ---------- 2. Vun vén nhà ----------
    Tin cho thuê (dán vào trong HOMES = [ ... ], ngăn nhau bằng dấu phẩy):
    { loai: "thue", tieu_de: "", gia_thang: "", dien_tich_m2: "", phuong_xa: "", tinh_thanh: "",
-     gia_dien: "", gia_nuoc: "", phi_khac: "", tien_coc: "", anh: ["tên file trong assets/img hoặc URL"],
+     gia_dien: "", gia_nuoc: "", phi_khac: "", tien_coc: "", anh: ["ảnh 1", "ảnh 2"] (tên file trong assets/img hoặc URL, ảnh đầu là ảnh chính),
      ngay_dang: "23/12/2026", ngay_het_han: "23/01/2027", lien_he: "số điện thoại hoặc link", vai_tro_nguoi_dang: "Chủ nhà" }
    Nên có thêm: gac, ve_sinh_rieng, gio_giac, cho_de_xe, nau_an, thu_cung, noi_that, ngay_vao_o, thoat_nan
 
@@ -36,6 +36,7 @@ const HOMES = [
   { mau: true, loai: "thue", tieu_de: "Phòng trọ có gác, vệ sinh riêng", gia_thang: "3.000.000₫/tháng", dien_tich_m2: "20", phuong_xa: "Phường A", tinh_thanh: "thành phố B",
     gia_dien: "3.500₫/kWh", gia_nuoc: "100.000₫/người", phi_khac: "Wifi, rác 100.000₫/tháng", tien_coc: "1 tháng",
     gac: true, ve_sinh_rieng: true, gio_giac: "Tự do", cho_de_xe: "Có, miễn phí", nau_an: true,
+    anh: ["assets/img/mau/phong.svg", "assets/img/mau/bep.svg", "assets/img/mau/ve-sinh.svg"],
     ngay_dang: "Ngày đăng tin", ngay_het_han: "Ngày tin tự ẩn", vai_tro_nguoi_dang: "Chủ nhà" }
 ];
 

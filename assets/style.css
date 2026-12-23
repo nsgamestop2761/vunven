@@ -668,10 +668,10 @@ div.row:hover{border-color:var(--line)}
 .ck-row b{display:block;font-size:14px;font-weight:600;line-height:1.4}
 .ck-row small{display:block;font-size:12.5px;color:var(--muted)}
 .ck input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--rose);flex:none}
-.home-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 14px}
+.home-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;min-width:0}
+.home-item,.home-item:last-child{border:0;padding:0 14px}
 .home-item summary{display:flex;gap:12px;align-items:center;padding:12px 0;cursor:pointer;list-style:none}
 .home-item summary::-webkit-details-marker{display:none}
-.home-item summary img{width:84px;height:84px;object-fit:cover;border-radius:8px;flex:none}
 .home-item summary>span{flex:1;min-width:0}
 .home-item b,.home-item strong,.home-item small{display:block;font-size:14px;line-height:1.45}
 .home-item strong{color:var(--rose)}
@@ -682,8 +682,16 @@ div.row:hover{border-color:var(--line)}
 .home-item dt{color:var(--muted)}
 .home-item dd{margin:0;text-align:right;font-weight:600}
 .home-item .btn{margin-bottom:14px}
-.home-pics{display:flex;gap:8px;overflow-x:auto;margin-bottom:10px}
-.home-pics img{height:130px;width:auto;border-radius:8px;flex:none}
+.rows{grid-template-columns:minmax(0,1fr)}
+.shots{display:flex;gap:4px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.shot{position:relative;flex:0 0 100%;aspect-ratio:16/9;scroll-snap-align:start;background:var(--y100)}
+.shots .shot:not(:only-child){flex-basis:88%}
+.shot img,.row .shot img{width:100%;height:100%;object-fit:cover;border-radius:0}
+.job{align-items:stretch;padding:0;overflow:hidden;gap:0}
+.job>.shots{flex:0 0 260px;overflow:hidden}
+.job>span{padding:12px 14px;align-self:center}
+.job>strong{padding:12px 14px 12px 0;align-self:center}
+@media (max-width:720px){.job{flex-wrap:wrap}.job>.shots{flex-basis:100%}}
 .post .ph{display:block;position:relative;width:100%;padding:0;border:0;background:var(--y100)}
 .post button.ph{cursor:pointer}
 .post .ph.tall{aspect-ratio:9/16}

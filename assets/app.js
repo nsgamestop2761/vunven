@@ -228,10 +228,13 @@ const metaLine = list => list.filter(Boolean).map(esc).join(" · ");
 const realFirst = list => list.some(x => !x.mau) ? list.filter(x => !x.mau) : list;
 const sampleTag = '<i class="sample">Tin mẫu</i>';
 
+/* khung ảnh của tin: nhiều ảnh thì vuốt ngang; tin mẫu dùng hình vẽ, có nhãn */
+const shots = (list, x, name) => list.length ? `<div class="shots"${list.length > 1 ? ` tabindex="0" role="group" aria-label="${list.length} ảnh, vuốt ngang để xem"` : ""}>${list.map((p, i) => `<div class="shot"><img src="${esc(imgSrc(p))}" alt="${x.mau ? "Hình minh hoạ" : `Ảnh ${i + 1}`}: ${esc(name)}" loading="lazy">${x.mau ? '<span class="illus">Hình minh hoạ</span>' : ""}</div>`).join("")}</div>` : "";
+
 function drawJobs() {
   const jobs = realFirst(JOBS);
   document.getElementById("jobs").innerHTML = jobs.length ? `<div class="rows">${jobs.map(j => `
-    <${j.mau ? "div class=\"row\"" : `a class="row" href="${esc(j.link)}"${outLink(j.link)}`}><span>${j.mau ? sampleTag : ""}<b>${esc(j.title)}</b>${j.desc ? `<span class="d">${esc(j.desc)}</span>` : ""}<small>${metaLine([j.place, j.time, j.date])}</small></span>${j.pay ? `<strong>${esc(j.pay)}</strong>` : ""}</${j.mau ? "div" : "a"}>`).join("")}</div>`
+    <${j.mau ? "div class=\"row job\"" : `a class="row job" href="${esc(j.link)}"${outLink(j.link)}`}>${shots([].concat(j.photo || []).slice(0, 1), j, j.title)}<span>${j.mau ? sampleTag : ""}<b>${esc(j.title)}</b>${j.desc ? `<span class="d">${esc(j.desc)}</span>` : ""}<small>${metaLine([j.place, j.time, j.date])}</small></span>${j.pay ? `<strong>${esc(j.pay)}</strong>` : ""}</${j.mau ? "div" : "a"}>`).join("")}</div>`
     : emptyBox("Chưa có tin tuyển dụng.");
 }
 
@@ -249,10 +252,9 @@ function homeCard(x) {
   const facts = [...HOME_FIELDS[x.loai], ["vai_tro_nguoi_dang", "Người đăng", 1], ["ngay_dang", "Ngày đăng", 1], ["ngay_het_han", "Tin hết hạn", 1]]
     .filter(([k, , must]) => must || (x[k] !== undefined && x[k] !== ""));
   const phone = /^[\d\s.+()-]+$/.test(x.lien_he || ""), owner = /^chủ nhà$/i.test(x.vai_tro_nguoi_dang || "");
-  return `<details class="home-item"><summary>${pics[0] ? `<img src="${esc(imgSrc(pics[0]))}" alt="" loading="lazy">` : ""}<span>${x.mau ? sampleTag : ""}<b>${esc(x.tieu_de)}</b><strong>${esc((rent ? x.gia_thang : x.gia_ban) || "Chưa ghi giá")}</strong><small>${metaLine([area && `${area} m²`, [x.phuong_xa, x.tinh_thanh].filter(Boolean).join(", ")])}</small>${x.xong ? `<em>${rent ? "Đã cho thuê" : "Đã bán"}</em>` : ""}</span></summary>
-    ${pics.length > 1 ? `<div class="home-pics">${pics.slice(1).map(p => `<img src="${esc(imgSrc(p))}" alt="" loading="lazy">`).join("")}</div>` : ""}
+  return `<article class="home-card">${shots(pics, x, x.tieu_de)}<details class="home-item"><summary><span>${x.mau ? sampleTag : ""}<b>${esc(x.tieu_de)}</b><strong>${esc((rent ? x.gia_thang : x.gia_ban) || "Chưa ghi giá")}</strong><small>${metaLine([area && `${area} m²`, [x.phuong_xa, x.tinh_thanh].filter(Boolean).join(", ")])}</small>${x.xong ? `<em>${rent ? "Đã cho thuê" : "Đã bán"}</em>` : ""}</span></summary>
     <dl>${facts.map(([k, l]) => `<div><dt>${l}</dt><dd>${esc(x[k] === undefined || x[k] === "" ? "Chưa ghi" : val(x[k]))}</dd></div>`).join("")}</dl>
-    ${x.mau ? '<p class="hint">Tin mẫu để bạn xem cách trình bày, không có căn nhà này.</p>' : x.lien_he && !x.xong ? `<a class="btn gold block" href="${esc(phone ? "tel:" + x.lien_he.replace(/[^\d+]/g, "") : x.lien_he)}"${phone ? "" : outLink(x.lien_he)}>${phone ? "Gọi" : "Nhắn"} ${owner ? "chủ nhà" : "người đăng"}</a>` : ""}</details>`;
+    ${x.mau ? '<p class="hint">Tin mẫu để bạn xem cách trình bày, không có căn nhà này.</p>' : x.lien_he && !x.xong ? `<a class="btn gold block" href="${esc(phone ? "tel:" + x.lien_he.replace(/[^\d+]/g, "") : x.lien_he)}"${phone ? "" : outLink(x.lien_he)}>${phone ? "Gọi" : "Nhắn"} ${owner ? "chủ nhà" : "người đăng"}</a>` : ""}</details></article>`;
 }
 
 function drawHomes() {
