@@ -229,7 +229,23 @@ const realFirst = list => list.some(x => !x.mau) ? list.filter(x => !x.mau) : li
 const sampleTag = '<i class="sample">Tin mẫu</i>';
 
 /* khung ảnh của tin: nhiều ảnh thì vuốt ngang; tin mẫu dùng hình vẽ, có nhãn */
-const shots = (list, x, name) => list.length ? `<div class="shots"${list.length > 1 ? ` tabindex="0" role="group" aria-label="${list.length} ảnh, vuốt ngang để xem"` : ""}>${list.map((p, i) => `<div class="shot"><img src="${esc(imgSrc(p))}" alt="${x.mau ? "Hình minh hoạ" : `Ảnh ${i + 1}`}: ${esc(name)}" loading="lazy">${x.mau ? '<span class="illus">Hình minh hoạ</span>' : ""}</div>`).join("")}</div>` : "";
+const shots = (list, x, name) => {
+  if (!list.length) return "";
+  const many = list.length > 1, row = `<div class="shots"${many ? ` tabindex="0" role="group" aria-label="${list.length} ảnh"` : ""}>${list.map((p, i) => `<div class="shot"><img src="${esc(imgSrc(p))}" alt="${x.mau ? "Hình minh hoạ" : `Ảnh ${i + 1}`}: ${esc(name)}" loading="lazy">${x.mau ? '<span class="illus">Hình minh hoạ</span>' : ""}</div>`).join("")}</div>`;
+  return many ? `<div class="gallery">${row}<button type="button" data-go="-1" aria-label="Ảnh trước" disabled>‹</button><button type="button" data-go="1" aria-label="Ảnh sau">›</button><span class="shot-no">1/${list.length}</span></div>` : row;
+};
+document.addEventListener("click", e => {
+  const b = e.target.closest(".gallery [data-go]"); if (!b) return;
+  const s = b.parentNode.querySelector(".shots");
+  s.scrollTo({ left: (Math.round(s.scrollLeft / s.clientWidth) + +b.dataset.go) * s.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+});
+document.addEventListener("scroll", e => {
+  const g = e.target.closest?.(".gallery"); if (!g) return;
+  const s = e.target, n = s.children.length, i = Math.round(s.scrollLeft / s.clientWidth);
+  g.querySelector(".shot-no").textContent = `${i + 1}/${n}`;
+  g.querySelector('[data-go="-1"]').disabled = i <= 0;
+  g.querySelector('[data-go="1"]').disabled = i >= n - 1;
+}, true);
 
 function drawJobs() {
   const jobs = realFirst(JOBS);
@@ -264,7 +280,7 @@ function drawHomes() {
   const draw = () => {
     const rows = live.filter(x => x.loai === cur);
     box.innerHTML = `${real ? `<p class="hint">${esc(T.about)}</p>` : ""}<div class="chips">${TABS.map(([k, l]) => `<button type="button" data-type="${k}" aria-pressed="${k === cur}">${l}</button>`).join("")}</div>
-      ${rows.length ? `<div class="rows">${rows.map(homeCard).join("")}</div>` : emptyBox(HOME_CONTACT ? T.emptyAsk : T.empty)}
+      ${rows.length ? `<div class="rows homes${rows.length === 1 ? " one" : ""}">${rows.map(homeCard).join("")}</div>` : emptyBox(HOME_CONTACT ? T.emptyAsk : T.empty)}
       ${HOME_CONTACT ? `<a class="btn block" href="${esc(HOME_CONTACT)}"${outLink(HOME_CONTACT)}>Gửi tin nhà</a>` : ""}
       <p class="hint warn">${esc(T.deposit)}</p>
       ${HOME_CONTACT && real ? `<p class="hint"><a href="${esc(HOME_CONTACT)}"${outLink(HOME_CONTACT)}>${esc(T.report)}</a></p>` : ""}
@@ -281,9 +297,9 @@ function drawChecklist() {
   const key = (g, i) => `${g.group}|${i.name}`, keys = g => g.items.map(i => key(g, i)), all = HOME_CHECKLIST.flatMap(keys);
   const has = list => `${list.filter(k => done.has(k)).length}/${list.length}`;
   box.innerHTML = `<p class="hint">${esc(HOME_TEXT.checkIntro)}</p><div class="ck-top"><b id="ckCount"></b><button type="button" id="ckClear">Bỏ hết dấu</button></div>`
-    + HOME_CHECKLIST.map(g => `<details class="ck"><summary>${esc(g.group)} <small data-count></small></summary><p>${esc(g.note)}</p>${g.items.map(i =>
+    + `<div class="ck-grid">` + HOME_CHECKLIST.map(g => `<details class="ck"><summary>${esc(g.group)} <small data-count></small></summary><p>${esc(g.note)}</p>${g.items.map(i =>
       `<div class="ck-row"><label><input type="checkbox" value="${esc(key(g, i))}"><span><b>${esc(i.name)}</b><small>${esc(i.note)}</small></span></label>${i.link ? `<a href="${esc(i.link)}" ${EXT}>Xem món</a>` : ""}</div>`).join("")}</details>`).join("")
-    + askBox(HOME_SKIP)
+    + askBox(HOME_SKIP) + "</div>"
     + (HOME_CHECKLIST.some(g => g.items.some(i => i.link)) ? `<p class="hint">${esc(HOME_TEXT.affiliate)}</p>` : "");
   const sync = () => {
     box.querySelectorAll("input").forEach(i => { i.checked = done.has(i.value); });
