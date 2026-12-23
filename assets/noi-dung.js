@@ -133,7 +133,22 @@ const HOME_SKIP = { title: "Đừng phí tiền vội", items: [
 const PINNED_LABEL = "Đọc nhiều";   /* đổi chữ trên bài ghim ở đây */
 const BLOG_PAGE = "blog.html";   /* link của chữ "Xem tất cả" */
 const BLOG = [
+  { title: "Hoàn tiền mua sắm là gì? Tiền ở đâu ra?",
+    desc: "Vì sao mua hàng qua link lại được trả lại tiền, một đơn được khoảng bao nhiêu, phải chờ gì và lúc nào thì mất.",
+    kind: "Hiểu hoàn tiền",
+    date: "23/12/2026",
+    url: "blog/hoan-tien-mua-sam-la-gi.html",
+    cover: "hero-1" },
+  { title: "Quà Tết biếu bố mẹ nên mua gì cho khỏi bị cất tủ?",
+    desc: "Khi nào nên biếu tiền, khi nào nên mua đồ, và bốn món dưới 400.000₫ bố mẹ có thể dùng thật. Kèm hạn đặt hàng trước Tết 2027.",
+    kind: "Mua theo nhu cầu",
+    date: "23/12/2026",
+    url: "blog/qua-tet-bieu-bo-me.html",
+    cover: "cat-bieu-bo-me" },
   { title: "Trip.com có uy tín không? Cách đặt vé máy bay, khách sạn cho người mới",
     desc: "Đặt vé, đặt phòng từng bước, mẹo đặt rẻ, cách huỷ và hoàn tiền.",
-    kind: "Hướng dẫn", date: "22/12/2026", url: "huong-dan-dat-trip-com.html", cover: "dl-vali" }
+    kind: "Hướng dẫn",
+    date: "22/12/2026",
+    url: "huong-dan-dat-trip-com.html",
+    cover: "dl-vali" }
 ];

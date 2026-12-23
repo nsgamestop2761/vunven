@@ -1,0 +1,50 @@
+---
+tieu_de: Hoàn tiền mua sắm là gì? Tiền ở đâu ra?
+mo_ta: Vì sao mua hàng qua link lại được trả lại tiền, một đơn được khoảng bao nhiêu, phải chờ gì và lúc nào thì mất.
+loai: Hiểu hoàn tiền
+ngay: 23/12/2026
+anh: hero-1
+anh_mo_ta: Mua sắm online
+tiep_thi: co
+nut: Dán link nhận hoàn | https://hoantien.vunven.com
+---
+Nghe “mua hàng xong được trả lại tiền” mà thấy nghi thì bạn nghi đúng rồi. Không ai tự nhiên cho tiền cả.
+
+Tiền đó là hoa hồng. Shopee, Lazada, TikTok Shop trả hoa hồng cho người dẫn khách tới mua, cũng giống chủ trọ gửi chút tiền cho ai giới thiệu người thuê. Bạn mua qua link tạo ở Vun Vén thì mình là người giới thiệu. Sàn trả bao nhiêu, mình chia lại cho bạn 45%, phần còn lại mình giữ. Giá bạn trả trên sàn không đổi.
+
+## Một đơn được bao nhiêu?
+
+Ít thôi. Sàn trả mình 20.000₫ thì bạn được 9.000₫.
+
+{{hinh:hoan-tien-chia}}
+
+Con số 45% dễ gây hiểu lầm nên nói kỹ một chút: đó là 45% của tiền hoa hồng, không phải của giá món hàng. Mua cái nồi 500.000₫, bạn không nhận về 225.000₫ đâu. Hoa hồng mỗi ngành mỗi khác, có ngành sàn không trả đồng nào, và khi đó bạn cũng không được đồng nào.
+
+Vậy nên chỉ dùng cho món bạn đã định mua sẵn. Mua thêm món 200.000₫ không cần tới để nhận lại vài nghìn là lỗ.
+
+## Làm thế nào?
+
+1. Ở trang món hàng, bấm Chia sẻ rồi sao chép link.
+2. Dán vào [hoantien.vunven.com](https://hoantien.vunven.com), bấm Tạo link.
+3. Mở link vừa tạo và đặt hàng luôn.
+
+Bước 3 là chỗ dễ mất tiền nhất. Tạo link xong mà bạn đi lướt, bấm trúng quảng cáo của người khác rồi mới quay lại mua, thì hoa hồng có thể tính cho người đó. Mình không thấy đơn, bạn cũng không có gì để nhận.
+
+Nhớ dán link của đúng món hàng. Link trang chủ hay link cả gian hàng thì có thể không ghi nhận được.
+
+## Sao mua rồi mà chưa thấy tiền?
+
+Vì sàn còn chờ xem bạn có trả hàng không. Đơn sẽ đi qua hai mốc:
+
+- **Đã ghi nhận** nghĩa là sàn đã thấy đơn. Lúc này chưa rút được.
+- **Đã hoàn tiền** nghĩa là hết hạn đổi trả, sàn duyệt hoa hồng xong. Tiền vào ví, đủ 10.000₫ thì rút về ngân hàng được.
+
+{{hinh:hoan-tien-hai-moc}}
+
+Từ mốc đầu tới mốc sau mất bao lâu thì tuỳ sàn, tuỳ cả chương trình lúc đó. Mình chưa có số ngày chắc chắn cho từng sàn nên không ghi bừa ở đây. Chỉ chắc một điều là còn trong hạn đổi trả thì chưa có tiền.
+
+Đơn bị huỷ, trả lại hay giao không được thì thôi, không có tiền. Cũng có đơn bạn làm đúng hết mà sàn vẫn không duyệt. Người quyết là sàn, nên mình không hứa đơn nào cũng được. Bạn đừng tính trước khoản này vào tiền chợ.
+
+## Đừng nhầm với “trả hàng hoàn tiền”
+
+Trên Shopee cũng có chữ hoàn tiền, nhưng đó là khi hàng lỗi, bạn gửi trả và lấy lại tiền đã mua. Ở đây thì bạn giữ món đồ, và được chia thêm chút hoa hồng. Đã trả hàng rồi thì khoản chia này cũng mất.
