@@ -772,7 +772,7 @@ function cardBox(c, on, need) {
   const i = cardInfo(c), text = need === "online" && c.online ? `Mua online: ${c.online}` : c.hoan === "Chưa tìm thấy" ? "" : c.hoan;
   const row = (k, v, sub) => { const long = v.length > 34; return `<div><dt>${k}</dt><dd${v === "Chưa rõ" ? ' class="no"' : ""}>${long ? `<small>${esc(v)}</small>` : esc(v)}${sub ? `<small>${esc(sub)}</small>` : ""}</dd></div>`; };
   const more = [["Hoàn tiền", c.hoan], ["Đổi điểm", i.point], ["Mua online", c.online], ["Thể lệ tới", c.han], ["Mức hoàn lấy từ", c.nguonhoan], ["Mạng thẻ", c.mang], ["Tuổi", c.tuoi], ["Miễn lãi", c.ml], ["Lãi, ghi thêm", c.laigc], ["Phí ngoại tệ", c.nt], ["Rút tiền mặt", c.rut], ["Trả chậm", c.cham], ["Lưu ý", c.luuy]].filter(([, v]) => v);
-  const note = [i.expired ? "Thể lệ đã hết hạn." : "", i.clash ? `Ngân hàng ghi không khớp nhau: ${c.kiemgc}.` : ""].filter(Boolean).join(" ");
+  const note = [i.expired ? "Thể lệ đã hết hạn." : "", c.kiemgc ? `${i.clash ? "Ngân hàng ghi không khớp nhau: " : ""}${c.kiemgc}.` : ""].filter(Boolean).join(" ");
   return `<article class="cc">
     <div class="cc-face${i.pays ? "" : " off"}"><span class="cc-bank">${esc(c.nh)}<i class="cc-kiem${i.ok ? " ok" : ""}">${i.check}</i></span><h2>${esc(c.ten)}</h2>
       <p class="cc-pct">${i.pct && i.pays ? `<small>${need && need !== "mien-phi" ? "Mức cao nhất, tính mọi nhóm chi" : i.label}</small><b>${i.pct}</b>` : `<strong>${i.word}</strong>`}</p></div>
@@ -830,7 +830,7 @@ function initCards() {
   };
   const compare = () => {
     const cs = picked.map(id => all.find(c => c.id === id)), is = cs.map(cardInfo), no = "Chưa rõ";
-    const rows = [["Đối chiếu với ngân hàng", (c, i) => esc(i.check) + (i.clash ? `<br>${esc(c.kiemgc)}` : "")], ["Hoàn tới", (c, i) => i.pct && i.pays ? `<b class="big">${i.pct}</b>${i.kind === "Có hoàn tiền" ? "" : `<br>${esc(i.kind)}`}${i.expired ? "<br>Thể lệ hết hạn" : i.unsure ? "<br>Chưa xác nhận" : ""}` : esc(i.word)], ["Hoàn cho", c => esc(c.hoan || no)], ["Hoàn tối đa", (c, i) => i.pays ? [...i.cap, i.point].filter(Boolean).map(esc).join("<br>") : i.kind === "Không có" ? "Không có" : no], ["Phải chi", (c, i) => i.pays ? esc(i.min) : i.kind === "Không có" ? "Không có" : no],
+    const rows = [["Đối chiếu với ngân hàng", (c, i) => esc(i.check) + (c.kiemgc ? `<br>${esc(c.kiemgc)}` : "")], ["Hoàn tới", (c, i) => i.pct && i.pays ? `<b class="big">${i.pct}</b>${i.kind === "Có hoàn tiền" ? "" : `<br>${esc(i.kind)}`}${i.expired ? "<br>Thể lệ hết hạn" : i.unsure ? "<br>Chưa xác nhận" : ""}` : esc(i.word)], ["Hoàn cho", c => esc(c.hoan || no)], ["Hoàn tối đa", (c, i) => i.pays ? [...i.cap, i.point].filter(Boolean).map(esc).join("<br>") : i.kind === "Không có" ? "Không có" : no], ["Phải chi", (c, i) => i.pays ? esc(i.min) : i.kind === "Không có" ? "Không có" : no],
       ["Phí năm", (c, i) => [i.fee, i.feeNote].filter(Boolean).map(esc).join("<br>")], ["Miễn phí năm", (c, i) => esc(i.free || (c.ptn === 0 ? "Luôn miễn phí" : no))], ["Lãi", (c, i) => esc(i.rate)], ["Điều kiện", (c, i) => esc(i.cond || no)], ["Phí ngoại tệ", c => esc(c.nt || no)]];
     $(".cdlg-in").innerHTML = `<table class="ctab n${cs.length}"><thead><tr>${cs.map(c => `<th scope="col"><small>${esc(c.nh)}</small>${esc(c.ten)}</th>`).join("")}</tr></thead>${rows.map(([k, f]) => `<tbody><tr><th colspan="${cs.length}" scope="rowgroup">${k}</th></tr><tr>${cs.map((c, n) => `<td>${f(c, is[n]).replace(/([^<])\/(tháng|năm|kỳ)/g, "$1<wbr>/$2")}</td>`).join("")}</tr></tbody>`).join("")}</table>`;
     dlg.showModal();
