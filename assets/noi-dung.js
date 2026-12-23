@@ -13,7 +13,7 @@ const HUB = [
   { icon: "viec", name: "Vun vén thu nhập", line: "Việc làm thêm, tuyển dụng", link: "viec-lam.html" },
   { icon: "nha", name: "Vun vén nhà", line: "Nhà cho thuê, nhà bán, đồ cần sắm", link: "nha.html" },
   { icon: "khoe", name: "Vun vén sức khoẻ", line: "Gói bảo hiểm nào hợp với bạn", link: "" },
-  { icon: "the", name: "Vun vén thẻ", line: "Thẻ tín dụng nào hợp với bạn", link: "" },
+  { icon: "the", name: "Vun vén thẻ", line: "Thẻ tín dụng nào hợp với bạn", link: "the-tin-dung.html" },
   { icon: "blog", name: "Vun vén kinh nghiệm", line: "Review đồ, hướng dẫn mua online", link: "blog.html" }
 ];
 

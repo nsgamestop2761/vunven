@@ -176,7 +176,7 @@ function renderChrome(active) {
         <div><a href="./" class="logo"><img src="assets/logo.svg?v=20261223" alt="Vun Vén" width="266" height="64"></a><p class="about">Hoàn tiền và deal giá tốt, gọn một chỗ.</p></div>
         <div><h4>Mua theo nhu cầu</h4><ul>${PERSONAS.slice(0, 5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
         <div><h4 aria-hidden="true">&nbsp;</h4><ul>${PERSONAS.slice(5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
-        <div><h4>Vun Vén</h4><ul>${SHOW.reviews ? `<li><a href="./#review">Bài review</a></li>` : ""}<li><a href="viec-lam.html">Kiếm thêm thu nhập</a></li><li><a href="nha.html">Vun vén nhà</a></li><li><a href="blog.html">Blog</a></li><li><a href="danh-muc.html">Tất cả sản phẩm</a></li><li><a href="huong-dan-dat-trip-com.html">Hướng dẫn đặt Trip.com</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li>${SHOW.legal ? `<li><a href="dieu-khoan.html">Điều khoản sử dụng</a></li><li><a href="quyen-rieng-tu.html">Quyền riêng tư</a></li><li><a href="hoa-hong.html">Web kiếm tiền từ đâu?</a></li>` : ""}${SHOW.newsletter ? `<li><a href="#nl">Nhận báo giá tốt</a></li>` : ""}</ul></div>
+        <div><h4>Vun Vén</h4><ul>${SHOW.reviews ? `<li><a href="./#review">Bài review</a></li>` : ""}<li><a href="viec-lam.html">Kiếm thêm thu nhập</a></li><li><a href="nha.html">Vun vén nhà</a></li><li><a href="the-tin-dung.html">Vun vén thẻ</a></li><li><a href="blog.html">Blog</a></li><li><a href="danh-muc.html">Tất cả sản phẩm</a></li><li><a href="huong-dan-dat-trip-com.html">Hướng dẫn đặt Trip.com</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li>${SHOW.legal ? `<li><a href="dieu-khoan.html">Điều khoản sử dụng</a></li><li><a href="quyen-rieng-tu.html">Quyền riêng tư</a></li><li><a href="hoa-hong.html">Web kiếm tiền từ đâu?</a></li>` : ""}${SHOW.newsletter ? `<li><a href="#nl">Nhận báo giá tốt</a></li>` : ""}</ul></div>
       </div>
       <div class="disclose">
         <span>Một số liên kết là link tiếp thị liên kết (affiliate): Vun Vén có thể nhận hoa hồng khi bạn mua, bạn không trả thêm đồng nào. Giá mang tính tham khảo.</span>
@@ -741,4 +741,143 @@ function initBlog() {
   });
 }
 
-({ home: initHome, listing: initListing, review: initReview, product: initProduct, guide: () => renderChrome("du-lich"), blog: initBlog, homes: initHomes, jobs: initJobs, legal: () => renderChrome("") })[document.body.dataset.page]?.();
+/* ---------- thẻ tín dụng: lọc, mở chi tiết, so sánh 2 tới 3 thẻ, tra mã MCC ---------- */
+const flat = s => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
+const cardInfo = c => {
+  const has = v => v !== undefined && v !== null && v !== "", no = "Chưa rõ", kind = c.hoantien || (c.hoan ? "Có hoàn tiền" : "Chưa tìm thấy");
+  const vnd = n => `${n.toLocaleString("vi-VN")}₫`, amt = n => kind === "Hoàn bằng điểm" ? `${n.toLocaleString("vi-VN")} điểm` : vnd(n);
+  const free = (v, y) => v && (/^(miễn|hoàn|giảm)/i.test(v) ? v : `${y}: ${v[0].toLowerCase()}${v.slice(1)}`);
+  const pays = !["Không có", "Chưa tìm thấy"].includes(kind), [d, m, y] = (c.han || "").slice(0, 10).split("/").map(Number);
+  /* không có mức chi tối thiểu thì lấy câu nói về mức chi trong hoan, trangc */
+  const spend = [c.hoan, c.trangc].filter(Boolean).join(". ").split(/(?<=[.;])\s+/).filter(s => /(chi|ăn uống) (từ|dưới|trên|ít hơn|\d)/i.test(s) && /triệu/.test(s) && /tháng|kỳ/.test(s)).join(" ");
+  return {
+    kind, pays, pct: has(c.hmax) ? `${String(c.hmax).replace(".", ",")}%` : "",
+    label: { "Có hoàn tiền": "Hoàn tới", "Hoàn bằng điểm": "Tích điểm tới", "Tích dặm bay": "Tích dặm tới", "Ưu đãi ngắn hạn": "Ưu đãi ngắn hạn, tới" }[kind],
+    word: { "Có hoàn tiền": "Có hoàn tiền", "Không có": "Không hoàn tiền", "Chưa tìm thấy": "Chưa tìm thấy mức hoàn" }[kind] || kind,
+    unsure: !!c.nguonhoan, expired: /hết hạn/.test(c.han || "") || (y && new Date(y, m - 1, d + 1) < new Date()),
+    cap: has(c.tran) ? [`Tới ${amt(c.tran)}${kind === "Ưu đãi ngắn hạn" ? "" : "/tháng"}`, c.trangc] : [c.trangc || no, ""],
+    min: c.min === 0 ? "Không yêu cầu" : has(c.min) ? `Từ ${vnd(c.min)}/tháng` : spend || no,
+    fee: c.ptn === 0 ? "Miễn phí" : has(c.ptn) ? vnd(c.ptn) : c.ptngc || no,
+    feeNote: has(c.ptn) ? c.ptngc : "", free: c.ptn === 0 ? "" : [free(c.mien1, "Miễn năm đầu"), free(c.mien2, "Miễn năm sau")].filter(Boolean).join(". "),
+    rate: c.lai || no, cond: [has(c.tn) ? `Thu nhập từ ${vnd(c.tn)}/tháng` : "", c.tngc].filter(Boolean).join(". "),
+    point: kind !== "Hoàn bằng điểm" ? "" : has(c.giadiem) ? `1 điểm bằng ${vnd(c.giadiem)}` : "Chưa rõ 1 điểm đổi được bao nhiêu",
+    open: !c.tt || c.tt === "Đang mở" || c.mau
+  };
+};
+/* thẻ chắc chắn có hoàn tiền lên trước, thẻ chưa xác nhận hoặc hết hạn xuống sau */
+const cardRank = c => { const i = cardInfo(c); return !i.pays ? (i.kind === "Không có" ? 5 : 4) : i.unsure || i.expired ? 3 : { "Có hoàn tiền": 0, "Hoàn bằng điểm": 1 }[i.kind] ?? 2; };
+function cardBox(c, on, need) {
+  const i = cardInfo(c), text = need === "online" && c.online ? `Mua online: ${c.online}` : c.hoan === "Chưa tìm thấy" ? "" : c.hoan;
+  const row = (k, v, sub) => { const long = v.length > 34; return `<div><dt>${k}</dt><dd${v === "Chưa rõ" ? ' class="no"' : ""}>${long ? `<small>${esc(v)}</small>` : esc(v)}${sub ? `<small>${esc(sub)}</small>` : ""}</dd></div>`; };
+  const more = [["Hoàn tiền", c.hoan], ["Đổi điểm", i.point], ["Mua online", c.online], ["Thể lệ tới", c.han], ["Mức hoàn lấy từ", c.nguonhoan], ["Mạng thẻ", c.mang], ["Tuổi", c.tuoi], ["Miễn lãi", c.ml], ["Lãi, ghi thêm", c.laigc], ["Phí ngoại tệ", c.nt], ["Rút tiền mặt", c.rut], ["Trả chậm", c.cham], ["Lưu ý", c.luuy]].filter(([, v]) => v);
+  const tag = c.mau ? "Thẻ mẫu" : i.expired ? "Thể lệ hết hạn" : i.unsure ? "Chưa xác nhận" : "";
+  return `<article class="cc">
+    <div class="cc-face${i.pays ? "" : " off"}"><span class="cc-bank">${esc(c.nh)}${tag ? `<i class="sample">${tag}</i>` : ""}</span><h2>${esc(c.ten)}</h2>
+      <p class="cc-pct">${i.pct && i.pays ? `<small>${need && need !== "mien-phi" ? "Mức cao nhất, tính mọi nhóm chi" : i.label}</small><b>${i.pct}</b>` : `<strong>${i.word}</strong>`}</p></div>
+    ${text ? `<p class="cc-for">${esc(text)}</p>` : ""}
+    <dl>${i.pays ? row("Hoàn tối đa", ...i.cap) + row("Phải chi", i.min) : ""}${row("Phí năm", i.fee, [i.feeNote, i.free].filter(Boolean).join(". "))}${row("Lãi", i.rate)}${i.cond ? row("Điều kiện", i.cond) : ""}</dl>
+    ${i.open ? "" : '<p class="cc-ask">Hỏi ngân hàng xem còn mở không.</p>'}
+    <button type="button" class="cc-cmp" data-cmp="${c.id}" aria-pressed="${on}" aria-label="So sánh ${esc(c.ten)}">So sánh</button>
+    <details><summary>Chi tiết</summary>${more.map(([k, v]) => `<p><b>${k}:</b> ${esc(v)}</p>`).join("")}<p>${[["Trang thẻ", c.ng], ["Thể lệ hoàn tiền", c.ngh], ["Biểu phí", c.ngp]].filter(([, u], n, a) => u && a.findIndex(x => x[1] === u) === n).map(([k, u]) => `<a href="${esc(u)}"${outLink(u)}>${k}</a>`).join(" · ")}${c.ngay ? `<br>Xem ngày ${esc(c.ngay.split("-").reverse().join("/"))}` : ""}</p></details>
+  </article>`;
+}
+function initCards() {
+  renderChrome("");
+  const box = document.getElementById("cards"), q = new URLSearchParams(location.search), STEP = 9, MAX = 3;
+  const all = withIds(realFirst(CARDS).filter(c => c.tt !== "Ngừng phát hành"), "ten");
+  const banks = [...new Set(all.map(c => c.nh))].sort((a, b) => a.localeCompare(b, "vi")), needs = CARD_NEEDS.filter(([k]) => all.some(c => c.nhu?.includes(k)));
+  const st = { nhu: needs.some(([k]) => k === q.get("nhu")) ? q.get("nhu") : "", nh: banks.includes(q.get("nh")) ? q.get("nh") : "", xep: q.get("xep") === "phi" ? "phi" : "" };
+  let shown = STEP, picked = [], name = "", only = null, mccOn = false;
+  box.innerHTML = `<nav class="ctabs" aria-label="Trong trang này"><a href="#tim-the" class="on">Tìm thẻ</a><a href="#ma-mcc">Tra mã MCC</a></nav>
+    <section id="tim-the"><h2 class="hq" id="needH"${needs.length ? "" : " hidden"}>Bạn hay chi vào đâu?</h2><div class="chips"${needs.length ? "" : " hidden"} role="group" aria-labelledby="needH"><button type="button" data-nhu="">Tất cả</button>${needs.map(([k, n]) => `<button type="button" data-nhu="${k}">${esc(n)}</button>`).join("")}</div>
+    <div class="cbar"><label>Ngân hàng<select name="nh"><option value="">Tất cả</option>${banks.map(b => `<option>${esc(b)}</option>`).join("")}</select></label>
+      <label>Xếp theo<select name="xep"><option value="">Hoàn tiền trước</option><option value="phi">Phí năm thấp</option></select></label>
+      <label class="cname">Tên thẻ<input type="search" name="ten" autocomplete="off" placeholder="Ví dụ: cashback"></label></div>
+    <p class="conly" hidden></p><p class="hint ccount" role="status"></p><div class="cgrid"></div><button type="button" class="btn cmore">Xem thêm thẻ</button>${CARD_TEXT}</section>
+    <section id="ma-mcc" class="mcc" hidden><h2 class="hq">Quẹt ở đâu thì được hoàn tiền?</h2><p class="hint">Mỗi nơi bán có một mã 4 số, gọi là MCC. Ngân hàng nhìn mã này để tính hoàn tiền.</p><div class="mcc-in"></div>${MCC_TEXT}</section>
+    <div class="ctray" hidden><p></p><button type="button" class="btn gold" data-open>So sánh</button><button type="button" class="ctray-x" data-none>Bỏ chọn</button></div>
+    <dialog class="cdlg" aria-labelledby="cdlgH"><header><h2 id="cdlgH">So sánh thẻ</h2><button type="button" data-close aria-label="Đóng">✕</button></header><div class="cdlg-in"></div></dialog>`;
+  const $ = s => box.querySelector(s), grid = $(".cgrid"), more = $(".cmore"), tray = $(".ctray"), dlg = $(".cdlg"), num = (v, z) => typeof v === "number" ? v : z;
+  const tab = () => {
+    const m = location.hash === "#ma-mcc";
+    $("#ma-mcc").hidden = !m; $("#tim-the").hidden = m;
+    box.querySelectorAll(".ctabs a").forEach(a => { const on = (a.hash === "#ma-mcc") === m; a.classList.toggle("on", on); on ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"); });
+    tray.hidden = m || !picked.length;
+    if (m && !mccOn) { mccOn = true; drawMcc($(".mcc-in"), all, (names, label) => { only = { names, label }; name = ""; st.nhu = st.nh = ""; shown = STEP; location.hash = "tim-the"; draw(); pick(); $(".ctabs").scrollIntoView(); }).catch(() => { mccOn = false; $(".mcc-in").innerHTML = '<div class="empty-box">Chưa tải được danh sách mã. Bạn tải lại trang nha.</div>'; }); }
+  };
+  const draw = () => {
+    const w = flat(name).split(/\s+/).filter(Boolean), rank = new Map(all.map(c => [c, cardRank(c)]));
+    const list = all.filter(c => (!only || only.names.includes(c.ten)) && (!st.nhu || c.nhu?.includes(st.nhu)) && (!st.nh || c.nh === st.nh) && w.every(x => flat(`${c.nh} ${c.ten} ${c.so || ""}`).includes(x)))
+      .sort((a, b) => st.xep ? num(a.ptn, 1e12) - num(b.ptn, 1e12) || rank.get(a) - rank.get(b) : rank.get(a) - rank.get(b) || num(b.hmax, -1) - num(a.hmax, -1));
+    box.querySelectorAll("[data-nhu]").forEach(b => b.setAttribute("aria-pressed", b.dataset.nhu === st.nhu));
+    box.querySelectorAll("select").forEach(s => { s.value = st[s.name]; });
+    if ($(".cname input").value !== name) $(".cname input").value = name;
+    $(".conly").hidden = !only;
+    $(".conly").innerHTML = only ? `Đang xem: <b>${esc(only.label)}</b> <button type="button" class="btn" data-clear>Xem tất cả thẻ</button>` : "";
+    $(".ccount").textContent = `${list.length} thẻ`;
+    grid.innerHTML = list.length ? list.slice(0, shown).map(c => cardBox(c, picked.includes(c.id), st.nhu)).join("") : `<div class="empty-box">Chưa có thẻ nào hợp với lựa chọn này. <button type="button" class="btn" data-clear>Bỏ lọc</button></div>`;
+    more.hidden = list.length <= shown;
+    const p = new URLSearchParams(Object.entries(st).filter(([, v]) => v)).toString();
+    history.replaceState(null, "", location.pathname + (p ? `?${p}` : "") + location.hash);
+  };
+  const pick = () => {
+    box.querySelectorAll("[data-cmp]").forEach(b => { const on = picked.includes(b.dataset.cmp); b.setAttribute("aria-pressed", on); b.disabled = !on && picked.length === MAX; });
+    $(".ctray p").textContent = picked.length === 1 ? "Chọn thêm 1 thẻ nữa" : `Đã chọn ${picked.length} thẻ`;
+    $("[data-open]").disabled = picked.length < 2;
+    tray.hidden = !picked.length;
+  };
+  const compare = () => {
+    const cs = picked.map(id => all.find(c => c.id === id)), is = cs.map(cardInfo), no = "Chưa rõ";
+    const rows = [["Hoàn tới", (c, i) => i.pct && i.pays ? `<b class="big">${i.pct}</b>${i.kind === "Có hoàn tiền" ? "" : `<br>${esc(i.kind)}`}${i.expired ? "<br>Thể lệ hết hạn" : i.unsure ? "<br>Chưa xác nhận" : ""}` : esc(i.word)], ["Hoàn cho", c => esc(c.hoan || no)], ["Hoàn tối đa", (c, i) => i.pays ? [...i.cap, i.point].filter(Boolean).map(esc).join("<br>") : i.kind === "Không có" ? "Không có" : no], ["Phải chi", (c, i) => i.pays ? esc(i.min) : i.kind === "Không có" ? "Không có" : no],
+      ["Phí năm", (c, i) => [i.fee, i.feeNote].filter(Boolean).map(esc).join("<br>")], ["Miễn phí năm", (c, i) => esc(i.free || (c.ptn === 0 ? "Luôn miễn phí" : no))], ["Lãi", (c, i) => esc(i.rate)], ["Điều kiện", (c, i) => esc(i.cond || no)], ["Phí ngoại tệ", c => esc(c.nt || no)]];
+    $(".cdlg-in").innerHTML = `<table class="ctab n${cs.length}"><thead><tr>${cs.map(c => `<th scope="col"><small>${esc(c.nh)}</small>${esc(c.ten)}</th>`).join("")}</tr></thead>${rows.map(([k, f]) => `<tbody><tr><th colspan="${cs.length}" scope="rowgroup">${k}</th></tr><tr>${cs.map((c, n) => `<td>${f(c, is[n]).replace(/([^<])\/(tháng|năm|kỳ)/g, "$1<wbr>/$2")}</td>`).join("")}</tr></tbody>`).join("")}</table>`;
+    dlg.showModal();
+  };
+  box.onclick = e => {
+    const on = s => e.target.closest(s), n = on("[data-nhu]"), c = on("[data-cmp]");
+    if (c) { const id = c.dataset.cmp; picked = picked.includes(id) ? picked.filter(x => x !== id) : [...picked, id]; return pick(); }
+    if (on("[data-none]")) { picked = []; return pick(); }
+    if (on("[data-open]")) return compare();
+    if (on("[data-close]") || e.target === dlg) return dlg.close();
+    if (n) st.nhu = n.dataset.nhu; else if (on("[data-clear]")) { st.nhu = st.nh = name = ""; only = null; } else if (e.target === more) shown += STEP; else return;
+    if (e.target !== more) shown = STEP;
+    draw(); pick();
+  };
+  $(".cbar").onchange = e => { if (e.target.name === "ten") return; st[e.target.name] = e.target.value; shown = STEP; draw(); pick(); };
+  $(".cname input").oninput = e => { name = e.target.value; shown = STEP; draw(); pick(); };
+  window.addEventListener("hashchange", tab);
+  draw(); tab();
+}
+/* tra MCC: gõ mã, ngành hàng hoặc tên thẻ, không cần dấu. Dữ liệu chỉ tải khi mở mục này. */
+async function drawMcc(el, cards, openCards) {
+  el.innerHTML = '<p class="hint" role="status">Đang tải danh sách mã…</p>';
+  const list = await fetch(MCC_FILE).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }), N = 20, groups = [...new Set(list.map(m => m.nhom))], live = new Set(cards.map(c => c.ten)), diem = new Set(cards.filter(c => c.hoantien === "Hoàn bằng điểm").map(c => c.ten));
+  const idx = list.map(m => flat([m.ma, m.ten, m.nhom, m.vd].filter(Boolean).join(" "))), who = list.map(m => flat([...m.hoan, ...m.loai].map(r => `${r.tenhien} ${r.the.join(" ")}`).join(" | ")));
+  const inRange = (m, w) => { const [a, b] = m.ma.split("-"); return b && /^\d{4}$/.test(w) && +w >= +a && +w <= +b; };
+  el.innerHTML = `<div class="cbar"><label class="mcc-q">Mã, ngành hàng hoặc tên thẻ<input type="search" autocomplete="off" placeholder="Ví dụ: siêu thị, 5411"></label><label>Nhóm<select><option value="">Tất cả</option>${groups.map(g => `<option>${esc(g)}</option>`).join("")}</select></label></div><p class="hint" role="status"></p><div class="mcc-l"></div><button type="button" class="btn cmore">Xem thêm mã</button>`;
+  const inp = el.querySelector("input"), sel = el.querySelector("select"), out = el.querySelector(".mcc-l"), more = el.querySelector(".cmore");
+  let hit = [], shown = N;
+  const rule = (r, pay) => {
+    const names = r.the.filter(t => live.has(t));
+    return `<li><b>${esc(r.tenhien)}</b>${pay && r.muc ? `<span class="muc">${esc(r.muc)}${names.length && names.every(t => diem.has(t)) ? " <small>bằng điểm</small>" : ""}</span>` : ""}${[pay ? r.dieukien : r.ghichu].filter(Boolean).map(t => `<p>${esc(t)}</p>`).join("")}<p class="mcc-go">${names.length ? `<button type="button" data-the="${esc(names.join("|"))}" data-ten="${esc(r.tenhien)}">Xem thẻ</button>` : ""}${/^https?:/.test(r.nguon || "") ? `<a href="${esc(r.nguon)}"${outLink(r.nguon)}>Thể lệ</a>` : ""}</p></li>`;
+  };
+  const body = m => `${m.luuy ? `<p class="mcc-note">${esc(m.luuy)}</p>` : ""}${m.hoan.length ? `<h3>Thẻ có hoàn</h3><ul>${m.hoan.map(r => rule(r, true)).join("")}</ul>` : ""}${m.loai.length ? `<h3>Thẻ không tính mã này</h3><ul>${m.loai.map(r => rule(r)).join("")}</ul>` : ""}${m.hoan.length || m.loai.length ? "" : "<p>Chưa thấy thể lệ nào nhắc tới mã này.</p>"}`;
+  const show = () => {
+    out.innerHTML = hit.slice(0, shown).map(m => `<details data-ma="${esc(m.ma)}"><summary><b>${esc(m.ma)}</b><span>${esc(m.ten)}<small>${esc(m.vd || m.nhom)}</small></span><em>${[m.hoan.length ? `${m.hoan.length} hoàn` : "", m.loai.length ? `${m.loai.length} loại` : ""].filter(Boolean).join(" · ") || "Chưa có thẻ"}</em></summary><div></div></details>`).join("");
+    more.hidden = hit.length <= shown;
+  };
+  const draw = () => {
+    const f = flat(inp.value).trim(), w = f.split(/\s+/).filter(Boolean);
+    hit = list.filter((m, i) => (!sel.value || m.nhom === sel.value) && (!w.length || inRange(m, f) || w.every(x => idx[i].includes(x)) || (!/^\d+$/.test(f) && who[i].includes(f))));
+    shown = N;
+    el.querySelector("p").textContent = hit.length ? `${hit.length} mã` : "Không thấy mã nào. Bạn thử chữ khác nha.";
+    show();
+  };
+  out.addEventListener("toggle", e => { const d = e.target, div = d.lastElementChild; if (d.open && !div.innerHTML) div.innerHTML = body(list.find(m => m.ma === d.dataset.ma)); }, true);
+  out.onclick = e => { const b = e.target.closest("[data-the]"); if (b) openCards(b.dataset.the.split("|"), b.dataset.ten); };
+  more.onclick = e => { e.stopPropagation(); shown += N; show(); };
+  inp.oninput = sel.onchange = draw; draw();
+}
+
+/* ---------- khởi động theo trang ---------- */
+({ home: initHome, listing: initListing, review: initReview, product: initProduct, guide: () => renderChrome("du-lich"), blog: initBlog, homes: initHomes, jobs: initJobs, cards: initCards, legal: () => renderChrome("") })[document.body.dataset.page]?.();
