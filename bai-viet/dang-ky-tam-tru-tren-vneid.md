@@ -7,7 +7,7 @@ anh_mo_ta: Hình vẽ ngôi nhà và chiếc điện thoại có dấu tích
 doc_tiep: dat-coc-phong-tro, o-tro-can-mua-nhung-gi
 ngay: 23/12/2026
 ---
-Bạn ở trọ từ 30 ngày trở lên, ngoài xã hoặc phường mình đăng ký thường trú, thì phải đăng ký tạm trú. Làm trên VNeID cần tài khoản mức 2, hợp đồng thuê phòng và số căn cước của chủ nhà để họ xác nhận. Nộp qua app này thì được miễn lệ phí tới hết ngày 31/12/2026, và theo quy định thì có kết quả trong 3 ngày làm việc kể từ khi hồ sơ hợp lệ.
+Bạn ở trọ từ 30 ngày trở lên, ngoài xã hoặc phường mình đăng ký thường trú, thì phải đăng ký tạm trú. Làm trên VNeID cần tài khoản mức 2, hợp đồng thuê phòng và số căn cước của chủ nhà để họ xác nhận. Nộp qua app này thì bạn có thể được miễn lệ phí tới hết ngày 28/02/2027, còn không thuộc diện miễn thì trả 7.000₫. Theo quy định thì có kết quả trong 3 ngày làm việc kể từ khi hồ sơ hợp lệ.
 
 {{hinh:tam-tru-bon-buoc}}
 
@@ -40,11 +40,13 @@ Tên nút có thể đổi khi app cập nhật. Không quen dùng điện tho�
 
 | Cách nộp | Lệ phí một lần |
 | --- | --- |
-| Trên app VNeID, tới hết 31/12/2026 | Miễn |
+| Trên app VNeID, thuộc diện miễn, tới hết 28/02/2027 | Miễn |
 | Nộp online, khi không thuộc diện miễn | 7.000₫ |
 | Tại công an phường, xã | 15.000₫ |
 
-Khoản miễn này theo [Thông tư 29/2026/TT-BTC](https://lsvn.vn/mien-le-phi-dang-ky-cu-tru-khi-thuc-hien-qua-vneid-tu-01-4-2026-a171048.html). Qua năm 2027, ai có tài khoản mức 2 và đã đưa đủ giấy tờ theo quy định lên VNeID thì vẫn được miễn tới hết ngày 28/02/2027, theo [Thông tư 117/2026/TT-BTC](https://hatinh.gov.vn/vi/bai-viet/tu-158-cong-dan-co-vneid-muc-2-duoc-mien-giam-nhieu-loai-phi-le-phi). Ngoài các trường hợp đó thì nộp online là 7.000₫. Cách nào thì cũng 3 ngày làm việc, và mỗi lần đăng ký được ở tối đa 2 năm, hết thì gia hạn.
+Chuyện miễn lệ phí có hai giai đoạn. Tới hết ngày 31/12/2026, hồ sơ nộp trên VNeID được miễn theo [Thông tư 29/2026/TT-BTC](https://lsvn.vn/mien-le-phi-dang-ky-cu-tru-khi-thuc-hien-qua-vneid-tu-01-4-2026-a171048.html). Từ ngày 01/01/2027 tới hết ngày 28/02/2027, người có tài khoản mức 2 và đủ điều kiện về giấy tờ trên VNeID vẫn được miễn, theo [Thông tư 117/2026/TT-BTC](https://lsvn.vn/nguoi-dan-co-tai-khoan-vneid-cap-do-2-duoc-huong-nhieu-quyen-loi-a183270.html). Từ ngày 01/03/2027 thì trở lại mức thu bình thường, trừ khi có quy định mới.
+
+Cách nào thì cũng 3 ngày làm việc, và mỗi lần đăng ký được ở tối đa 2 năm, hết thì gia hạn.
 
 Mức lệ phí theo Thông tư 75/2022/TT-BTC và thời gian giải quyết thì mình lấy từ bài tổng hợp của [FPT Shop](https://fptshop.com.vn/tin-tuc/danh-gia/thu-tuc-dang-ky-tam-tru-moi-nhat-177295). Trẻ em, người cao tuổi, người khuyết tật và một số nhóm khác được miễn. Số tiền hiện ra trong app lúc bạn nộp mới là số đúng nhất.
 
