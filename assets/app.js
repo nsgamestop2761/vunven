@@ -747,6 +747,8 @@ const cardInfo = c => {
   const has = v => v !== undefined && v !== null && v !== "", no = "Chưa rõ", kind = c.hoantien || (c.hoan ? "Có hoàn tiền" : "Chưa tìm thấy");
   const vnd = n => `${n.toLocaleString("vi-VN")}₫`, amt = n => kind === "Hoàn bằng điểm" ? `${n.toLocaleString("vi-VN")} điểm` : vnd(n);
   const free = (v, y) => v && (/^(miễn|hoàn|giảm)/i.test(v) ? v : `${y}: ${v[0].toLowerCase()}${v.slice(1)}`);
+  /* chi nhiều mới tới mức cao nhất; "mỗi 1 triệu", "giao dịch từ 1 triệu", mức tính theo năm thì không phải bậc chi */
+  const tier = c.min === 0 && /triệu/.test(`${c.hoan} ${c.trangc}`.replace(/mỗi [\d.]+ triệu|giao dịch từ [\d.]+ triệu|[\d.]+ triệu( điểm)?\/năm/gi, ""));
   const [d, m, y] = (c.han || "").slice(0, 10).split("/").map(Number);
   /* thể lệ đã hết hạn thì không hiện mức hoàn như ưu đãi đang chạy */
   const old = [c.kiemgc, c.luuy].map(s => /thể lệ[^.]*đã hết hạn[^.,]*/i.exec(s || "")?.[0]).find(Boolean) || "", expired = !!old || /hết hạn/.test(c.han || "") || !!(y && new Date(y, m - 1, d + 1) < new Date());
@@ -759,8 +761,8 @@ const cardInfo = c => {
     word: expired ? "Thể lệ đã hết hạn" : { "Có hoàn tiền": "Có hoàn tiền", "Không có": "Không hoàn tiền", "Chưa tìm thấy": "Chưa tìm thấy mức hoàn" }[kind] || kind,
     unsure: !!c.nguonhoan, expired,
     cap: has(c.tran) ? [`Tới ${amt(c.tran)}${kind === "Ưu đãi ngắn hạn" ? "" : "/tháng"}`, c.trangc] : [c.trangc || no, ""],
-    tier: c.min === 0 && /triệu/.test(`${c.hoan} ${c.trangc}`),
-    min: c.min === 0 ? /triệu/.test(`${c.hoan} ${c.trangc}`) ? "Không bắt buộc, nhưng mức cao nhất cần chi nhiều hơn" : "Không yêu cầu" : has(c.min) ? `Từ ${vnd(c.min)}/tháng` : spend || no,
+    tier,
+    min: c.min === 0 ? tier ? "Không bắt buộc, nhưng mức cao nhất cần chi nhiều hơn" : "Không yêu cầu" : has(c.min) ? `Từ ${vnd(c.min)}/tháng` : spend || no,
     fee: c.ptn === 0 ? "Miễn phí" : has(c.ptn) ? vnd(c.ptn) : c.ptngc || no,
     feeNote: has(c.ptn) ? c.ptngc : "", free: c.ptn === 0 ? "" : [free(c.mien1, "Miễn năm đầu"), free(c.mien2, "Miễn năm sau")].filter(Boolean).join(". "),
     rate: c.lai || no, cond: [has(c.tn) ? `Thu nhập từ ${vnd(c.tn)}/tháng` : "", c.tngc].filter(Boolean).join(". "),
