@@ -152,7 +152,7 @@ function renderChrome(active) {
       </nav>
       <button class="cat-btn" id="catBtn" aria-expanded="false" aria-label="Danh mục sản phẩm">${ICON.menu}<span>Danh mục</span></button>
       <div class="megamenu" id="megamenu">
-        ${PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}"${active === p.id ? ' class="on"' : ""}><img src="${imgSrc(p.img)}" alt="">${esc(p.name)}</a>`).join("")}
+        ${PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}"${active === p.id ? ' class="on"' : ""}><img src="${imgSrc(p.img)}" alt="" loading="lazy">${esc(p.name)}</a>`).join("")}
         <a href="danh-muc.html" class="all">Tất cả sản phẩm →</a>
       </div>
       <form class="search" action="danh-muc.html" role="search">
@@ -589,6 +589,42 @@ function initListing() {
   document.getElementById("sort").addEventListener("change", e => { st.sort = e.target.value; draw(); });
   document.getElementById("ftoggle").addEventListener("click", () => document.getElementById("filters").classList.toggle("open"));
   draw();
+  if (st.q) searchPosts(st.q);
+}
+
+/* tìm cả bài blog: đọc danh sách bài trong blog.html, hiện dưới phần sản phẩm */
+async function searchPosts(q) {
+  const list = document.getElementById("listGrid"), clean = s => s.toLowerCase().normalize("NFC").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  /* khách gõ có dấu thì so có dấu ("thẻ" khác "thế"), gõ không dấu thì bỏ dấu cả hai bên */
+  const key = clean(q) === flat(clean(q)) ? s => flat(clean(s)) : clean;
+  const text = key(q), words = text.split(" "); if (!text) return;
+  let all;
+  try {
+    const r = await fetch("blog.html"); if (!r.ok) return;
+    const doc = new DOMParser().parseFromString(await r.text(), "text/html");
+    all = [...doc.querySelectorAll(".posts .post")].map(el => ({ el, h: ` ${key(el.querySelector("h2")?.textContent || "")} `, all: ` ${key(el.querySelector("p")?.textContent || "")} ` }));
+  } catch { return; }
+  /* đúng cụm từ trong tên bài, rồi trong phần giới thiệu; không có thì tìm bài có đủ các chữ trong tên */
+  const inTitle = all.filter(x => x.h.includes(` ${text} `)), inText = all.filter(x => !inTitle.includes(x) && x.all.includes(` ${text} `));
+  let hit = [...inTitle, ...inText];
+  if (!hit.length) hit = all.filter(x => words.every(w => x.h.includes(` ${w} `)));
+  const card = /tin dung/.test(flat(q));
+  if (!hit.length && !card) return;
+  const empty = list.querySelector(".empty"); if (empty) { empty.classList.add("has-posts"); empty.textContent = "Chưa có sản phẩm này, bạn xem phần bên dưới nhé."; }
+  const box = document.createElement("section"); box.className = "found-posts";
+  box.innerHTML = `${card ? `<a class="btn" href="the-tin-dung.html">Thẻ tín dụng nào hợp với bạn</a>` : ""}${hit.length ? `<h2>${hit.length} bài viết</h2>` : ""}<div class="posts"></div>`;
+  box.lastElementChild.append(...hit.map(x => document.adoptNode(x.el)));
+  list.after(box);
+  foldPosts(box.lastElementChild);
+}
+/* danh sách bài dài: hiện 12 bài, bấm để xem thêm; quay lại trang thì vẫn mở tới chỗ cũ */
+function foldPosts(posts, key) {
+  const STEP = 12, items = [...posts.children]; if (items.length <= STEP) return;
+  let n = STEP; try { n = Math.max(STEP, +(key && sessionStorage.getItem(key)) || 0); } catch {}
+  const more = document.createElement("button"); more.type = "button"; more.className = "btn cmore"; more.textContent = "Xem thêm bài";
+  const show = () => { items.forEach((x, i) => { x.hidden = i >= n; }); more.hidden = n >= items.length; };
+  more.onclick = () => { const from = n; n += STEP; try { if (key) sessionStorage.setItem(key, n); } catch {} show(); items[from]?.querySelector("a.b")?.focus({ preventScroll: true }); };
+  posts.after(more); show();
 }
 
 /* =========================================================
@@ -749,6 +785,7 @@ function initProduct() {
 /* ---------- blog (trang do scripts/tao-blog.mjs tạo) ---------- */
 function initBlog() {
   renderChrome("blog");
+  const posts = document.querySelector("main .posts"); if (posts) foldPosts(posts, "vv-blog-n");
   document.querySelector(".art-toc")?.addEventListener("click", e => {
     const a = e.target.closest("a"), el = a && document.getElementById(a.hash.slice(1));
     if (el) { e.preventDefault(); el.scrollIntoView(); }
