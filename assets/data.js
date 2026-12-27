@@ -18,7 +18,7 @@
    - freeship   : true nếu shop có freeship
    - link       : link affiliate từng sàn. Để "" thì sàn đó tự ẩn.
    - review     : id bài review trong REVIEWS (nếu có)
-   Mỗi nhóm có `skip`: những món KHÔNG cần mua / có cách rẻ hơn (hiện ở trang danh mục).
+   Mỗi nhóm có `skip`: những món KHÔNG cần mua / có cách rẻ hơn (hiện ở trang sản phẩm).
    Thứ tự các nhóm: sửa PERSONA_ORDER ở cuối file.
    ========================================================= */
 

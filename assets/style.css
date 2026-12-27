@@ -27,8 +27,6 @@ svg.i{width:20px;height:20px;flex:none}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;letter-spacing:-.02em;white-space:nowrap;color:var(--ink)}
 .logo .mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--y500),var(--champ));display:grid;place-items:center;flex:none}
 .logo .mark svg{width:22px;height:22px}
-.cat-btn{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:9px 14px;border-radius:12px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
-.cat-btn:hover{border-color:var(--rose);color:var(--rose)}
 .search{flex:1;display:flex;align-items:center;border-radius:12px;height:46px;padding:0 4px 0 16px;background:var(--paper-2);border:1px solid transparent}
 .search:focus-within{background:#fff;border-color:var(--rose);box-shadow:0 0 0 3px var(--rose-soft)}
 .search input{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:15px;background:transparent}
@@ -45,11 +43,6 @@ svg.i{width:20px;height:20px;flex:none}
 .navrow a{display:block;padding:6px 12px;font-size:13.5px;font-weight:500;color:var(--muted);white-space:nowrap;border-radius:999px}
 .navrow a:hover{background:var(--paper);color:var(--ink)}
 .navrow a.on{background:var(--rose-soft);color:var(--rose);font-weight:700}
-.megamenu{position:absolute;left:180px;top:64px;background:#fff;border-radius:var(--radius);box-shadow:0 16px 40px rgba(180,140,0,.18);padding:10px;width:520px;display:none;grid-template-columns:1fr 1fr;gap:2px;z-index:50}
-.megamenu.open{display:grid}
-.megamenu a{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:10px;font-size:14px;font-weight:600}
-.megamenu a:hover{background:var(--paper)}
-.megamenu img{width:40px;height:40px;border-radius:10px;object-fit:cover}
 
 /* ---------- section headings ---------- */
 .sec{padding:44px 0}
@@ -192,26 +185,11 @@ svg.i{width:20px;height:20px;flex:none}
 .ftr .about{color:var(--muted);margin:12px 0 0;max-width:340px}
 .disclose{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
-/* ---------- listing page ---------- */
+/* ---------- trang tìm kiếm ---------- */
 .crumbs{font-size:13px;color:var(--soft);padding:18px 0 6px}
 .crumbs a:hover{color:var(--rose);text-decoration:underline}
-.list-hero{display:flex;gap:20px;align-items:center;background:var(--paper);border-radius:20px;padding:20px 24px;margin:6px 0 24px}
-.list-hero img{width:92px;height:92px;border-radius:16px;object-fit:cover;flex:none}
-.list-hero h1{font-weight:800;font-size:30px;letter-spacing:-.025em;margin:0 0 4px;line-height:1.2}
-.list-hero p{margin:0;color:var(--muted);max-width:720px}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
 .chip{font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:8px;background:#fff;border:1px solid var(--line)}
-.list-body{display:grid;grid-template-columns:240px 1fr;gap:32px;padding-bottom:56px}
-.filters{align-self:start;position:sticky;top:130px}
-.filters h3{font-size:14px;font-weight:700;margin:0 0 8px}
-.fgroup{padding:16px 0;border-top:1px solid var(--line)}
-.fgroup:first-child{border-top:0;padding-top:0}
-.fgroup label{display:flex;align-items:center;gap:10px;padding:4px 0;font-size:14px;cursor:pointer;color:var(--muted)}
-.fgroup label:hover{color:var(--ink)}
-.fgroup input{width:17px;height:17px;accent-color:var(--rose);margin:0}
-.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;font-size:14px;color:var(--muted)}
-.toolbar select{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:#fff;color:var(--ink);cursor:pointer}
-.ftoggle{display:none;white-space:nowrap}
 #resultCount{white-space:nowrap}
 .empty{grid-column:1/-1;text-align:center;padding:56px 16px;color:var(--muted)}
 .empty .btn{align-self:center}
@@ -295,7 +273,7 @@ td:last-child{color:var(--ink);font-weight:500}
 .toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
 
 /* ---------- nét "xinh mà sang" ---------- */
-.hero h1,.sec-title h2,.promo h3,.list-hero h1,.article h2.t,.nl-box h2,.post h3,.buybox h1,.article h3.s,.trust h3{font-family:var(--serif);font-weight:600;letter-spacing:-.005em}
+.hero h1,.sec-title h2,.promo h3,.article h2.t,.nl-box h2,.post h3,.buybox h1,.article h3.s,.trust h3{font-family:var(--serif);font-weight:600;letter-spacing:-.005em}
 .hero h1{font-weight:600;line-height:1.08}
 .hero h1 span{font-style:italic;color:var(--rose)}
 .hero h1 span::after{display:none}
@@ -304,7 +282,7 @@ td:last-child{color:var(--ink);font-weight:500}
 .logo .mark{background:var(--y500);border-radius:14px;box-shadow:var(--shadow)}
 .topbar{background:#2B2200;color:#FFF8D6}
 .topbar b{color:#FFE45C}
-.search,.search button,.cat-btn,.tab,.who-chips a,.btn,.nl-form,.nl-form button,.toolbar select{border-radius:999px}
+.search,.search button,.tab,.who-chips a,.btn,.nl-form,.nl-form button{border-radius:999px}
 .search{padding-left:20px}
 .who{border-radius:22px;box-shadow:var(--shadow);border-color:#fff}
 .collage img{border-radius:26px;box-shadow:var(--shadow)}
@@ -337,17 +315,6 @@ td:last-child{color:var(--ink);font-weight:500}
 .save{font-size:12.5px;font-weight:600;color:var(--rose);margin-top:2px}
 .skip1{display:inline-block;margin-top:4px;color:var(--muted)}
 .skip1 b{color:var(--rose)}
-.budget{flex:none;background:#fff;border-radius:16px;padding:14px 18px;min-width:230px;display:grid;gap:6px;box-shadow:var(--shadow)}
-.budget small{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--champ-ink)}
-.budget div{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
-.budget b{font-size:17px}
-.budget span{font-size:12.5px;color:var(--muted)}
-.budget em{font-style:normal;font-size:12.5px;font-weight:700;color:var(--rose);border-top:1px dashed var(--line);padding-top:6px}
-.skipbox{border:1px dashed var(--blush);background:#fff;border-radius:16px;padding:16px 20px;margin:-8px 0 24px}
-.skipbox h3{margin:0 0 6px;font-family:var(--serif);font-weight:600;font-size:19px;color:var(--rose-dark)}
-.skipbox ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px 24px;font-size:14px;color:var(--muted)}
-.skipbox li{position:relative;padding-left:22px}
-.skipbox li::before{content:"✕";position:absolute;left:0;top:0;color:var(--rose);font-weight:800;font-size:12px;line-height:1.9}
 .tips{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .tip{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
 .tip b{display:block;font-family:var(--serif);font-size:30px;color:var(--champ-ink);line-height:1;margin-bottom:10px}
@@ -390,9 +357,6 @@ td:last-child{color:var(--ink);font-weight:500}
 }
 @media (max-width:960px){
   .tips{grid-template-columns:1fr 1fr}
-  .skipbox ul{grid-template-columns:1fr}
-  .list-hero{flex-wrap:wrap}
-  .budget{width:100%}
   .hero-grid{grid-template-columns:1fr}
   .collage{height:360px}
   .tiles{grid-template-columns:repeat(4,1fr)}
@@ -402,12 +366,7 @@ td:last-child{color:var(--ink);font-weight:500}
   .fcols{grid-template-columns:1fr 1fr}
   .nl-box{grid-template-columns:1fr}
   .pdp,.article-wrap{grid-template-columns:1fr;gap:24px}
-  .buybox,.scorecard,.filters{position:static}
-  .list-body{grid-template-columns:1fr}
-  .filters{display:none;border:1px solid var(--line);border-radius:var(--radius);padding:16px}
-  .filters.open{display:block}
-  .ftoggle{display:inline-flex}
-  .megamenu{left:24px}
+  .buybox,.scorecard{position:static}
 }
 @media (max-width:720px){
   .cmp-row{grid-template-columns:1fr auto;padding:12px 14px}
@@ -419,13 +378,11 @@ td:last-child{color:var(--ink);font-weight:500}
   .hdr-main{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px;gap:8px 10px}
   .logo{font-size:20px;order:1}
   .logo .mark{width:32px;height:32px}
-  .cat-btn{display:none}
   .hdr-act{order:2;margin-left:auto}
   .hdr-act .lbl{display:none}
   .search{order:3;flex-basis:100%;height:44px}
   .search button span{display:none}
   .search button{padding:0 12px}
-  .megamenu{display:none!important}
   .navrow ul{padding:0 16px 10px}
   .hero{padding:32px 0 40px}
   .collage{height:300px}
@@ -439,9 +396,6 @@ td:last-child{color:var(--ink);font-weight:500}
   .promo h3{font-size:24px}
   .posts,.trust,.pc,.fit{grid-template-columns:1fr}
   .need-intro{flex-direction:column;align-items:flex-start}
-  .list-hero{padding:16px}
-  .list-hero img{width:64px;height:64px}
-  .list-hero h1{font-size:23px}
   .buybox h1{font-size:22px}
   .article h2.t{font-size:24px}
   .nl-box{padding:24px}
@@ -475,7 +429,6 @@ body{font-size:13.5px;line-height:1.5}
 .logo{font-size:18px;gap:8px}
 .logo .mark{width:30px;height:30px;border-radius:9px;background:var(--y500)}
 .logo .mark svg{width:18px;height:18px}
-.cat-btn{padding:7px 11px;border-radius:999px;font-size:13px}
 .search{height:40px;border-radius:999px;padding-left:14px}
 .search input{font-size:13.5px}
 .search button{height:32px;padding:0 14px;border-radius:999px;background:var(--ink);color:var(--y500);font-size:13px}
@@ -575,28 +528,10 @@ body{font-size:13.5px;line-height:1.5}
 }
 
 /* ---------- sửa giao diện điện thoại 2026-12-23 ---------- */
-.list-body>div{min-width:0}
-.toolbar label{display:flex;align-items:center;gap:6px;min-width:0}
-.toolbar select{min-width:0;max-width:100%}
 #resultCount{white-space:nowrap}
-@media (max-width:960px){.list-body{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:720px){
-  .toolbar label{flex:0 1 auto;font-size:0;gap:0}
-  .toolbar select{width:100%;text-overflow:ellipsis}
-  [data-page=listing] main{display:flex;flex-direction:column}
-  [data-page=listing] .skipbox{order:2;margin:0 0 24px}
-  [data-page=listing] .list-body{padding-bottom:24px}
+  [data-page=search] main{display:flex;flex-direction:column}
   .crumbs{padding:10px 0 2px}
-  .list-hero{padding:12px;gap:10px 12px;margin:4px 0 14px;border-radius:14px}
-  .list-hero img{width:48px;height:48px;border-radius:12px}
-  .list-hero h1{font-size:19px}
-  .list-hero .chips{display:none}
-  .budget{min-width:0;grid-template-columns:1fr 1fr;gap:2px 12px;padding:9px 12px;border-radius:12px;box-shadow:none}
-  .budget small,.budget em{grid-column:1/-1}
-  .budget small{font-size:10.5px}
-  .budget div{display:block}
-  .budget b{display:block;font-size:15px}
-  .budget span{font-size:11.5px}
   .has-sticky .sticky-buy{bottom:calc(50px + env(safe-area-inset-bottom))}
   .has-sticky .ftr{padding-bottom:150px}
   .toast{bottom:76px}
@@ -858,31 +793,23 @@ div.row:hover{border-color:var(--line)}
 .mainnav a{padding:7px 9px;border-radius:999px;font-size:13.5px;font-weight:600;white-space:nowrap}
 .mainnav a:hover{background:var(--paper)}
 .mainnav a.on{background:var(--y500)}
-.hdr .logo,.cat-btn,.hdr-act{flex:none}
+.hdr .logo,.hdr-act{flex:none}
 .hdr .search{min-width:0}
-.megamenu{left:auto;right:16px;top:calc(100% + 4px)}
-.megamenu a.on{background:var(--y100)}
-.megamenu .all{grid-column:1/-1;justify-content:center;color:var(--rose)}
 /* hẹp hơn 1080px: ô tìm xuống hàng riêng để menu không bị ép */
 @media (max-width:1080px){
   .hdr-main{flex-wrap:wrap;height:auto;padding-top:8px;padding-bottom:8px;gap:7px 10px}
   .hdr .logo{order:1}
   .mainnav{order:2}
-  .cat-btn{order:3;margin-left:auto;display:flex}
   .hdr-act{order:4;margin-left:0}
   .search{order:5;flex-basis:100%}
 }
 @media (max-width:860px){
-  .cat-btn{width:40px;height:40px;padding:0;justify-content:center;border:0}
-  .cat-btn span,.hdr-act .lbl{display:none}
+  .hdr-act .lbl{display:none}
 }
 @media (max-width:720px){
   .mainnav{order:5;flex-basis:100%;justify-content:space-between;gap:0;margin:0 -4px}
   .mainnav a{padding:8px 5px;font-size:clamp(11.5px,3.45vw,13.5px)}
   .search{order:6}
-  .megamenu{left:14px;right:14px;width:auto;max-height:70vh;overflow-y:auto}
-  .megamenu.open{display:grid!important}
-  .megamenu a{min-width:0;gap:8px;padding:7px;font-size:13px}
 }
 
 /* ---------- font tieng Viet 2026-12-21: mot font Be Vietnam Pro, dau khong bi cat ---------- */
@@ -1025,7 +952,6 @@ main[class^=t-] h1,main[class^=t-] h2,.band .sec-title h2{color:var(--ci)}
 #blog .sec-title h2{color:#5C3C00}
 @media (max-width:720px){.hub b,.hub>:nth-child(-n+2) b{font-size:15px}.sec-title p,.hub small{font-size:13px}}
 /* chỗ bấm đủ to cho ngón tay */
-.toolbar select,.btn.ftoggle,.cmp-btn{min-height:44px}
 .heart::after{content:"";position:absolute;inset:-7px}
 @media (max-width:720px){.sec-title{gap:8px}.sec-title h2{font-size:17px;white-space:nowrap}.sec-title .ti{width:30px;height:30px;margin-right:8px}}
 
@@ -1145,3 +1071,5 @@ main[class^=t-] h1,main[class^=t-] h2,.band .sec-title h2{color:var(--ci)}
 .empty.has-posts{padding:20px 0}.found-posts{margin-top:20px}
 .found-posts>.btn{margin-bottom:20px}.found-posts h2{margin:0 0 14px;font-size:20px}
 .found-posts .post h2{margin:4px 0 5px;font-size:14.5px}
+.list-top{margin:10px 0 24px}.list-top h1{font-size:26px;font-weight:800;line-height:1.25;letter-spacing:-.02em;margin:0 0 4px;overflow-wrap:anywhere}.list-top p{margin:0;color:var(--muted)}
+[data-page=search] main{min-height:50vh;padding-bottom:32px}

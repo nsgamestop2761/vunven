@@ -158,13 +158,13 @@ function homeChrome() {
     <a href="./" class="logo" aria-label="Vun Vén, về trang chủ"><img src="assets/logo.svg?v=20261223" alt="Vun Vén" width="266" height="64"></a>
     <div class="khung">
       <nav aria-label="Menu chính">${MENU.map(([h, n]) => `<a href="${h}">${n}</a>`).join("")}</nav>
-      <form class="tim" action="danh-muc.html" role="search">
+      <form class="tim" action="tim-kiem.html" role="search">
         <label class="sr" for="q">Tìm sản phẩm, bài viết</label>
         <input id="q" name="q" type="search" placeholder="Tìm kiếm" autocomplete="off">
         <button type="submit" aria-label="Tìm">${ICON.search}</button>
       </form>
     </div>
-    <a class="luu" href="danh-muc.html?saved=1" aria-label="Đồ đã lưu">${ICON.heart}<span class="count" data-saved-count></span></a>
+    <a class="luu" href="tim-kiem.html?saved=1" aria-label="Đồ đã lưu">${ICON.heart}<span class="count" data-saved-count></span></a>
   </header>`;
   const nav = document.createElement("nav");
   nav.className = "duoi"; nav.setAttribute("aria-label", "Menu nhanh");
@@ -172,7 +172,7 @@ function homeChrome() {
   document.body.appendChild(nav);
 }
 
-function renderChrome(active) {
+function renderChrome() {
   const hdr = document.getElementById("site-header");
   if (document.body.dataset.page === "home") homeChrome();
   else if (hdr) hdr.innerHTML = `
@@ -187,18 +187,13 @@ function renderChrome(active) {
         <a href="the-tin-dung.html"${document.body.dataset.page === "cards" ? ' class="on"' : ""}>Vun vén thẻ</a>
         <a href="blog.html"${["blog", "guide"].includes(document.body.dataset.page) ? ' class="on"' : ""}>Blog</a>
       </nav>
-      <button class="cat-btn" id="catBtn" aria-expanded="false" aria-label="Danh mục sản phẩm">${ICON.menu}<span>Danh mục</span></button>
-      <div class="megamenu" id="megamenu">
-        ${PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}"${active === p.id ? ' class="on"' : ""}><img src="${imgSrc(p.img)}" alt="" loading="lazy">${esc(p.name)}</a>`).join("")}
-        <a href="danh-muc.html" class="all">Tất cả sản phẩm →</a>
-      </div>
-      <form class="search" action="danh-muc.html" role="search">
-        <label class="sr" for="q">Tìm sản phẩm</label>
-        <input id="q" name="q" placeholder="Tìm deal, sản phẩm…" autocomplete="off">
+      <form class="search" action="tim-kiem.html" role="search">
+        <label class="sr" for="q">Tìm sản phẩm, bài viết</label>
+        <input id="q" name="q" placeholder="Tìm món đồ, bài viết…" autocomplete="off">
         <button type="submit" aria-label="Tìm">${ICON.search}<span>Tìm</span></button>
       </form>
       <nav class="hdr-act">
-        <a href="danh-muc.html?saved=1" aria-label="Đã lưu">${ICON.heart}<span class="lbl">Đã lưu</span><span class="count" data-saved-count></span></a>
+        <a href="tim-kiem.html?saved=1" aria-label="Đã lưu">${ICON.heart}<span class="lbl">Đã lưu</span><span class="count" data-saved-count></span></a>
         ${SHOW.newsletter ? `<a href="#nl" aria-label="Báo giá tốt">${ICON.mail}<span class="lbl">Báo giá tốt</span></a>` : ""}
       </nav>
     </div>
@@ -216,14 +211,14 @@ function renderChrome(active) {
     <div class="wrap">
       <div class="fcols">
         <div><a href="./" class="logo"><img src="assets/logo.svg?v=20261223" alt="Vun Vén" width="266" height="64"></a><p class="about">Hoàn tiền và deal giá tốt, gọn một chỗ.</p></div>
-        <div><h4>Mua theo nhu cầu</h4><ul>${PERSONAS.slice(0, 5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
-        <div><h4 aria-hidden="true">&nbsp;</h4><ul>${PERSONAS.slice(5).map(p => `<li><a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a></li>`).join("")}</ul></div>
-        <div><h4>Vun Vén</h4><ul>${SHOW.reviews ? `<li><a href="./#review">Bài review</a></li>` : ""}${showJobs() ? `<li><a href="viec-lam.html">Kiếm thêm thu nhập</a></li>` : ""}${showHomes() ? `<li><a href="nha.html">Vun vén nhà</a></li>` : ""}<li><a href="the-tin-dung.html">Vun vén thẻ</a></li><li><a href="blog.html">Blog</a></li><li><a href="danh-muc.html">Tất cả sản phẩm</a></li><li><a href="huong-dan-dat-trip-com.html">Hướng dẫn đặt Trip.com</a></li><li><a href="danh-muc.html?saved=1">Đồ đã lưu</a></li>${SHOW.newsletter ? `<li><a href="#nl">Nhận báo giá tốt</a></li>` : ""}</ul></div>
+        <div><h4>Mua sắm</h4><ul><li><a href="${CASHBACK}">Hoàn tiền</a></li><li><a href="${CASHBACK}/#deal">Mã giảm giá</a></li><li><a href="the-tin-dung.html">Vun vén thẻ</a></li></ul></div>
+        <div><h4>Đọc thêm</h4><ul><li><a href="blog.html">Blog</a></li><li><a href="blog/lich-sale-2027">Lịch sale 2027</a></li><li><a href="huong-dan-dat-trip-com.html">Hướng dẫn đặt Trip.com</a></li></ul></div>
+        <div><h4>Của bạn</h4><ul><li><a href="tim-kiem.html?saved=1">Đồ đã lưu</a></li>${showJobs() ? `<li><a href="viec-lam.html">Kiếm thêm thu nhập</a></li>` : ""}${showHomes() ? `<li><a href="nha.html">Vun vén nhà</a></li>` : ""}</ul></div>
       </div>
       ${SHOW.legal ? `<nav class="flegal" aria-label="Thông tin về Vun Vén"><a href="gioi-thieu.html">Giới thiệu</a><a href="lien-he.html">Liên hệ</a><a href="dieu-khoan.html">Điều khoản sử dụng</a><a href="quyen-rieng-tu.html">Quyền riêng tư</a><a href="hoa-hong.html">Web kiếm tiền từ đâu?</a></nav>` : ""}
       <div class="disclose">
         <span>Một số liên kết là link tiếp thị liên kết (affiliate): Vun Vén có thể nhận hoa hồng khi bạn mua, bạn không trả thêm đồng nào. Giá mang tính tham khảo.</span>
-        <span>© 2026 Vun Vén${SHOW.legal ? " · Công ty TNHH Scivia, mã số thuế 0319613586" : ""} · Ảnh sản phẩm: từ shop trên TikTok Shop · Ảnh nhóm: Unsplash</span>
+        <span>© 2026 Vun Vén${SHOW.legal ? " · Công ty TNHH Scivia, mã số thuế 0319613586" : ""} · Ảnh sản phẩm: từ shop trên TikTok Shop · Ảnh trang chủ: Unsplash</span>
       </div>
     </div>
   </footer>`;
@@ -235,17 +230,12 @@ function renderChrome(active) {
     const nav = document.createElement("nav");
     nav.className = "bottom-nav"; nav.setAttribute("aria-label", "Điều hướng");
     nav.innerHTML = `<a href="./" ${on(home)}><b>⌂</b>Trang chủ</a>
-      <a href="danh-muc.html" ${on(document.body.dataset.page === "listing" && !saved)}><b>%</b>Deal</a>
+      <a href="blog.html" ${on(["blog", "guide"].includes(document.body.dataset.page))}><b>✎</b>Blog</a>
       <a href="https://hoantien.vunven.com"><b>₫</b>Hoàn tiền</a>
-      <a href="danh-muc.html?saved=1" ${on(saved)}><b>♡</b>Đã lưu</a>`;
+      <a href="tim-kiem.html?saved=1" ${on(saved)}><b>♡</b>Đã lưu</a>`;
     document.body.appendChild(nav);
   }
 
-  const btn = document.getElementById("catBtn"), mm = document.getElementById("megamenu");
-  if (btn) {
-    btn.addEventListener("click", e => { e.stopPropagation(); const o = mm.classList.toggle("open"); btn.setAttribute("aria-expanded", o); });
-    document.addEventListener("click", e => { if (!mm.contains(e.target)) { mm.classList.remove("open"); btn.setAttribute("aria-expanded", false); } });
-  }
   const q = new URLSearchParams(location.search).get("q");
   if (q) document.getElementById("q").value = q;
   const nl = document.getElementById("nlForm");
@@ -316,7 +306,7 @@ function jobDetail(j) {
     ${j.desc ? `<h3>Giới thiệu</h3><p>${esc(j.desc)}</p>` : ""}${part("Việc cần làm", j.viec)}${part("Yêu cầu", j.can)}${part("Bạn được gì", j.duoc)}</div>`;
 }
 function initJobs() {
-  renderChrome("");
+  renderChrome();
   const box = document.getElementById("jobs"), jobs = jobList();
   if (!jobs.length) { box.innerHTML = emptyBox("Chưa có tin tuyển dụng."); return; }
   inPage(() => {
@@ -402,7 +392,7 @@ function drawDistrict(box, name, all) {
 }
 
 function initHomes() {
-  renderChrome("");
+  renderChrome();
   const box = document.getElementById("homes"), check = document.getElementById("checkSec");
   drawChecklist();
   inPage(() => {
@@ -466,7 +456,7 @@ function drawBlog() {
 }
 
 function initHome() {
-  renderChrome("home");
+  renderChrome();
   drawBlog();
   /* có tin việc, tin nhà thật thì tự đổi "Sắp có" thành link */
   document.querySelectorAll("[data-khi]").forEach(el => { el.hidden = (el.dataset.khi === "jobs") !== showJobs(); });
@@ -488,9 +478,9 @@ function initHome() {
 }
 
 /* =========================================================
-   TRANG DANH MỤC
+   TRANG TÌM KIẾM VÀ ĐỒ ĐÃ LƯU
    ========================================================= */
-/* mô tả và địa chỉ chính riêng cho từng nhóm */
+/* mô tả và địa chỉ chính riêng cho từng trang */
 function setMeta(desc, path) {
   const put = (sel, tag, attrs) => { let el = document.head.querySelector(sel); if (!el) { el = document.createElement(tag); document.head.appendChild(el); } for (const k in attrs) el.setAttribute(k, attrs[k]); };
   put('meta[name="description"]', "meta", { name: "description", content: desc });
@@ -500,77 +490,19 @@ function setMeta(desc, path) {
   put('meta[property="og:description"]', "meta", { property: "og:description", content: desc });
 }
 
-function initListing() {
-  const params = new URLSearchParams(location.search);
-  const st = { nhom: personaById(params.get("nhom")) ? params.get("nhom") : "all", q: (params.get("q") || "").trim(), saved: params.get("saved") === "1", price: "all", shops: [], top: false, ship: false, sale: false, sort: "rel" };
-  renderChrome(st.saved ? "" : st.nhom);
-
-  const PRICES = [["all", "Mọi mức giá"], ["lt500", "Dưới 500.000₫"], ["500-2tr", "500.000₫ – 2.000.000₫"], ["gt2tr", "Trên 2.000.000₫"]];
-  const priceOk = (v, p) => v === "all" || (v === "lt500" ? p < 5e5 : v === "gt2tr" ? p > 2e6 : p >= 5e5 && p <= 2e6);
-  const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d");
-
-  /* lọc theo sàn, xếp theo chênh giá: chỉ hiện khi có giá từ nhiều sàn */
-  const usedShops = Object.entries(SHOPS).filter(([k]) => ALL.some(p => p.offers.some(o => o[0] === k)));
-  if (!ALL.some(multi)) document.querySelector('#sort option[value="gap"]').remove();
-
-  document.getElementById("filters").innerHTML = `
-    <div class="fgroup"><h3>Nhu cầu</h3>
-      <label><input type="radio" name="nhom" value="all" ${st.nhom === "all" ? "checked" : ""}> Tất cả</label>
-      ${PERSONAS.map(p => `<label><input type="radio" name="nhom" value="${p.id}" ${st.nhom === p.id ? "checked" : ""}> ${esc(p.name)}</label>`).join("")}
-    </div>
-    <div class="fgroup"><h3>Giá</h3>${PRICES.map(([v, l]) => `<label><input type="radio" name="price" value="${v}" ${v === "all" ? "checked" : ""}> ${l}</label>`).join("")}</div>
-    ${usedShops.length > 1 ? `<div class="fgroup"><h3>Sàn</h3>${usedShops.map(([k, s]) => `<label><input type="checkbox" name="shop" value="${k}"> ${s.name}</label>`).join("")}</div>` : ""}
-    <div class="fgroup"><h3>Tuỳ chọn</h3>
-      ${ALL.some(p => p.oldPrice) ? `<label><input type="checkbox" name="sale"> Đang giảm giá</label>` : ""}
-      <label><input type="checkbox" name="ship"> Freeship</label>
-      <label><input type="checkbox" name="top"> Được tin dùng (4,7★ hoặc bán trên 50k)</label>
-    </div>`;
-
-  const draw = () => {
-    const per = personaById(st.nhom);
-    const head = document.getElementById("listHead");
-    head.className = "list-hero";
-    let title = per ? `Đồ cho ${per.name}` : "Tất cả sản phẩm", desc = per ? per.desc : "Toàn bộ sản phẩm được Vun Vén chọn lọc cho 10 nhóm nhu cầu.";
-    if (st.q) { title = `Kết quả cho “${st.q}”`; desc = per ? `Trong nhóm ${per.name}.` : "Tìm trong tất cả nhóm."; }
-    if (st.saved) { title = "Đồ bạn đã lưu"; desc = "Bấm vào trái tim trên mỗi sản phẩm để lưu lại xem sau. Danh sách lưu trên trình duyệt này."; }
-    head.innerHTML = `${per && !st.q && !st.saved ? `<img src="${imgSrc(per.img)}" alt="">` : ""}
-      <div style="flex:1"><h1>${esc(title)}</h1><p>${esc(desc)}</p>${per && !st.q && !st.saved ? `<div class="chips">${per.needs.map(n => `<span class="chip">${esc(n)}</span>`).join("")}</div>` : ""}</div>
-      ${per && !st.q && !st.saved ? (() => { const ps = per.products.filter(x => !x.outOfStock), from = ps.some(x => x.range) ? "Từ " : "", need = ps.slice(0, 2).reduce((a, x) => a + x.price, 0), all = ps.reduce((a, x) => a + x.price, 0), saved = ps.reduce((a, x) => a + (x.oldPrice ? x.oldPrice - x.price : 0), 0);
-        return `<div class="budget"><small>Ngân sách gợi ý</small><div><b>${from}${fmt(need)}</b><span>2 món cần nhất</span></div><div><b>${from}${fmt(all)}</b><span>đủ cả bộ ${ps.length} món</span></div>${saved ? `<em>Đang rẻ hơn giá gốc ${mfmt(saved)}</em>` : ""}</div>`; })() : ""}`;
-    const sk = document.getElementById("skipBox");
-    sk.innerHTML = per && !st.q && !st.saved ? `<h3>Đừng phí tiền vào…</h3><ul>${per.skip.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
-    sk.style.display = sk.innerHTML ? "" : "none";
-    document.getElementById("crumbName").textContent = st.saved ? "Đã lưu" : per ? per.name : "Tất cả";
-    document.title = `${title} — Vun Vén`;
-    setMeta(desc, per && !st.q && !st.saved ? `danh-muc?nhom=${per.id}` : "danh-muc");
-
-    const savedIds = Saved.get();
-    let list = ALL.filter(p =>
-      (st.nhom === "all" || p.persona === st.nhom) &&
-      (!st.saved || savedIds.includes(p.id)) &&
-      (!st.q || norm(p.name + " " + personaById(p.persona).name).includes(norm(st.q))) &&
-      priceOk(st.price, p.price) &&
-      (!st.shops.length || st.shops.some(k => p.link[k])) &&
-      (!st.top || p.rating >= 4.7 || p.sold >= 50000) && (!st.ship || p.freeship) && (!st.sale || p.oldPrice));
-    const sorters = { low: (a, b) => a.price - b.price, high: (a, b) => b.price - a.price, rate: (a, b) => (b.rating || 0) - (a.rating || 0) || pop(b) - pop(a), pop: (a, b) => pop(b) - pop(a), gap: (a, b) => gap(b) - gap(a) };
-    if (sorters[st.sort]) list = [...list].sort(sorters[st.sort]);
-    document.getElementById("resultCount").textContent = `${list.length} sản phẩm`;
-    document.getElementById("listGrid").innerHTML = list.length ? list.map(productCard).join("")
-      : `<div class="empty">${st.saved ? "Bạn chưa lưu món nào." : "Không có sản phẩm phù hợp với bộ lọc."} <br><br><a class="btn" href="danh-muc.html">Xem tất cả sản phẩm</a></div>`;
-  };
-
-  document.getElementById("filters").addEventListener("change", e => {
-    const t = e.target;
-    if (t.name === "nhom") { st.nhom = t.value; const u = new URL(location); t.value === "all" ? u.searchParams.delete("nhom") : u.searchParams.set("nhom", t.value); history.replaceState(null, "", u); document.querySelectorAll(".megamenu a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === (t.value === "all" ? "danh-muc.html" : `danh-muc.html?nhom=${t.value}`))); }
-    if (t.name === "price") st.price = t.value;
-    if (t.name === "shop") st.shops = [...document.querySelectorAll('input[name="shop"]:checked')].map(x => x.value);
-    if (["top", "ship", "sale"].includes(t.name)) st[t.name] = t.checked;
-    draw();
-  });
-  document.getElementById("sort").addEventListener("change", e => { st.sort = e.target.value; draw(); });
-  document.getElementById("ftoggle").addEventListener("click", () => document.getElementById("filters").classList.toggle("open"));
-  draw();
-  if (st.q) searchPosts(st.q);
+function initSearch() {
+  const params = new URLSearchParams(location.search), q = (params.get("q") || "").trim(), saved = params.get("saved") === "1";
+  renderChrome();
+  const norm = s => flat(s), ids = Saved.get();
+  const list = saved ? ALL.filter(p => ids.includes(p.id)) : q ? ALL.filter(p => norm(`${p.name} ${personaById(p.persona).name}`).includes(norm(q))) : [];
+  const title = saved ? "Đồ bạn đã lưu" : q ? `Kết quả cho “${q}”` : "Bạn muốn tìm gì?";
+  document.title = `${title} | Vun Vén`;
+  document.getElementById("crumbName").textContent = saved ? "Đồ đã lưu" : "Tìm kiếm";
+  const head = document.getElementById("listHead");
+  head.innerHTML = `<h1>${esc(title)}</h1><p>${saved ? "Bấm trái tim ở món nào thì món đó nằm ở đây. Danh sách chỉ lưu trên trình duyệt này." : q ? "Tìm trong món đồ và bài viết." : "Gõ tên món đồ hoặc điều bạn đang thắc mắc vào ô tìm ở trên."}</p>`;
+  document.getElementById("listGrid").innerHTML = list.length ? list.map(productCard).join("")
+    : saved || q ? `<div class="empty">${saved ? "Bạn chưa lưu món nào." : "Chưa tìm thấy gì. Bạn thử gõ ngắn hơn, hoặc xem danh sách bài viết."}<br><br><a class="btn" href="blog.html">Xem các bài viết</a></div>` : "";
+  if (q && !saved) searchPosts(q);
 }
 
 /* tìm cả bài blog: đọc danh sách bài trong blog.html, hiện dưới phần sản phẩm */
@@ -615,7 +547,7 @@ function initReview() {
   const r = reviewById(new URLSearchParams(location.search).get("id")) || REVIEWS[0];
   if (!SHOW.reviews || !productById(r.product)) { location.replace(productById(r.product) ? `san-pham.html?id=${r.product}` : "./"); return; }
   const p = productById(r.product), per = personaById(p.persona);
-  renderChrome(per.id);
+  renderChrome();
   document.title = `${r.title} — Vun Vén`;
   setMeta(r.summary.slice(0, 155), `review?id=${r.id}`);
   const shops = shopsOf(p), d = off(p);
@@ -623,7 +555,7 @@ function initReview() {
 
   document.getElementById("app").innerHTML = `
   <div class="wrap">
-    <div class="crumbs"><a href="./">Trang chủ</a> › <a href="danh-muc.html?nhom=${per.id}">${esc(per.name)}</a> › Review</div>
+    <div class="crumbs"><a href="./">Trang chủ</a> › Review</div>
     <div class="pdp">
       <div class="gallery">
         <div class="main">${photoHTML(p)}</div>
@@ -682,7 +614,7 @@ function initReview() {
     </div>
 
     <section class="sec">
-      <div class="sec-title"><h2>Cùng bộ “${esc(per.name)}”</h2><a href="danh-muc.html?nhom=${per.id}">Xem tất cả</a></div>
+      <div class="sec-title"><h2>Cùng bộ “${esc(per.name)}”</h2></div>
       <div class="grid g4">${related.slice(0, 4).map(productCard).join("")}</div>
     </section>
     <section class="sec" style="padding-top:0">
@@ -699,16 +631,15 @@ function initReview() {
 function initProduct() {
   const id = new URLSearchParams(location.search).get("id");
   const p = productById(id) || (id ? null : ALL[0]);
-  if (!p) { location.replace("danh-muc.html"); return; }
+  if (!p) { location.replace("tim-kiem.html"); return; }
   const per = personaById(p.persona), r = SHOW.reviews && p.review && reviewById(p.review), d = off(p);
-  renderChrome(per.id);
+  renderChrome();
   document.title = `${multi(p) ? "So giá " : ""}${p.name} — Vun Vén`;
   setMeta(p.why || p.name, `san-pham?id=${p.id}`);
   const related = ALL.filter(x => x.persona === per.id && x.id !== p.id);
-  const rank = per.products.findIndex(x => x.id === p.id) + 1;
   document.getElementById("app").innerHTML = `
   <div class="wrap">
-    <div class="crumbs"><a href="./">Trang chủ</a> › <a href="danh-muc.html?nhom=${per.id}">${esc(per.name)}</a> › ${multi(p) ? "So giá" : "Sản phẩm"}</div>
+    <div class="crumbs"><a href="./">Trang chủ</a> › ${multi(p) ? "So giá" : "Sản phẩm"}</div>
     <div class="pdp">
       <div class="gallery">
         <div class="main">${photoHTML(p)}</div>
@@ -731,7 +662,6 @@ function initProduct() {
         </div>
         <ul class="hl">
           <li>${ICON.check}<span><b>Vì sao đáng mua:</b> ${esc(p.why)}</span></li>
-          <li>${ICON.tag}<span>Món <b>#${rank}/${per.products.length}</b> nên mua trước trong bộ <a href="danh-muc.html?nhom=${per.id}" style="text-decoration:underline">${esc(per.name)}</a></span></li>
         </ul>
         <details open><summary>Trước khi mua, tự hỏi…</summary><div class="dc"><ul class="tips-ul">
           <li>Mình đã có món nào làm được việc tương tự chưa?</li>
@@ -742,7 +672,7 @@ function initProduct() {
       </div>
     </div>
     <section class="sec">
-      <div class="sec-title"><h2>Cùng bộ “${esc(per.name)}”</h2><a href="danh-muc.html?nhom=${per.id}">Xem tất cả</a></div>
+      <div class="sec-title"><h2>Cùng bộ “${esc(per.name)}”</h2></div>
       <div class="grid g4">${related.slice(0, 4).map(productCard).join("")}</div>
     </section>
   </div>
@@ -765,7 +695,7 @@ function initProduct() {
 
 /* ---------- blog (trang do scripts/tao-blog.mjs tạo) ---------- */
 function initBlog() {
-  renderChrome("blog");
+  renderChrome();
   const posts = document.querySelector("main .posts"); if (posts) foldPosts(posts, "vv-blog-n");
   document.querySelector(".art-toc")?.addEventListener("click", e => {
     const a = e.target.closest("a"), el = a && document.getElementById(a.hash.slice(1));
@@ -822,7 +752,7 @@ function cardBox(c, on, need) {
   </article>`;
 }
 function initCards() {
-  renderChrome("");
+  renderChrome();
   const box = document.getElementById("cards"), q = new URLSearchParams(location.search), STEP = 9, MAX = 3;
   const all = withIds(realFirst(CARDS).filter(c => c.tt !== "Ngừng phát hành"), "ten");
   const banks = [...new Set(all.map(c => c.nh))].sort((a, b) => a.localeCompare(b, "vi")), needs = CARD_NEEDS.filter(([k]) => all.some(c => c.nhu?.includes(k)));
@@ -920,4 +850,4 @@ async function drawMcc(el, cards, openCards) {
 }
 
 /* ---------- khởi động theo trang ---------- */
-({ home: initHome, listing: initListing, review: initReview, product: initProduct, guide: () => renderChrome("du-lich"), blog: initBlog, homes: initHomes, jobs: initJobs, cards: initCards, legal: () => renderChrome("") })[document.body.dataset.page]?.();
+({ home: initHome, search: initSearch, review: initReview, product: initProduct, guide: () => renderChrome(), blog: initBlog, homes: initHomes, jobs: initJobs, cards: initCards, legal: () => renderChrome() })[document.body.dataset.page]?.();

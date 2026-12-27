@@ -6,7 +6,7 @@ ngay: 23/12/2026
 anh: assets/img/bia/qua-tet-bieu-bo-me.png
 tiep_thi: co
 doc_tiep: am-sieu-toc-moi-mua, inox-304-va-316, hoan-tien-mua-sam-la-gi
-nut: Xem nhóm Quà biếu bố mẹ | danh-muc.html?nhom=bieu-bo-me
+nut: Nhận hoàn tiền khi mua quà | https://hoantien.vunven.com
 ---
 Hồi 2015, một chị ở Gia Lâm [kể trên VietNamNet](https://vietnamnet.vn/bieu-tet-me-chong-chi-thich-tien-tuoi-thoc-that-219035.html) chuyện mua hai chiếc áo dạ biếu bố mẹ chồng. Hai cụ không ưng, bảo áo quần còn bao nhiêu cái chưa mặc tới, bắt đem trả. Chị phải nhờ người bán lại, lỗ gần 500.000₫. Từ đó chị biếu tiền, và không nghe ai phàn nàn nữa.
 

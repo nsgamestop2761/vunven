@@ -14,7 +14,7 @@ Tín đồ skincare · Cô dâu sắp cưới · Mới ra ở riêng · Dân xê
 | File | Nội dung |
 |---|---|
 | `index.html` | Trang chủ: danh mục tròn, mua theo nhu cầu, bán chạy, giảm sâu, review |
-| `danh-muc.html` | Trang danh mục + bộ lọc (`?nhom=me-bim`, `?q=tai nghe`, `?saved=1`) |
+| `tim-kiem.html` | Tìm món đồ, bài viết (`?q=tai nghe`) và đồ đã lưu (`?saved=1`). Trang danh mục cũ đã bỏ 28/12/2026, địa chỉ cũ chuyển về `/blog` trong `_redirects` |
 | `san-pham.html` | **Trang so giá** cho mọi sản phẩm (`?id=may-hut-sua`): bảng giá 3 sàn, sàn rẻ nhất, chênh lệch |
 | `review.html` | Bài review dạng trang sản phẩm (`?id=may-hut-sua`) |
 | `assets/data.js` | **Toàn bộ sản phẩm, giá, link affiliate, bài review — chỉ cần sửa file này** |
