@@ -2,8 +2,7 @@
 tieu_de: Sạc dự phòng đi máy bay được không, và bạn phải để ở đâu?
 mo_ta: Mỗi khách được mang tối đa 2 sạc dự phòng, để trong hành lý xách tay. Cách đổi mAh sang Wh để biết cục sạc của bạn có vượt mức hay không.
 loai: Du lịch
-anh: bia-sac-du-phong
-anh_mo_ta: Hình vẽ cục sạc dự phòng bên cạnh chiếc máy bay
+anh: assets/img/bia/sac-du-phong-di-may-bay.png
 doc_tiep: vali-xach-tay-bao-nhieu-inch, di-da-lat-can-mang-gi
 ngay: 23/12/2026
 ---

@@ -2,8 +2,7 @@
 tieu_de: Vì sao đơn của bạn không được hoàn tiền? Sáu lý do hay gặp nhất
 mo_ta: Vì sao mua qua link hoàn tiền mà không thấy đơn hoặc chỉ được 0₫, trả một món thì sao, ví chưa đủ mức rút thì làm gì, và cách tránh cho lần sau.
 loai: Hiểu hoàn tiền
-anh: bia-don-khong-hoan-tien
-anh_mo_ta: Hình vẽ đơn hàng có dấu hỏi bên cạnh đồng tiền
+anh: assets/img/bia/don-khong-duoc-hoan-tien.png
 doc_tiep: hoan-tien-mua-sam-la-gi, khong-dung-duoc-ma-giam-gia-shopee
 ngay: 23/12/2026
 ---

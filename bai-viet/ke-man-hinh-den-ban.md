@@ -3,8 +3,7 @@ tieu_de: Tư thế ngồi làm việc máy tính đúng: bạn kê màn hình v�
 mo_ta: Chiều nào cũng mỏi cổ? Màn hình nên cách mắt bao nhiêu, cao tới đâu, laptop thì kê thế nào và đèn bàn đặt bên nào. Bạn kê lại trong 10 phút.
 loai: Dùng và giữ đồ
 ngay: 23/12/2026
-anh: bia-ke-man-hinh
-anh_mo_ta: Hình vẽ màn hình máy tính và đèn bàn
+anh: assets/img/bia/ke-man-hinh-den-ban.png
 doc_tiep: o-cam-dien-bi-nong, o-tro-can-mua-nhung-gi
 ---
 Bạn kê màn hình sao cho mép trên ngang tầm mắt hoặc thấp hơn một chút, và để cách mắt khoảng 50 tới 100cm. Đèn bàn thì đặt bên cạnh, đừng để nó chiếu thẳng vào mắt hay vào màn hình. Làm hết mấy việc này chỉ mất chừng 10 phút.

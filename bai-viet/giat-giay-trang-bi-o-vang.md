@@ -2,8 +2,7 @@
 tieu_de: Giặt giày trắng bị ố vàng thì bạn làm sao cho trắng lại?
 mo_ta: Vì sao giày trắng bị ố vàng sau khi giặt, cách tẩy bằng bột tẩy oxy, cách phơi bằng giấy trắng trong bóng râm và lỗi cần tránh.
 loai: Dùng và giữ đồ
-anh: bia-giay-trang-o-vang
-anh_mo_ta: Hình vẽ chiếc giày trắng có vệt ố vàng
+anh: assets/img/bia/giat-giay-trang-bi-o-vang.png
 doc_tiep: cach-do-size-giay, cach-ve-sinh-may-giat
 ngay: 23/12/2026
 ---

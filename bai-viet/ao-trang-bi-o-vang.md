@@ -2,8 +2,7 @@
 tieu_de: Áo trắng bị ố vàng ở nách thì bạn tẩy thế nào cho sạch?
 mo_ta: Áo trắng ố vàng ở nách và cổ là do mồ hôi gặp lăn khử mùi. Cách ngâm bột tẩy oxy, lỗi làm vết ố bám chặt hơn và cách ngừa.
 loai: Dùng và giữ đồ
-anh: bia-ao-trang-o-vang
-anh_mo_ta: Hình vẽ áo thun trắng có vết ố vàng ở nách
+anh: assets/img/bia/ao-trang-bi-o-vang.png
 doc_tiep: cach-giat-co-trang-diem, cach-ve-sinh-may-giat
 ngay: 23/12/2026
 ---

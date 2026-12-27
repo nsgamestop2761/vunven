@@ -2,8 +2,7 @@
 tieu_de: Chảo chống dính bị tróc có độc không, khi nào bạn nên bỏ?
 mo_ta: Chảo chống dính bị trầy, bị tróc thì còn dùng được không, lỡ nuốt phải mảnh tróc có sao không, và cách bạn dùng chảo cho bền hơn 2 năm.
 loai: Dùng và giữ đồ
-anh: bia-chao
-anh_mo_ta: Hình vẽ chiếc chảo chống dính bị trầy
+anh: assets/img/bia/chao-chong-dinh-khi-nao-nen-bo.png
 doc_tiep: inox-304-va-316, noi-chien-khong-dau-bao-nhieu-lit
 ngay: 23/12/2026
 ---

@@ -2,8 +2,7 @@
 tieu_de: Bếp từ và bếp hồng ngoại, bạn nên mua cái nào?
 mo_ta: Bếp từ và bếp hồng ngoại khác nhau thế nào, bếp nào hao điện hơn, bếp nào kén nồi, và cách bạn thử nồi ở nhà bằng một cục nam châm.
 loai: Chọn đồ
-anh: bia-bep-tu
-anh_mo_ta: Hình vẽ bếp điện đơn với cái nồi
+anh: assets/img/bia/bep-tu-va-bep-hong-ngoai.png
 doc_tiep: inox-304-va-316, o-cam-dien-bi-nong
 ngay: 23/12/2026
 ---

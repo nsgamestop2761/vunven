@@ -2,8 +2,7 @@
 tieu_de: Kính phân cực là gì, và bạn có cần khi đã có kính chống UV?
 mo_ta: Kính phân cực giảm chói chứ không tự chống tia UV. Cách bạn đọc nhãn UV400, tự thử kính phân cực bằng màn hình, và lúc nào không nên đeo.
 loai: Chọn cỡ, chọn loại
-anh: bia-kinh-phan-cuc
-anh_mo_ta: Hình vẽ kính râm và tia nắng
+anh: assets/img/bia/kinh-phan-cuc-la-gi.png
 doc_tiep: boi-kem-chong-nang-bao-nhieu-la-du, di-da-lat-can-mang-gi
 ngay: 23/12/2026
 ---

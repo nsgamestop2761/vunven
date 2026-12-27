@@ -3,8 +3,7 @@ tieu_de: Quà 8/3 cho mẹ, cho vợ, cho người yêu: bạn chọn sao?
 mo_ta: Chọn quà 8/3 theo điều người ta hay nói, từ mức không tốn tiền tới vài trăm nghìn. Bài có lịch đặt online để quà của bạn tới kịp ngày.
 loai: Chọn đồ
 ngay: 23/12/2026
-anh: bia-qua-8-3
-anh_mo_ta: Hình vẽ hộp quà thắt nơ có thẻ ghi 8/3
+anh: assets/img/bia/qua-8-3-cho-me.png
 doc_tiep: qua-tet-bieu-bo-me, quay-video-mo-hang
 ---
 Bạn hãy thử nhớ lại xem trong tháng này người đó đã than câu gì, chẳng hạn như “đồng hồ của mẹ hết pin rồi” hay “đứng bếp hoài mỏi cổ quá”. Mua đúng món liên quan tới câu đó thì gần như không chọn sai.

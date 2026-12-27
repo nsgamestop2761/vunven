@@ -2,8 +2,7 @@
 tieu_de: Chất lỏng mang lên máy bay được bao nhiêu ml, bạn soạn thế nào?
 mo_ta: Bay quốc tế mỗi chai tối đa 100ml, bay trong nước thì thoải mái hơn. Nước mắm, rượu, sữa cho bé và mỹ phẩm thì bạn để ở đâu cho đúng.
 loai: Du lịch
-anh: bia-chat-long
-anh_mo_ta: Hình vẽ mấy chai nhỏ trong túi zip trong suốt
+anh: assets/img/bia/chat-long-mang-len-may-bay.png
 doc_tiep: vali-xach-tay-bao-nhieu-inch, sac-du-phong-di-may-bay
 ngay: 23/12/2026
 ---

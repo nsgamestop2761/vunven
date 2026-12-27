@@ -2,8 +2,7 @@
 tieu_de: Mua đồ cũ online, bạn cần kiểm tra gì trước khi trả tiền?
 mo_ta: Món nào nên mua cũ, món nào không, năm câu hỏi người bán, cách bạn thử đồ điện và cách trả tiền để không mất trắng khi mua đồ cũ.
 loai: Mua online an toàn
-anh: bia-do-cu
-anh_mo_ta: Hình vẽ cái quạt cũ có gắn thẻ giá
+anh: assets/img/bia/mua-do-cu-online-can-kiem-tra-gi.png
 doc_tiep: mua-iphone-cu-can-kiem-tra-gi, cach-nhan-biet-shop-lua-dao
 ngay: 23/12/2026
 ---

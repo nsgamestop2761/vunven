@@ -2,8 +2,7 @@
 tieu_de: Máy giặt bao nhiêu kg là vừa, và bao nhiêu kg thì giặt được chăn?
 mo_ta: Nhà mấy người thì mua máy giặt bao nhiêu kg, số kg trên máy nghĩa là gì, và bạn cần máy cỡ nào để giặt được chăn mỏng hay chăn dày.
 loai: Chọn cỡ, chọn loại
-anh: bia-may-giat
-anh_mo_ta: Hình vẽ máy giặt cửa trước
+anh: assets/img/bia/may-giat-bao-nhieu-kg-la-vua.png
 doc_tiep: may-lanh-1hp-cho-phong-bao-nhieu-m2, giat-do-so-sinh-lan-dau
 ngay: 23/12/2026
 ---

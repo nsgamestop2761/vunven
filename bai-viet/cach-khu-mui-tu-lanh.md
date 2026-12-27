@@ -2,8 +2,7 @@
 tieu_de: Cách khử mùi tủ lạnh khi bạn đã lau rồi mà vẫn hôi
 mo_ta: Tủ lạnh lau rồi vẫn hôi thường do ron cửa, lỗ thoát nước hoặc khay nước phía sau. Cách bạn tìm chỗ gây mùi và dùng baking soda, than, cà phê.
 loai: Dùng và giữ đồ
-anh: bia-tu-lanh-hoi
-anh_mo_ta: Hình vẽ tủ lạnh mở cửa và hũ baking soda
+anh: assets/img/bia/cach-khu-mui-tu-lanh.png
 doc_tiep: tu-lanh-mini-co-ton-dien-khong, thot-go-bi-moc
 ngay: 23/12/2026
 ---

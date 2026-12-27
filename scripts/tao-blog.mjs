@@ -157,16 +157,16 @@ ${body}
 </html>
 `;
 
-/* ---------- khung hoàn tiền cuối mỗi bài: lấy mức hoàn từ khung ở trang chủ để hai chỗ luôn khớp ---------- */
+/* ---------- khung hoàn tiền cuối mỗi bài: lấy mức hoàn từ các ô data-muc ở trang chủ để hai chỗ luôn khớp ---------- */
 const HOAN = "https://hoantien.vunven.com";
-const home = read("index.html"), pick = re => (re.exec(home) || fail("không đọc được khung hoàn tiền trong index.html"))[1];
+const home = read("index.html"), muc = k => (new RegExp(`data-muc="${k}">([^<]+)<`).exec(home) || fail(`không đọc được mức hoàn "${k}" trong index.html`))[1];
 const cashbackCard = `<aside class="cashback-card" aria-label="Hoàn tiền" style="margin:32px 0 16px">
 <div class="cb-main">
 <div class="cb-row"><h2>Bạn muốn được hoàn tiền?</h2></div>
 <p style="margin:6px 0 10px">Trước khi mua, bạn dán link món hàng vào trang hoàn tiền rồi mua qua link mới.</p>
-${pick(/(<div class="cb-offer">.*?<\/div>)/)}
-${pick(/(<p class="cb-rates">.*?<\/p>)/)}
-${pick(/(<p class="cb-note">.*?<\/p>)/)}
+<div class="cb-offer"><span class="big">Tới ${muc("tiktok")}</span><span>ở TikTok Shop</span></div>
+<p class="cb-rates">Lazada tới ${muc("lazada")} · Shopee tới ${muc("shopee")}</p>
+<p class="cb-note">Hoàn 45% hoa hồng sàn, không phải 45% giá đơn</p>
 </div>
 <a class="cb-cta" href="${HOAN}">Dán link nhận hoàn</a>
 </aside>
@@ -221,7 +221,7 @@ for (const p of posts) {
 <nav class="crumbs" aria-label="Đường dẫn"><a href="./">Trang chủ</a> <span>/</span> <a href="blog.html">Blog</a> <span>/</span> <span aria-current="page">${esc(p.loai)}</span></nav>
 <h1>${esc(p.tieu_de)}</h1>
 <p class="meta">Vun Vén · Cập nhật <time datetime="${vnDate(upd)}">${upd}</time> · Đọc khoảng ${mins} phút</p>
-${p.video ? "" : `<figure class="art-cover"><img src="${esc(cover)}" alt="${esc(p.anh_mo_ta || "")}" width="780" height="439" fetchpriority="high"></figure>\n`}<div class="prose">
+${p.video ? "" : `<figure class="art-cover"><img src="${esc(cover)}" alt="${esc(p.anh_mo_ta || "")}" width="1200" height="750" fetchpriority="high"></figure>\n`}<div class="prose">
 ${render(list.slice(0, first), p)}${toc}${render(list.slice(first), p)}${cta}${related(p)}</div>
 ${cashbackCard}${note}</article>` }));
 }

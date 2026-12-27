@@ -2,8 +2,7 @@
 tieu_de: Shopee giao hàng chậm thì bạn phải làm sao? Xem đơn đang kẹt ở đâu trước
 mo_ta: Đơn Shopee bao lâu thì tới, đơn kẹt ở từng bước thì làm gì, cách hối giao, nhận voucher giao trễ và lấy lại tiền khi hàng không tới.
 loai: Mua online an toàn
-anh: bia-shopee-giao-cham
-anh_mo_ta: Hình vẽ xe giao hàng bên cạnh đồng hồ
+anh: assets/img/bia/shopee-giao-hang-cham.png
 doc_tiep: cach-tra-hang-hoan-tien-shopee, gia-shipper-goi-dien, kiem-tra-hang-truoc-khi-nhan
 ngay: 23/12/2026
 ---

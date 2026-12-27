@@ -3,8 +3,7 @@ tieu_de: Hoàn tiền mua sắm là gì? Tiền ở đâu ra?
 mo_ta: Hoàn tiền mua sắm là gì, có lừa đảo không, một đơn trên Shopee, Lazada, TikTok Shop được khoảng bao nhiêu và lúc nào thì mất.
 loai: Hiểu hoàn tiền
 ngay: 23/12/2026
-anh: bia-hoan-tien
-anh_mo_ta: Hình vẽ túi hàng và đồng tiền được trả lại
+anh: assets/img/bia/hoan-tien-mua-sam-la-gi.png
 tiep_thi: co
 doc_tiep: qua-tet-bieu-bo-me, kiem-tra-hang-truoc-khi-nhan, huong-dan-dat-trip-com
 ---

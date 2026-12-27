@@ -3,8 +3,7 @@ tieu_de: Trà gừng đường nâu An Nhiên có gì, bạn uống mỗi ngày 
 mo_ta: Trong gói trà gừng đường nâu An Nhiên có những gì, đường nhiều hay ít, uống lúc nào thì hợp và những ai nên hỏi bác sĩ trước khi uống.
 loai: Dùng và giữ đồ
 ngay: 23/12/2026
-anh: bia-tra-gung
-anh_mo_ta: Hình vẽ ly trà gừng đang bốc hơi
+anh: assets/img/bia/tra-gung-duong-nau.png
 doc_tiep: qua-tet-bieu-bo-me, am-sieu-toc-moi-mua
 ---
 Trong gói trà này có đường nâu, nụ hồng, táo đỏ, gừng, kỳ tử và long nhãn, trong đó đường nâu được trang bán liệt kê đầu tiên. Người khoẻ mạnh thì thỉnh thoảng uống một ly không sao, nhưng nếu bạn định uống mỗi ngày thì hãy tính luôn phần đường trong gói.

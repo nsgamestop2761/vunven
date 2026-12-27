@@ -2,8 +2,7 @@
 tieu_de: Thớt gỗ bị mốc thì bạn có nên dùng tiếp không?
 mo_ta: Thớt gỗ bị mốc ngoài mặt thì xử lý ra sao, mốc tới mức nào thì nên bỏ, và cách rửa, phơi để thớt nhà bạn không mốc lại trong mùa nồm.
 loai: Dùng và giữ đồ
-anh: bia-thot-go
-anh_mo_ta: Hình vẽ tấm thớt gỗ có vài đốm mốc
+anh: assets/img/bia/thot-go-bi-moc.png
 doc_tiep: nom-am-nen-lam-gi, chao-chong-dinh-khi-nao-nen-bo
 ngay: 23/12/2026
 ---

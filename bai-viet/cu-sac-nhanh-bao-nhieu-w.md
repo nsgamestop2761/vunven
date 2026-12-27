@@ -2,8 +2,7 @@
 tieu_de: Củ sạc nhanh bao nhiêu W là đủ cho điện thoại và laptop của bạn?
 mo_ta: Điện thoại cần củ sạc 20W, 30W hay 45W, laptop cần bao nhiêu W, sạc củ lớn có hại pin không, và cách bạn đọc chữ PD, PPS trên củ sạc.
 loai: Chọn cỡ, chọn loại
-anh: bia-cu-sac
-anh_mo_ta: Hình vẽ củ sạc và sợi dây cáp
+anh: assets/img/bia/cu-sac-nhanh-bao-nhieu-w.png
 doc_tiep: sac-du-phong-di-may-bay, o-cam-dien-bi-nong
 ngay: 23/12/2026
 ---

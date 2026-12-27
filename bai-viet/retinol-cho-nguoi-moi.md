@@ -2,8 +2,7 @@
 tieu_de: Retinol cho người mới: bạn bắt đầu thế nào cho đỡ bong tróc?
 mo_ta: Người mới dùng retinol nên chọn nồng độ nào, mỗi tuần mấy lần, bôi trước hay sau kem dưỡng, và ai thì không nên dùng, nhất là khi mang thai.
 loai: Chăm da
-anh: bia-retinol
-anh_mo_ta: Hình vẽ tuýp kem và mặt trăng
+anh: assets/img/bia/retinol-cho-nguoi-moi.png
 doc_tiep: da-bi-rat-khi-skincare, thu-tu-skincare-sang-toi
 ngay: 23/12/2026
 ---

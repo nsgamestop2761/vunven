@@ -3,8 +3,7 @@ tieu_de: Mua hàng quốc tế Shopee: CCCD, thuế, bao lâu tới?
 mo_ta: Vì sao Shopee cần số CCCD của bạn, đơn dưới 1 triệu có mất thuế không, phải chờ bao lâu và trả hàng thế nào. Bài được cập nhật vào tháng 12/2026.
 loai: Mua online an toàn
 ngay: 23/12/2026
-anh: bia-quoc-te
-anh_mo_ta: Hình vẽ thùng hàng bay cạnh quả địa cầu
+anh: assets/img/bia/mua-hang-quoc-te-shopee.png
 doc_tiep: quay-video-mo-hang, cach-nhan-biet-shop-lua-dao
 ---
 Khi mua hàng quốc tế trên Shopee, bạn phải nhập số CCCD một lần, chờ hàng khoảng 7 tới 15 ngày, và vẫn có 15 ngày để yêu cầu trả hàng giống như đơn trong nước. Với đơn dưới 1 triệu, hiện nay người mua vẫn phải chịu thuế giá trị gia tăng.

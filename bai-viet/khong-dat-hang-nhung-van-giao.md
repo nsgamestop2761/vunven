@@ -3,8 +3,7 @@ tieu_de: Bạn không đặt hàng mà shipper vẫn giao, phải làm sao?
 mo_ta: Cách kiểm tra đơn lạ trong một phút trên Shopee, TikTok Shop, Lazada, bạn nên làm gì khi người nhà lỡ trả tiền, và vì sao đừng quét mã QR trong hộp.
 loai: Mua online an toàn
 ngay: 23/12/2026
-anh: bia-don-la
-anh_mo_ta: Hình vẽ gói hàng có dấu hỏi đặt trước cửa
+anh: assets/img/bia/khong-dat-hang-nhung-van-giao.png
 doc_tiep: gia-shipper-goi-dien, kiem-tra-hang-truoc-khi-nhan
 ---
 Bạn đừng vội trả tiền, mở app mua hàng ra tìm mã vận đơn in trên gói đã. Nếu không thấy đơn nào khớp thì bạn cứ từ chối nhận, mình không nợ ai nên cũng chẳng phải ngại.

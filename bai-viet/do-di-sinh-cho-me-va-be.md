@@ -2,8 +2,7 @@
 tieu_de: Đồ đi sinh cho mẹ và bé gồm những gì, bạn soạn khi nào?
 mo_ta: Danh sách đồ đi sinh cho mẹ, cho bé và cho người đi cùng, kèm số lượng vừa đủ. Bạn nên soạn từ tuần 36 và hỏi bệnh viện phát sẵn món gì trước khi mua.
 loai: Chọn đồ
-anh: bia-do-di-sinh
-anh_mo_ta: Hình vẽ giỏ đồ có bình sữa và bộ quần áo em bé
+anh: assets/img/bia/do-di-sinh-cho-me-va-be.png
 doc_tiep: giat-do-so-sinh-lan-dau, binh-giu-nhiet-bi-hoi
 ngay: 23/12/2026
 ---

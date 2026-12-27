@@ -3,8 +3,7 @@ tieu_de: Bạn nên mua vali khoá sập hay khoá kéo?
 mo_ta: Vali khung nhôm khoá sập nặng hơn khoá kéo bao nhiêu ký, loại nào chắc hơn, loại nào dễ sửa, và bạn hay đi kiểu nào thì nên chọn loại nào.
 loai: Chọn cỡ, chọn loại
 ngay: 23/12/2026
-anh: bia-vali-khoa
-anh_mo_ta: Hình vẽ hai chiếc vali, một khoá sập và một khoá kéo
+anh: assets/img/bia/vali-khoa-sap-hay-khoa-keo.png
 doc_tiep: vali-xach-tay-bao-nhieu-inch, di-da-lat-can-mang-gi
 ---
 Nếu hay đi máy bay với vé 7kg thì bạn nên chọn khoá kéo, vì vali nhẹ hơn. Còn nếu hay ký gửi và có đồ dễ bể thì vali khung nhôm khoá sập sẽ hợp hơn, vì nó cứng và không có đường khoá kéo dễ bị bung.

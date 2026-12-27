@@ -2,8 +2,7 @@
 tieu_de: Đồ mua online bị hỏng thì bạn bảo hành ở đâu?
 mo_ta: Đồ mua online hỏng thì gọi shop, gọi hãng hay báo sàn trước, bạn cần giữ giấy tờ gì, và luật bắt bên bán phải làm gì khi sửa hoài không xong.
 loai: Mua online an toàn
-anh: bia-bao-hanh
-anh_mo_ta: Hình vẽ tấm phiếu bảo hành và cái cờ lê
+anh: assets/img/bia/bao-hanh-do-mua-online.png
 doc_tiep: cach-tra-hang-hoan-tien-shopee, quay-video-mo-hang
 ngay: 23/12/2026
 ---

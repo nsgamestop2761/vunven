@@ -2,8 +2,7 @@
 tieu_de: Bị lừa chuyển khoản, bạn phải làm gì ngay bây giờ?
 mo_ta: Lỡ chuyển tiền cho kẻ lừa đảo thì bạn gọi ngân hàng trước, giữ bằng chứng, rồi báo công an phường, xã. Các bước theo thứ tự, và cách tránh bị lừa lần hai.
 loai: Mua online an toàn
-anh: bia-bi-lua
-anh_mo_ta: Hình vẽ điện thoại có dấu chấm than và đồng tiền bay đi
+anh: assets/img/bia/bi-lua-chuyen-khoan-phai-lam-sao.png
 doc_tiep: cach-nhan-biet-shop-lua-dao, gia-shipper-goi-dien
 ngay: 23/12/2026
 ---

@@ -568,7 +568,7 @@ body{font-size:13.5px;line-height:1.5}
   .posts,.trust{grid-template-columns:1fr}
   .post p{display:none}
   .bottom-nav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:46;background:#fff;border-top:1px solid var(--line);padding:7px 6px calc(7px + env(safe-area-inset-bottom))}
-  .bottom-nav a{text-align:center;font-size:10.5px;font-weight:700;color:var(--muted)}
+  .bottom-nav a{text-align:center;font-size:12px;font-weight:700;color:var(--muted)}
   .bottom-nav a b{display:block;font-size:16px;line-height:1.25;color:var(--ink)}
   .bottom-nav a.on{color:var(--ink)}
   .bottom-nav a.on b{background:var(--y500);border-radius:999px;width:40px;margin:0 auto}
@@ -1139,3 +1139,9 @@ main[class^=t-] h1,main[class^=t-] h2,.band .sec-title h2{color:var(--ci)}
 @media (max-width:1000px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.cgrid{grid-template-columns:minmax(0,1fr);gap:12px}.cbar label{flex:1 1 140px}.cbar select{min-width:0;width:100%}}
 @media (max-width:640px){.cbar .cname,.cbar .mcc-q{flex-basis:100%}.cbar input,.cbar .mcc-q input{width:100%}.ctabs{width:100%}.ctabs a{flex:1;justify-content:center;padding:0 8px}.mcc-l{grid-template-columns:minmax(0,1fr)}.ctray{left:12px;right:12px;bottom:calc(62px + env(safe-area-inset-bottom));transform:none;gap:8px;padding:8px 8px 8px 16px}.ctray p{flex:1;white-space:normal}}
+
+/* bài viết trong kết quả tìm kiếm, danh sách bài gập lại */
+.post[hidden]{display:none}
+.empty.has-posts{padding:20px 0}.found-posts{margin-top:20px}
+.found-posts>.btn{margin-bottom:20px}.found-posts h2{margin:0 0 14px;font-size:20px}
+.found-posts .post h2{margin:4px 0 5px;font-size:14.5px}

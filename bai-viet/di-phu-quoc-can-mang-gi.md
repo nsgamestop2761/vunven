@@ -2,8 +2,7 @@
 tieu_de: Đi Phú Quốc cần mang gì? Danh sách đồ cho bạn đi 3 tới 4 ngày
 mo_ta: Đồ cần mang khi đi Phú Quốc mùa khô và mùa mưa, giấy tờ, thuốc say sóng, đồ lặn biển, và bãi nào êm vào tháng nào.
 loai: Du lịch
-anh: bia-di-phu-quoc
-anh_mo_ta: Hình vẽ bãi biển có cây dừa, kính lặn và nón
+anh: assets/img/bia/di-phu-quoc-can-mang-gi.png
 doc_tiep: cach-xep-vali-gon, vali-xach-tay-bao-nhieu-inch, di-da-lat-can-mang-gi
 ngay: 23/12/2026
 ---

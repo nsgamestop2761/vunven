@@ -2,8 +2,7 @@
 tieu_de: Hộp nhựa quay lò vi sóng được không, bạn nhìn ký hiệu nào?
 mo_ta: Hộp nhựa số mấy bỏ lò vi sóng được, ký hiệu nào cho biết hộp an toàn, hộp đựng đồ ăn mang về có hâm được không, và bạn nên thay bằng gì.
 loai: Dùng cho đúng
-anh: bia-hop-nhua
-anh_mo_ta: Hình vẽ hộp nhựa và lò vi sóng
+anh: assets/img/bia/hop-nhua-quay-lo-vi-song-duoc-khong.png
 doc_tiep: inox-304-va-316, noi-chien-khong-dau-bao-nhieu-lit
 ngay: 23/12/2026
 ---

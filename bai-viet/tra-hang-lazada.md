@@ -3,8 +3,7 @@ tieu_de: Bạn trả hàng Lazada như thế nào, và bao lâu thì nhận đư
 mo_ta: Các bước trả hàng trên Lazada, vì sao hàng bể phải báo trong 24 giờ, bạn có mấy ngày để gửi trả, tiền về trong bao lâu và làm gì khi shop từ chối.
 loai: Mua online an toàn
 ngay: 23/12/2026
-anh: bia-tra-lazada
-anh_mo_ta: Hình vẽ thùng hàng với mũi tên quay ngược
+anh: assets/img/bia/tra-hang-lazada.png
 doc_tiep: quay-video-mo-hang, kiem-tra-hang-truoc-khi-nhan
 ---
 Bạn mở đơn hàng trong app Lazada, bấm Trả hàng/Hoàn tiền, chọn lý do, gửi ảnh hoặc video rồi chờ duyệt. Hạn trả là 7, 15 hoặc 30 ngày tuỳ món, và cũng có món không cho trả. Riêng hàng bị bể hoặc giao thiếu thì phải báo trong vòng 24 giờ kể từ lúc nhận.

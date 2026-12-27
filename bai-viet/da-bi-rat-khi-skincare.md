@@ -3,8 +3,7 @@ tieu_de: Da bị rát khi skincare, bạn nên ngưng món nào trước?
 mo_ta: Da châm chích bao lâu thì vẫn bình thường, khi nào bạn phải rửa ra, nên giữ lại món gì, và thử kem mới thế nào để không bị rát lần nữa.
 loai: Chăm da
 ngay: 23/12/2026
-anh: bia-da-rat
-anh_mo_ta: Hình vẽ khuôn mặt có hai má ửng đỏ
+anh: assets/img/bia/da-bi-rat-khi-skincare.png
 doc_tiep: thu-tu-skincare-sang-toi, han-su-dung-my-pham
 ---
 Nếu thấy rát hơn một hai phút thì bạn hãy rửa mặt bằng nước mát, rồi ngưng retinol, tẩy da chết và những món mới mua gần đây. Trong lúc đó chỉ giữ lại sữa rửa mặt loại dịu, kem dưỡng và chống nắng.

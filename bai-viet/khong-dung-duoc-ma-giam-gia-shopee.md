@@ -2,8 +2,7 @@
 tieu_de: Vì sao bạn không dùng được mã giảm giá Shopee, và sửa ra sao?
 mo_ta: Các lý do mã giảm giá Shopee không áp được, ý nghĩa mấy mã lỗi hay gặp, một đơn dùng được mấy voucher và khi nào nên tách đơn.
 loai: Mua online an toàn
-anh: bia-ma-giam-gia
-anh_mo_ta: Hình vẽ tờ phiếu giảm giá có dấu hỏi
+anh: assets/img/bia/khong-dung-duoc-ma-giam-gia-shopee.png
 doc_tiep: lich-sale-2027, cach-bot-mua-sam-linh-tinh, shopee-giao-hang-cham
 ngay: 23/12/2026
 ---

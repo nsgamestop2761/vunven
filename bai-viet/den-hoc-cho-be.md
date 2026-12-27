@@ -2,8 +2,7 @@
 tieu_de: Đèn học cho bé nên mua loại nào, đèn chống cận có giúp được không?
 mo_ta: Đèn học chống cận làm được gì, chọn độ sáng và màu ánh sáng bao nhiêu, đặt bên nào của bàn, và việc giúp mắt bé nhiều hơn cái đèn.
 loai: Chọn đồ
-anh: bia-den-hoc-cho-be
-anh_mo_ta: Hình vẽ đèn bàn chiếu xuống quyển vở của bé
+anh: assets/img/bia/den-hoc-cho-be.png
 doc_tiep: ke-man-hinh-den-ban, o-cam-dien-bi-nong
 ngay: 23/12/2026
 ---

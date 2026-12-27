@@ -3,8 +3,7 @@ tieu_de: Ổ cắm điện bị nóng, bạn nên rút ra liền hay kệ?
 mo_ta: Vì sao ổ cắm nhà bạn bị nóng, ổ 10A 250V chịu được bao nhiêu W, món nào không nên cắm chung, và khi nào phải thay ổ mới.
 loai: Dùng và giữ đồ
 ngay: 23/12/2026
-anh: bia-o-cam
-anh_mo_ta: Hình vẽ ổ cắm điện có vệt nóng phía trên
+anh: assets/img/bia/o-cam-dien-bi-nong.png
 doc_tiep: tien-dien-phong-tro-tinh-sao, o-tro-can-mua-nhung-gi
 ---
 Bạn nên rút ra liền chứ đừng kệ, nhưng nếu ổ đang nóng nhiều thì hãy tắt cầu dao trước rồi mới rút phích cắm. Khi ổ nóng tới mức sờ vào phải rụt tay lại, hoặc có mùi khét, hoặc phần nhựa đã ngả vàng thì ngưng dùng ổ đó luôn.

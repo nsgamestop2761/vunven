@@ -2,8 +2,7 @@
 tieu_de: Mua combo có rẻ hơn không? Cách bạn tính giá từng món trong một phút
 mo_ta: Cách chia giá combo ra từng món, tính giá theo gram hoặc mililit, và ba kiểu combo nhìn rẻ mà bạn lại trả nhiều tiền hơn.
 loai: Mua khôn
-anh: bia-combo
-anh_mo_ta: Hình vẽ ba hộp hàng buộc chung với một thẻ giá
+anh: assets/img/bia/combo-co-re-hon-khong.png
 doc_tiep: cach-bot-mua-sam-linh-tinh, lich-sale-2027
 ngay: 23/12/2026
 ---

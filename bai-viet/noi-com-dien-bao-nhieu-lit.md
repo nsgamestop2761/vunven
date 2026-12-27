@@ -2,8 +2,7 @@
 tieu_de: Nồi cơm điện bao nhiêu lít thì vừa cho nhà bạn?
 mo_ta: Nồi cơm điện 1 lít, 1,2 lít hay 1,8 lít nấu được bao nhiêu gạo, hợp với nhà mấy người, và cách tự tính cỡ nồi từ số chén cơm nhà bạn ăn.
 loai: Chọn cỡ, chọn loại
-anh: bia-noi-com
-anh_mo_ta: Hình vẽ nồi cơm điện đang bốc hơi
+anh: assets/img/bia/noi-com-dien-bao-nhieu-lit.png
 doc_tiep: noi-chien-khong-dau-bao-nhieu-lit, o-tro-can-mua-nhung-gi
 ngay: 23/12/2026
 ---

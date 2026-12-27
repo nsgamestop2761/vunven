@@ -3,8 +3,7 @@ tieu_de: Đặt cọc phòng trọ: bạn cần ghi gì để sau này lấy l�
 mo_ta: Nên cọc bao nhiêu, khi nào bạn mất cọc, và khi nào chủ nhà phải trả gấp đôi. Bài có mẫu giấy đặt cọc ngắn để bạn chép lại.
 loai: Ở trọ
 ngay: 23/12/2026
-anh: bia-dat-coc
-anh_mo_ta: Hình vẽ chìa khoá phòng trọ và tờ giấy đặt cọc
+anh: assets/img/bia/dat-coc-phong-tro.png
 doc_tiep: tien-dien-phong-tro-tinh-sao, o-tro-can-mua-nhung-gi
 ---
 Bạn có lấy lại được tiền cọc hay không phần lớn nằm ở tờ giấy ký lúc đưa tiền. Tờ giấy đó phải ghi rõ khi nào chủ nhà trả cọc và họ được trừ những khoản gì. Còn khi chưa tới xem phòng tận nơi thì mình đừng chuyển đồng nào, dù họ chỉ xin 500.000₫ để giữ chỗ.

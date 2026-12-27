@@ -2,8 +2,7 @@
 tieu_de: Bạc 925 bị đen có phải bạc giả không, bạn làm sáng lại thế nào?
 mo_ta: Vì sao bạc thật vẫn bị đen, cách làm sáng bằng giấy bạc với baking soda, món nào bạn không nên ngâm, và cách cất trang sức cho lâu xỉn.
 loai: Dùng và giữ đồ
-anh: bia-bac-bi-den
-anh_mo_ta: Hình vẽ sợi dây chuyền bạc nửa đen nửa sáng
+anh: assets/img/bia/bac-bi-den-lam-sao-cho-sang.png
 doc_tiep: cach-do-size-nhan, qua-8-3-cho-me
 ngay: 23/12/2026
 ---

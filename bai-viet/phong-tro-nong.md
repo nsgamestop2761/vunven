@@ -2,8 +2,7 @@
 tieu_de: Phòng trọ nóng quá thì bạn làm mát thế nào khi chưa có máy lạnh?
 mo_ta: Phòng trọ nóng, nhất là phòng sát mái, thì che nắng, mở cửa và đặt quạt lúc nào cho đúng, món nào đáng mua và khi nào quạt không còn giúp được.
 loai: Ở trọ
-anh: bia-phong-tro-nong
-anh_mo_ta: Hình vẽ cây quạt đứng cạnh cửa sổ có nắng gắt
+anh: assets/img/bia/phong-tro-nong.png
 doc_tiep: quat-dieu-hoa-co-mat-khong, may-lanh-1hp-cho-phong-bao-nhieu-m2
 ngay: 23/12/2026
 ---

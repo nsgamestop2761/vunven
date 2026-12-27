@@ -3,8 +3,7 @@ tieu_de: Thứ tự skincare buổi sáng và buổi tối cho đỡ rối
 mo_ta: Nên bôi gì trước và bôi gì sau, buổi sáng khác buổi tối ở chỗ nào, và da dầu mụn thì bỏ được bước nào. Bài có hình để bạn chụp lại dán lên gương.
 loai: Chăm da
 ngay: 23/12/2026
-anh: bia-thu-tu
-anh_mo_ta: Hình vẽ ba chai mỹ phẩm đánh số một, hai, ba
+anh: assets/img/bia/thu-tu-skincare-sang-toi.png
 doc_tiep: da-bi-rat-khi-skincare, boi-kem-chong-nang-bao-nhieu-la-du
 ---
 Vào buổi sáng, bạn rửa mặt, bôi serum, bôi kem dưỡng rồi bôi chống nắng. Vào buổi tối thì rửa mặt, bôi thuốc hoặc serum rồi kết thúc bằng kem dưỡng. Ai có dùng toner thì bôi ngay sau khi rửa mặt.

@@ -3,8 +3,7 @@ tieu_de: Mua gì biếu bố mẹ ngày Tết cho khỏi bị cất tủ?
 mo_ta: Quà Tết biếu bố mẹ: khi nào nên biếu tiền, khi nào nên mua đồ, bốn món dưới 400.000₫ bố mẹ có thể dùng thật. Kèm hạn đặt hàng trước Tết 2027.
 loai: Mua theo nhu cầu
 ngay: 23/12/2026
-anh: cat-bieu-bo-me
-anh_mo_ta: Hộp quà và đồ dùng biếu bố mẹ ngày Tết
+anh: assets/img/bia/qua-tet-bieu-bo-me.png
 tiep_thi: co
 doc_tiep: am-sieu-toc-moi-mua, inox-304-va-316, hoan-tien-mua-sam-la-gi
 nut: Xem nhóm Quà biếu bố mẹ | danh-muc.html?nhom=bieu-bo-me

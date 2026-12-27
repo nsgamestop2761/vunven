@@ -3,8 +3,7 @@ tieu_de: Cách nhận biết đánh giá ảo trên Shopee trong một phút
 mo_ta: Bạn đọc đánh giá trên Shopee theo thứ tự nào, dấu hiệu nào cho thấy đánh giá bị mua, và vì sao ảnh thật chưa chắc đã là lời khen thật.
 loai: Mua online an toàn
 ngay: 23/12/2026
-anh: bia-danh-gia
-anh_mo_ta: Hình vẽ năm ngôi sao và kính lúp
+anh: assets/img/bia/cach-nhan-biet-danh-gia-ao-tren-shopee.png
 doc_tiep: cach-nhan-biet-shop-lua-dao, quay-video-mo-hang
 ---
 Bạn đừng nhìn số sao trước. Hãy mở phần đánh giá, đọc các đánh giá 2 tới 4 sao, rồi xem các đánh giá 5 sao có bị dồn vào cùng vài ngày và viết giống nhau hay không. Làm như vậy chỉ mất chừng một phút, mà lọc ra được khá nhiều món đáng ngờ.

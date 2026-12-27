@@ -2,8 +2,7 @@
 tieu_de: Cách xếp vali gọn để bạn khỏi phải ngồi lên mới đóng được
 mo_ta: Thứ tự xếp vali, đồ nào cuộn, đồ nào gấp, giày và mỹ phẩm để ở đâu, và cách bạn cân vali ở nhà để khỏi mất tiền quá cân ở sân bay.
 loai: Du lịch
-anh: bia-xep-vali
-anh_mo_ta: Hình vẽ vali mở ra với quần áo xếp gọn
+anh: assets/img/bia/cach-xep-vali-gon.png
 doc_tiep: vali-xach-tay-bao-nhieu-inch, vali-khoa-sap-hay-khoa-keo
 ngay: 23/12/2026
 ---

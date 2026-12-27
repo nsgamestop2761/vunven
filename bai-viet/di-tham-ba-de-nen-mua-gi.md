@@ -2,8 +2,7 @@
 tieu_de: Đi thăm bà đẻ nên mua gì? Quà bạn mang mà mẹ dùng được thật
 mo_ta: Gợi ý quà đi thăm bà đẻ theo số tiền, món dễ bị trùng, nên tới lúc nào, và những điều bạn cần tránh khi tới gần em bé mới sinh.
 loai: Chọn đồ
-anh: bia-tham-ba-de
-anh_mo_ta: Hình vẽ hộp cơm và gói tã buộc nơ
+anh: assets/img/bia/di-tham-ba-de-nen-mua-gi.png
 doc_tiep: do-di-sinh-cho-me-va-be, sua-me-de-duoc-bao-lau
 ngay: 23/12/2026
 ---

@@ -2,8 +2,7 @@
 tieu_de: Kem chống nắng dạng gel hay sữa, da bạn hợp loại nào?
 mo_ta: Kem chống nắng dạng gel và dạng sữa khác nhau thế nào, da dầu, da khô, da nhạy cảm nên chọn loại nào, và những chữ bạn cần đọc trên vỏ chai.
 loai: Chăm da
-anh: bia-gel-hay-sua
-anh_mo_ta: Hình vẽ hai tuýp kem chống nắng và mặt trời
+anh: assets/img/bia/kem-chong-nang-dang-gel-hay-sua.png
 doc_tiep: boi-kem-chong-nang-bao-nhieu-la-du, thu-tu-skincare-sang-toi
 ngay: 23/12/2026
 ---

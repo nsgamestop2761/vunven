@@ -2,8 +2,7 @@
 tieu_de: Nên mua ấm siêu tốc hay bình thủy điện? Bạn so tiền điện và số lần cần nước nóng
 mo_ta: Ấm siêu tốc và bình thủy điện khác nhau ra sao về thời gian đun, giữ ấm và tiền điện, kèm phép tính để bạn chọn theo nhu cầu ở nhà.
 loai: Chọn đồ
-anh: bia-am-hay-binh
-anh_mo_ta: Hình vẽ ấm siêu tốc đứng cạnh bình thủy điện
+anh: assets/img/bia/am-sieu-toc-hay-binh-thuy-dien.png
 doc_tiep: am-sieu-toc-moi-mua, inox-304-va-316
 ngay: 23/12/2026
 ---

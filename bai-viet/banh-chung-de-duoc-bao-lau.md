@@ -2,8 +2,7 @@
 tieu_de: Bánh chưng để được bao lâu, và bạn cất ở đâu cho khỏi mốc?
 mo_ta: Bánh chưng để ngoài, trong ngăn mát và ngăn đá được mấy ngày, bánh mốc một góc có ăn được không, và cách hâm lại để bánh mềm như lúc mới luộc.
 loai: Dùng cho đúng
-anh: bia-banh-chung
-anh_mo_ta: Hình vẽ chiếc bánh chưng buộc lạt
+anh: assets/img/bia/banh-chung-de-duoc-bao-lau.png
 doc_tiep: qua-tet-bieu-bo-me, am-sieu-toc-moi-mua
 ngay: 23/12/2026
 ---

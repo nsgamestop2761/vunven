@@ -3,8 +3,7 @@ tieu_de: Ấm siêu tốc mới mua về, bạn nên làm gì trước khi uốn
 mo_ta: Ấm mới nên đun rồi đổ mấy lần, khử mùi nhựa bằng gì, và bạn tẩy cặn trắng dưới đáy ấm bằng giấm hay axit citric với lượng bao nhiêu.
 loai: Dùng cho đúng
 ngay: 23/12/2026
-anh: bia-am
-anh_mo_ta: Hình vẽ ấm siêu tốc đang bốc hơi
+anh: assets/img/bia/am-sieu-toc-moi-mua.png
 doc_tiep: inox-304-va-316, qua-tet-bieu-bo-me
 ---
 Bạn hãy tráng sơ ấm, đổ nước tới vạch MAX, đun sôi rồi đổ nước đó đi. Làm như vậy ba lần rồi hãy dùng ấm để pha trà. Nếu vẫn còn ngửi thấy mùi nhựa thì đun thêm một lần với giấm hoặc chanh.

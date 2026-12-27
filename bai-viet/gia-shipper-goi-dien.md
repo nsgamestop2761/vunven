@@ -3,8 +3,7 @@ tieu_de: Giả shipper gọi điện: họ nói gì, và bạn nên trả lời 
 mo_ta: Kẻ giả shipper hay nói gì, từ đòi chuyển khoản vài chục nghìn tới bảo bạn “huỷ thẻ hội viên”, nên trả lời ra sao và làm gì nếu đã lỡ chuyển tiền.
 loai: Mua online an toàn
 ngay: 23/12/2026
-anh: bia-gia-shipper
-anh_mo_ta: Hình vẽ điện thoại đang có cuộc gọi từ số lạ tự xưng shipper
+anh: assets/img/bia/gia-shipper-goi-dien.png
 doc_tiep: khong-dat-hang-nhung-van-giao, kiem-tra-hang-truoc-khi-nhan
 ---
 Bạn chỉ cần nhớ hai điều. Thứ nhất, chưa cầm gói hàng trên tay thì mình đừng chuyển khoản. Thứ hai, không có loại “hội viên shipper” nào phải huỷ cả.

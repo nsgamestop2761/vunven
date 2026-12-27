@@ -3,8 +3,7 @@ tieu_de: Hạn sử dụng mỹ phẩm sau khi mở nắp, bạn đọc ở đâ
 mo_ta: Ký hiệu 6M, 12M trên hũ kem nghĩa là gì, hai hạn khác nhau thì bạn theo hạn nào, và khi nào nên bỏ mascara hay kem chống nắng.
 loai: Chăm da
 ngay: 23/12/2026
-anh: bia-han-dung
-anh_mo_ta: Hình vẽ hũ kem mở nắp có chữ 12M
+anh: assets/img/bia/han-su-dung-my-pham.png
 doc_tiep: da-bi-rat-khi-skincare, thu-tu-skincare-sang-toi
 ---
 Bạn hãy lật đáy hũ kem lên và tìm hình một cái hũ đang mở nắp, bên cạnh có một con số và chữ M. Thấy ghi “12M” thì nên dùng hết trong 12 tháng kể từ ngày mở nắp, còn ghi “6M” thì có 6 tháng.

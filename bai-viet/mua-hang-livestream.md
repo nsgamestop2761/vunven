@@ -2,8 +2,7 @@
 tieu_de: Mua hàng livestream, bạn cần xem gì trước khi chốt đơn?
 mo_ta: Năm việc làm trong một phút trước khi bạn chốt đơn livestream, cách so giá thật, và cách giữ bằng chứng khi hàng nhận về khác lời giới thiệu.
 loai: Mua online an toàn
-anh: bia-livestream
-anh_mo_ta: Hình vẽ điện thoại đang phát livestream bán hàng
+anh: assets/img/bia/mua-hang-livestream.png
 doc_tiep: cach-bot-mua-sam-linh-tinh, quay-video-mo-hang
 ngay: 23/12/2026
 ---

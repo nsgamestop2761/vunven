@@ -2,8 +2,7 @@
 tieu_de: Vệ sinh máy hút sữa thế nào, và bạn phải tiệt trùng mấy lần một ngày?
 mo_ta: Cách rửa máy hút sữa sau mỗi lần hút, lúc nào cần tiệt trùng, dây hút bị đọng nước hay mốc thì làm sao, và cách bạn xoay xở khi ở công ty.
 loai: Dùng cho đúng
-anh: bia-ve-sinh-may-hut-sua
-anh_mo_ta: Hình vẽ phễu hút sữa và bong bóng xà phòng
+anh: assets/img/bia/ve-sinh-may-hut-sua.png
 doc_tiep: sua-me-de-duoc-bao-lau, do-size-pheu-hut-sua
 ngay: 23/12/2026
 ---

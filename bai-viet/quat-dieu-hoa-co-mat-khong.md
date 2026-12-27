@@ -2,8 +2,7 @@
 tieu_de: Quạt điều hoà có mát không, hay bạn nên mua thẳng máy lạnh?
 mo_ta: Quạt điều hoà mát tới đâu, vì sao để trong phòng kín lại càng oi, tốn bao nhiêu điện so với máy lạnh, và nhà bạn có hợp dùng hay không.
 loai: Chọn đồ
-anh: bia-quat-dieu-hoa
-anh_mo_ta: Hình vẽ quạt hơi nước đang thổi gió
+anh: assets/img/bia/quat-dieu-hoa-co-mat-khong.png
 doc_tiep: may-lanh-1hp-cho-phong-bao-nhieu-m2, tien-dien-phong-tro-tinh-sao
 ngay: 23/12/2026
 ---

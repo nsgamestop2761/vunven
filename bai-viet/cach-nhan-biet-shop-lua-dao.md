@@ -3,8 +3,7 @@ tieu_de: Cách nhận biết shop lừa đảo trước khi bạn bấm đặt h
 mo_ta: Trong năm phút, bạn có thể kiểm tra một shop lạ qua giá, đánh giá và cách họ đòi tiền. Bài cũng chỉ việc cần làm nếu đã lỡ chuyển khoản.
 loai: Mua online an toàn
 ngay: 23/12/2026
-anh: bia-shop-la
-anh_mo_ta: Hình vẽ gian hàng nhỏ có dấu hỏi trước cửa
+anh: assets/img/bia/cach-nhan-biet-shop-lua-dao.png
 doc_tiep: quay-video-mo-hang, gia-shipper-goi-dien
 ---
 Nếu chỉ kịp nhớ một điều trong bài này thì đó là điều này: khi shop đòi chuyển khoản riêng ở ngoài app, bạn nên dừng lại ngay. Những dấu hiệu khác thì đôi khi còn nghi oan cho shop, chứ dấu hiệu này thì gần như không sai.

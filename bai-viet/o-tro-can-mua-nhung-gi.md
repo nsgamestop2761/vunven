@@ -3,8 +3,7 @@ tieu_de: Bạn ở trọ cần mua những gì? Mua theo thứ tự này cho đ�
 mo_ta: Đồ cần mua cho đêm đầu, tuần đầu và sau một tháng ở trọ. Bài chỉ món nào bạn xin được ở nhà, món nào khoan mua, và ba câu cần hỏi chủ trọ trước.
 loai: Ở trọ
 ngay: 23/12/2026
-anh: cat-sinh-vien
-anh_mo_ta: Nhóm sinh viên ngồi học với laptop
+anh: assets/img/bia/o-tro-can-mua-nhung-gi.png
 doc_tiep: dat-coc-phong-tro, tien-dien-phong-tro-tinh-sao
 ---
 Bạn đừng mua hết mọi thứ trong một ngày. Đêm đầu tiên chỉ cần ngủ được, tắm được và khoá được cửa. Còn những thứ khác thì cứ ở vài hôm rồi bạn sẽ biết mình thật sự thiếu gì.

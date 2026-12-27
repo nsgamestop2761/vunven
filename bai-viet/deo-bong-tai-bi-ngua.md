@@ -2,8 +2,7 @@
 tieu_de: Đeo bông tai bị ngứa là do đâu, bạn đổi sang loại nào cho đỡ?
 mo_ta: Đeo bông tai bị ngứa, đỏ hay rỉ nước thường do niken. Cách phân biệt với nhiễm trùng, chất liệu ít gây ngứa và lúc nào nên đi khám.
 loai: Dùng cho đúng
-anh: bia-bong-tai-ngua
-anh_mo_ta: Hình vẽ tai đeo bông tai có dấu ngứa
+anh: assets/img/bia/deo-bong-tai-bi-ngua.png
 doc_tiep: cach-do-size-nhan, da-bi-rat-khi-skincare
 ngay: 23/12/2026
 ---

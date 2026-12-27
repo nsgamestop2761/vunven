@@ -3,8 +3,7 @@ tieu_de: Đi Đà Lạt cần mang theo những gì cho 3 ngày?
 mo_ta: Đồ cần xếp cho 3 ngày 2 đêm ở Đà Lạt, mỗi mùa lạnh cỡ nào, ban đêm mặc áo gì, và những món mà bạn hay mang dư.
 loai: Du lịch
 ngay: 23/12/2026
-anh: bia-da-lat
-anh_mo_ta: Hình vẽ ba cây thông và chiếc áo khoác
+anh: assets/img/bia/di-da-lat-can-mang-gi.png
 doc_tiep: vali-xach-tay-bao-nhieu-inch, boi-kem-chong-nang-bao-nhieu-la-du
 ---
 Khi đi Đà Lạt, bạn cần nhất là một cái áo khoác ấm, một đôi giày bám đường, kem chống nắng và một cái áo mưa mỏng. Thiếu một trong bốn món này thì chuyến đi sẽ khá cực, trừ mùa khô thì áo mưa có thể bỏ lại. Còn những món khác mà lỡ quên thì vẫn mua được ở trên đó.

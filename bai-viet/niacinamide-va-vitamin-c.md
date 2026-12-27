@@ -2,8 +2,7 @@
 tieu_de: Niacinamide và vitamin C dùng cùng lúc được không, cái nào trước?
 mo_ta: Niacinamide và vitamin C dùng chung được, vậy bạn thoa cái nào trước, da nào hợp cái nào, và nếu chỉ mua một chai thì nên bắt đầu từ đâu.
 loai: Chăm da
-anh: bia-niacinamide
-anh_mo_ta: Hình vẽ hai chai serum đứng cạnh nhau
+anh: assets/img/bia/niacinamide-va-vitamin-c.png
 doc_tiep: thu-tu-skincare-sang-toi, da-bi-rat-khi-skincare
 ngay: 23/12/2026
 ---

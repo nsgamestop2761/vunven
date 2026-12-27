@@ -3,8 +3,7 @@ tieu_de: Cách quay video mở hàng để bạn còn đòi được tiền
 mo_ta: Nên quay video mở hàng từ lúc nào, cần quay rõ những gì, và giữ video bao lâu. Bài có thứ tự sáu cảnh để bạn tự quay một mình bằng điện thoại.
 loai: Mua online an toàn
 ngay: 23/12/2026
-anh: bia-quay-video
-anh_mo_ta: Hình vẽ điện thoại đang quay một thùng hàng
+anh: assets/img/bia/quay-video-mo-hang.png
 doc_tiep: kiem-tra-hang-truoc-khi-nhan, cach-nhan-biet-shop-lua-dao
 ---
 Bạn hãy bấm quay từ lúc thùng hàng còn dán kín, và chỉ bấm dừng khi đã xem xong món đồ bên trong. Đoạn video này cần liền một mạch và không bị cắt, vì như vậy mới giúp được mình khi shop nói rằng lúc gửi đi món hàng vẫn còn nguyên.

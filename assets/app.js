@@ -136,9 +136,46 @@ function compareTable(p) {
 /* mục nhà, việc: ẩn khi mới có tin mẫu */
 const hasReal = a => a.some(x => !x.mau);
 const showHomes = () => SHOW.homes || typeof HOMES !== "undefined" && hasReal(HOMES), showJobs = () => SHOW.jobs || typeof JOBS !== "undefined" && hasReal(JOBS);
+/* ---------- thanh trên và thanh dưới của trang chủ (kiểu ở assets/trang-chu.css) ---------- */
+const NAV_ICON = {
+  home: '<path d="m4 11 8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/>',
+  back: '<path d="M5 8h14l1 12H4zM8.5 8V7a3.5 3.5 0 0 1 7 0v1"/>',
+  thu: '<path d="M4 19h16M6 15l4-4 3 3 6-7M14.5 7H19v4.5"/>',
+  kiem: '<path d="M4 11.5 11.5 4H19a1 1 0 0 1 1 1v7.500L12.5 20a1.4 1.4 0 0 1-2 0L4 13.500a1.4 1.4 0 0 1 0-2z"/><circle cx="15.8" cy="8.2" r="1.3"/>',
+  blog: '<path d="M12 6.500C9.5 5 6.5 4.7 3.5 5.200v13c3-.5 6-.2 8.5 1.3 2.5-1.5 5.5-1.8 8.5-1.300v-13c-3-.5-6-.2-8.5 1.300zM12 6.500v13"/>'
+};
+function homeChrome() {
+  /* [link, tên, biểu tượng], dùng chung cho menu trên và menu dưới */
+  const MENU = [
+    [CASHBACK, "Hoàn tiền", "back"],
+    [showJobs() ? "viec-lam.html" : "./#nguon-thu", "Nguồn thu", "thu"],
+    ["./#tiet-kiem", "Tiết kiệm", "kiem"],
+    ["blog.html", "Blog", "blog"]
+  ];
+  const hdr = document.getElementById("site-header");
+  hdr.className = "dau"; hdr.innerHTML = `
+  <header>
+    <a href="./" class="logo" aria-label="Vun Vén, về trang chủ"><img src="assets/logo.svg?v=20261223" alt="Vun Vén" width="266" height="64"></a>
+    <div class="khung">
+      <nav aria-label="Menu chính">${MENU.map(([h, n]) => `<a href="${h}">${n}</a>`).join("")}</nav>
+      <form class="tim" action="danh-muc.html" role="search">
+        <label class="sr" for="q">Tìm sản phẩm, bài viết</label>
+        <input id="q" name="q" type="search" placeholder="Tìm kiếm" autocomplete="off">
+        <button type="submit" aria-label="Tìm">${ICON.search}</button>
+      </form>
+    </div>
+    <a class="luu" href="danh-muc.html?saved=1" aria-label="Đồ đã lưu">${ICON.heart}<span class="count" data-saved-count></span></a>
+  </header>`;
+  const nav = document.createElement("nav");
+  nav.className = "duoi"; nav.setAttribute("aria-label", "Menu nhanh");
+  nav.innerHTML = [["./", "Trang chủ", "home"], ...MENU].map(([h, n, i]) => `<a href="${h}"><svg viewBox="0 0 24 24" aria-hidden="true">${NAV_ICON[i]}</svg>${n}</a>`).join("");
+  document.body.appendChild(nav);
+}
+
 function renderChrome(active) {
   const hdr = document.getElementById("site-header");
-  if (hdr) hdr.innerHTML = `
+  if (document.body.dataset.page === "home") homeChrome();
+  else if (hdr) hdr.innerHTML = `
   <div class="topbar"><b>Hoàn tiền · Deal</b> · Giá mua không đổi</div>
   <header class="hdr">
     <div class="wrap hdr-main" style="position:relative">
@@ -152,7 +189,7 @@ function renderChrome(active) {
       </nav>
       <button class="cat-btn" id="catBtn" aria-expanded="false" aria-label="Danh mục sản phẩm">${ICON.menu}<span>Danh mục</span></button>
       <div class="megamenu" id="megamenu">
-        ${PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}"${active === p.id ? ' class="on"' : ""}><img src="${imgSrc(p.img)}" alt="">${esc(p.name)}</a>`).join("")}
+        ${PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}"${active === p.id ? ' class="on"' : ""}><img src="${imgSrc(p.img)}" alt="" loading="lazy">${esc(p.name)}</a>`).join("")}
         <a href="danh-muc.html" class="all">Tất cả sản phẩm →</a>
       </div>
       <form class="search" action="danh-muc.html" role="search">
@@ -192,7 +229,7 @@ function renderChrome(active) {
   </footer>`;
 
   /* thanh menu dưới trên điện thoại, có ở mọi trang */
-  if (!document.querySelector(".bottom-nav")) {
+  if (!document.querySelector(".bottom-nav, .duoi")) {
     const home = document.body.dataset.page === "home", saved = new URLSearchParams(location.search).get("saved") === "1";
     const on = c => c ? 'class="on" aria-current="page"' : "";
     const nav = document.createElement("nav");
@@ -380,7 +417,7 @@ function initHomes() {
   });
 }
 
-/* ---------- trang chủ: các ô dẫn vào từng mục ---------- */
+/* ---------- biểu tượng của từng mục ---------- */
 const TILE_ICONS = {
   viec: '<rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V5h6v3M3 13h18"/>',
   nha: '<path d="M3 11 12 4l9 7M6 9.5V20h12V9.5M10 20v-6h4v6"/>',
@@ -390,20 +427,6 @@ const TILE_ICONS = {
 };
 const secIcon = k => `<i class="ti t-${k}"><svg viewBox="0 0 24 24" aria-hidden="true">${TILE_ICONS[k]}</svg></i>`;
 document.querySelectorAll("[data-i]").forEach(el => { el.outerHTML = secIcon(el.dataset.i); });
-function drawHub() {
-  /* ô chưa có trang, hoặc mới có tin mẫu thì chưa hiện */
-  const open = t => t.link && (t.icon !== "nha" || showHomes()) && (t.icon !== "viec" || showJobs());
-  document.getElementById("hub").innerHTML = HUB.filter(open).map(t => {
-    const body = `<svg viewBox="0 0 24 24" aria-hidden="true">${TILE_ICONS[t.icon]}</svg><span><b>${esc(t.name)}</b><small>${esc(t.line)}</small></span>`;
-    return `<a class="t-${t.icon}" href="${esc(t.link)}">${body}</a>`;
-  }).join("");
-  document.getElementById("vun-ven-nha").hidden = !showHomes(); document.getElementById("kiem-them").hidden = !showJobs();
-  const homes = homeList().slice(0, 2), jobs = jobList().slice(0, 4), names = districts(homeList());
-  if (showHomes()) document.getElementById("newHomes").innerHTML = `<div class="hgrid"><form class="hpick" action="nha.html"><label for="pickQuan">Bạn tìm nhà ở quận nào?</label>
-    <select id="pickQuan" name="quan" required><option value="">Chọn quận</option>${names.map(([n, c]) => `<option value="${slug(n)}">${esc(n)}${c ? ` (${c} tin)` : ""}</option>`).join("")}</select><button class="btn gold">Xem nhà</button></form>${homes.map(homeCard).join("")}</div>`;
-  if (showJobs()) document.getElementById("newJobs").innerHTML = jobs.length ? jobs.map(j => jobRow(j)).join("") : emptyBox("Chưa có tin tuyển dụng.");
-}
-
 function drawChecklist() {
   const box = document.getElementById("homeCheck"), KEY = "vv-nha";
   if (!HOME_CHECKLIST.length) { box.innerHTML = emptyBox("Danh sách đang soạn."); return; }
@@ -436,74 +459,32 @@ document.addEventListener("click", e => {
   b.replaceWith(d);
 });
 
+/* trang chủ: bài ghim rồi tới bài mới nhất, tất cả 6 bài */
 function drawBlog() {
-  const box = document.getElementById("blogPosts"), all = document.getElementById("blogAll");
-  if (BLOG_PAGE) { all.href = BLOG_PAGE; all.hidden = false; }
-  if (!BLOG.length) { box.innerHTML = emptyBox("Chưa có bài nào."); return; }
-  const top = BLOG.filter(b => b.pinned).slice(0, 3), latest = BLOG.filter(b => !top.includes(b)).slice(0, 3);
-  box.innerHTML = [...top, ...latest].map(b => {
-    const v = videoEmbed(b.video), img = b.cover ? imgSrc(b.cover) : v ? v.thumb : "";
-    const pic = `${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : `<span class="nophoto">${ICON.leaf}</span>`}${top.includes(b) ? `<span class="pbadge">${esc(PINNED_LABEL)}</span>` : ""}`;
-    const text = `<span class="kicker">${esc(b.kind || "Review")}</span><h3>${esc(b.title)}</h3>${b.desc ? `<p>${esc(b.desc)}</p>` : ""}<div class="m">${metaLine([b.channel && `Video: ${b.channel}`, b.date])}</div>`;
-    const link = b.url ? `href="${esc(b.url)}"${outLink(b.url)}` : "";
-    return `<article class="post">
-      ${v ? `<button type="button" class="ph" data-video="${esc(v.src)}" data-tall="${v.tall}" aria-label="Xem video: ${esc(b.title)}">${pic}<span class="play" aria-hidden="true">▶</span></button>` : link ? `<a class="ph" ${link} tabindex="-1" aria-hidden="true">${pic}</a>` : `<div class="ph">${pic}</div>`}
-      ${link ? `<a class="b" ${link}>${text}</a>` : `<div class="b">${text}</div>`}</article>`;
-  }).join("");
+  const top = BLOG.filter(b => b.pinned).slice(0, 3), list = [...top, ...BLOG.filter(b => !top.includes(b))].filter(b => b.url && b.cover).slice(0, 6);
+  document.getElementById("doc").innerHTML = list.map(b => `<a href="${esc(b.url)}"${outLink(b.url)}><img src="${esc(imgSrc(b.cover))}" alt="" width="1200" height="750" loading="lazy"><h3>${esc(b.title)}</h3></a>`).join("");
 }
 
 function initHome() {
   renderChrome("home");
-  drawHub(); drawBlog();
-
-  const old = document.getElementById("oldHome");
-  if (!SHOW_OLD_HOME) return;
-  if (old) old.replaceWith(old.content);
-  const whoEl=document.getElementById("whoChips"); if(whoEl) whoEl.innerHTML = PERSONAS.map(p => `<a href="danh-muc.html?nhom=${p.id}">${esc(p.name)}</a>`).join("");
-  document.getElementById("tiles").innerHTML = PERSONAS.map(p => `
-    <a class="tile" href="danh-muc.html?nhom=${p.id}"><img src="${imgSrc(p.img)}" alt="" loading="lazy"><span class="lbl"><b>${esc(p.name)}</b><small>${p.products.length} món chọn lọc</small></span></a>`).join("");
-
-  let cur = PERSONAS[0].id;
-  const tabs = document.getElementById("tabs");
-  const draw = () => {
-    const p = personaById(cur);
-    tabs.innerHTML = PERSONAS.map(x => `<button class="tab ${x.id === cur ? "on" : ""}" data-id="${x.id}" role="tab" aria-selected="${x.id === cur}">${esc(x.name)}</button>`).join("");
-    document.getElementById("needIntro").innerHTML = `<span><b>${esc(p.name)}:</b> ${esc(p.desc)}<br><span class="skip1"><b>Không cần mua:</b> ${esc(p.skip[0])}</span></span><a href="danh-muc.html?nhom=${p.id}">Xem cả nhóm →</a>`;
-    document.getElementById("needGrid").innerHTML = ALL.filter(x => x.persona === cur).map(productCard).join("");
+  drawBlog();
+  /* có tin việc, tin nhà thật thì tự đổi "Sắp có" thành link */
+  document.querySelectorAll("[data-khi]").forEach(el => { el.hidden = (el.dataset.khi === "jobs") !== showJobs(); });
+  if (showHomes()) { const o = document.querySelector("[data-nha]"), l = document.createElement("a"); l.className = o.className; l.href = "nha.html"; l.append(...o.childNodes); l.querySelector("p").textContent = "Thuê, mua hoặc bán"; o.replaceWith(l); }
+  /* mang link vừa dán sang trang hoàn tiền; để sau dấu # nên không gửi lên máy chủ */
+  document.getElementById("nhanh").addEventListener("submit", e => { e.preventDefault(); const v = document.getElementById("lk0").value.trim(); location.href = CASHBACK + (v ? "/#link=" + encodeURIComponent(v) : ""); });
+  /* cuộn tới mục nào thì sáng mục đó ở menu */
+  const links = document.querySelectorAll(".dau nav a, .duoi a"), ids = ["nguon-thu", "tiet-kiem", "blog"];
+  let wait = 0;
+  const mark = () => {
+    wait = 0; let on = "";
+    for (const id of ids) if (document.getElementById(id).getBoundingClientRect().top < innerHeight * .45) on = id;
+    const want = on === "blog" ? "blog.html" : on ? `./#${on}` : "./";
+    links.forEach(l => l.getAttribute("href") === want ? l.setAttribute("aria-current", on ? "true" : "page") : l.removeAttribute("aria-current"));
   };
-  tabs.addEventListener("click", e => { const b = e.target.closest(".tab"); if (b) { cur = b.dataset.id; draw(); } });
-  draw();
-
-  const withOld = ALL.filter(p => p.oldPrice);
-  const st = document.getElementById("avgSave");
-  if (st) {
-    if (withOld.length) st.textContent = Math.round(withOld.reduce((a, p) => a + off(p), 0) / withOld.length) + "%";
-    else st.closest(".stat").remove();
-  }
-
-  const discounted = [...ALL].filter(p => p.oldPrice && !p.outOfStock).sort((a, b) => off(b) - off(a));
-  const deals = [...discounted, ...[...ALL].filter(p => !p.oldPrice && !p.outOfStock).sort((a, b) => pop(b) - pop(a))].slice(0, 5);
-  document.getElementById("dealDate").textContent = `giá ngày ${UPDATED_AT.split(" ").pop()}`;
-  const dealGrid = document.getElementById("dealGrid");
-  if (deals.length) dealGrid.innerHTML = deals.map(productCard).join("");
-  else dealGrid.closest("section").remove();
-
-  /* "Được tin dùng": bỏ những món đã hiện ở "Giá tốt hôm nay" */
-  const shown = new Set(deals.map(p => p.id));
-  const best = [...ALL].filter(p => !shown.has(p.id) && !p.outOfStock && (p.badge === "Bán chạy" || p.sold >= 100000)).sort((a, b) => pop(b) - pop(a)).slice(0, 5);
-  const bestGrid = document.getElementById("bestGrid");
-  if (best.length) bestGrid.innerHTML = best.map(productCard).join("");
-  else bestGrid.closest("section").remove();
-
-  if (!SHOW.reviews) { const rv = document.getElementById("review"); if (rv) rv.remove(); return; }
-
-  const postsEl=document.getElementById("posts"); if(!postsEl) return; postsEl.innerHTML = REVIEWS.map(r => {
-    const p = productById(r.product), per = personaById(p.persona);
-    return `<a class="post" href="review.html?id=${r.id}">
-      <div class="ph"><img src="${imgSrc(p.img)}" alt="" loading="lazy"></div>
-      <div class="b"><span class="kicker">Review · ${esc(per.name)}</span><h3>${esc(r.title)}</h3><p>${esc(r.summary.slice(0, 130))}…</p>
-      <div class="m"><span class="score-chip">${r.score}/10</span><span>${r.readTime} phút đọc · ${r.date}</span></div></div></a>`;
-  }).join("");
+  addEventListener("scroll", () => { if (!wait) wait = requestAnimationFrame(mark); }, { passive: true });
+  if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  mark();
 }
 
 /* =========================================================
@@ -589,6 +570,42 @@ function initListing() {
   document.getElementById("sort").addEventListener("change", e => { st.sort = e.target.value; draw(); });
   document.getElementById("ftoggle").addEventListener("click", () => document.getElementById("filters").classList.toggle("open"));
   draw();
+  if (st.q) searchPosts(st.q);
+}
+
+/* tìm cả bài blog: đọc danh sách bài trong blog.html, hiện dưới phần sản phẩm */
+async function searchPosts(q) {
+  const list = document.getElementById("listGrid"), clean = s => s.toLowerCase().normalize("NFC").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  /* khách gõ có dấu thì so có dấu ("thẻ" khác "thế"), gõ không dấu thì bỏ dấu cả hai bên */
+  const key = clean(q) === flat(clean(q)) ? s => flat(clean(s)) : clean;
+  const text = key(q), words = text.split(" "); if (!text) return;
+  let all;
+  try {
+    const r = await fetch("blog.html"); if (!r.ok) return;
+    const doc = new DOMParser().parseFromString(await r.text(), "text/html");
+    all = [...doc.querySelectorAll(".posts .post")].map(el => ({ el, h: ` ${key(el.querySelector("h2")?.textContent || "")} `, all: ` ${key(el.querySelector("p")?.textContent || "")} ` }));
+  } catch { return; }
+  /* đúng cụm từ trong tên bài, rồi trong phần giới thiệu; không có thì tìm bài có đủ các chữ trong tên */
+  const inTitle = all.filter(x => x.h.includes(` ${text} `)), inText = all.filter(x => !inTitle.includes(x) && x.all.includes(` ${text} `));
+  let hit = [...inTitle, ...inText];
+  if (!hit.length) hit = all.filter(x => words.every(w => x.h.includes(` ${w} `)));
+  const card = /tin dung/.test(flat(q));
+  if (!hit.length && !card) return;
+  const empty = list.querySelector(".empty"); if (empty) { empty.classList.add("has-posts"); empty.textContent = "Chưa có sản phẩm này, bạn xem phần bên dưới nhé."; }
+  const box = document.createElement("section"); box.className = "found-posts";
+  box.innerHTML = `${card ? `<a class="btn" href="the-tin-dung.html">Thẻ tín dụng nào hợp với bạn</a>` : ""}${hit.length ? `<h2>${hit.length} bài viết</h2>` : ""}<div class="posts"></div>`;
+  box.lastElementChild.append(...hit.map(x => document.adoptNode(x.el)));
+  list.after(box);
+  foldPosts(box.lastElementChild);
+}
+/* danh sách bài dài: hiện 12 bài, bấm để xem thêm; quay lại trang thì vẫn mở tới chỗ cũ */
+function foldPosts(posts, key) {
+  const STEP = 12, items = [...posts.children]; if (items.length <= STEP) return;
+  let n = STEP; try { n = Math.max(STEP, +(key && sessionStorage.getItem(key)) || 0); } catch {}
+  const more = document.createElement("button"); more.type = "button"; more.className = "btn cmore"; more.textContent = "Xem thêm bài";
+  const show = () => { items.forEach((x, i) => { x.hidden = i >= n; }); more.hidden = n >= items.length; };
+  more.onclick = () => { const from = n; n += STEP; try { if (key) sessionStorage.setItem(key, n); } catch {} show(); items[from]?.querySelector("a.b")?.focus({ preventScroll: true }); };
+  posts.after(more); show();
 }
 
 /* =========================================================
@@ -749,6 +766,7 @@ function initProduct() {
 /* ---------- blog (trang do scripts/tao-blog.mjs tạo) ---------- */
 function initBlog() {
   renderChrome("blog");
+  const posts = document.querySelector("main .posts"); if (posts) foldPosts(posts, "vv-blog-n");
   document.querySelector(".art-toc")?.addEventListener("click", e => {
     const a = e.target.closest("a"), el = a && document.getElementById(a.hash.slice(1));
     if (el) { e.preventDefault(); el.scrollIntoView(); }

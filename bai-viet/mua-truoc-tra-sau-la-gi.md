@@ -2,8 +2,7 @@
 tieu_de: Mua trước trả sau là sao, và bạn mất thêm bao nhiêu tiền?
 mo_ta: Mua trước trả sau có thật là 0% không, phí hằng tháng và phí trễ hạn của SPayLater, Ví Trả Sau MoMo là bao nhiêu, khi nào bạn nên dùng, khi nào nên thôi.
 loai: Mua khôn
-anh: bia-tra-sau
-anh_mo_ta: Hình vẽ tờ lịch bên cạnh đồng tiền
+anh: assets/img/bia/mua-truoc-tra-sau-la-gi.png
 doc_tiep: cach-bot-mua-sam-linh-tinh, lich-sale-2027
 ngay: 23/12/2026
 ---

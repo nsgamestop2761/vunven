@@ -3,8 +3,7 @@ tieu_de: Lịch sale 2027 của Shopee, Lazada, TikTok Shop: bạn nên chờ đ
 mo_ta: Các ngày sale lớn trong năm 2027 kèm thứ trong tuần, món nào nên chờ, món nào bạn mua luôn, và cách biết giá sale có rẻ thật hay không.
 loai: Mua khôn
 ngay: 23/12/2026
-anh: bia-lich-sale
-anh_mo_ta: Hình vẽ tờ lịch có dấu phần trăm
+anh: assets/img/bia/lich-sale-2027.png
 doc_tiep: cach-bot-mua-sam-linh-tinh, qua-tet-bieu-bo-me
 ---
 Các sàn đều có sale vào ngày đôi mỗi tháng, riêng Shopee còn có thêm đợt giữa tháng và đợt khoảng ngày 25. Hai đợt lớn thường là 11.11 và 12.12. Nếu món cần mua có giá vài triệu và nhà bạn chưa gấp thì chờ mấy đợt đó là hợp lý, còn món vài chục nghìn thì không cần chờ.

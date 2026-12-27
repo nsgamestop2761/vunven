@@ -3,8 +3,7 @@ tieu_de: Cách giặt cọ trang điểm tại nhà: bạn dùng gì để khôn
 mo_ta: Giặt cọ trang điểm bằng dầu gội được không, bao lâu giặt một lần, phơi thế nào cho khỏi rụng lông, và khi nào thì bạn nên thay cọ mới.
 loai: Chăm da
 ngay: 23/12/2026
-anh: bia-giat-co
-anh_mo_ta: Hình vẽ cây cọ trang điểm và bọt xà phòng
+anh: assets/img/bia/cach-giat-co-trang-diem.png
 doc_tiep: han-su-dung-my-pham, thu-tu-skincare-sang-toi
 ---
 Bạn giặt cọ bằng dầu gội dịu nhẹ pha với nước ấm, chỉ làm ướt phần lông cọ, xả tới khi nước trong rồi đặt cọ nằm ngang cho khô. Giặt vào buổi tối thì cọ nhỏ thường khô vào sáng hôm sau, còn cọ to và dày lông có thể lâu hơn.

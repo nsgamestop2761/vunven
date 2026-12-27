@@ -3,8 +3,7 @@ tieu_de: Giặt đồ sơ sinh lần đầu: bạn giặt khăn xô và quần �
 mo_ta: Đồ sơ sinh mới mua có cần giặt không, giặt máy được không, dùng nước giặt nào, có nên cho nước xả, và vì sao khăn xô nên tránh nước xả.
 loai: Dùng và giữ đồ
 ngay: 23/12/2026
-anh: bia-do-so-sinh
-anh_mo_ta: Hình vẽ áo em bé và khăn phơi trên dây
+anh: assets/img/bia/giat-do-so-sinh-lan-dau.png
 doc_tiep: kiem-tra-hang-truoc-khi-nhan, quay-video-mo-hang
 ---
 Đồ mới mua về, bạn nên giặt một lần trước khi dùng cho bé, kể cả khăn xô. Giặt bằng máy được, dùng nước giặt dịu nhẹ không mùi là đủ, còn nước xả thì bỏ qua. Giặt xong thì phơi cho khô hẳn rồi mới cất.

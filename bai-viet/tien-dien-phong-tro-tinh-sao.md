@@ -3,8 +3,7 @@ tieu_de: Tiền điện phòng trọ tính sao cho đúng? Giá từ tháng 11/2
 mo_ta: Chủ trọ được thu tối đa bao nhiêu, phòng hai người dùng 120 số tốn khoảng bao nhiêu tiền, và nên nói sao khi bạn đang bị thu 4.000₫ một số.
 loai: Ở trọ
 ngay: 23/12/2026
-anh: bia-tien-dien
-anh_mo_ta: Hình vẽ công tơ điện và hoá đơn tiền điện phòng trọ
+anh: assets/img/bia/tien-dien-phong-tro-tinh-sao.png
 doc_tiep: dat-coc-phong-tro, o-tro-can-mua-nhung-gi
 ---
 Nếu bạn không tự ký hợp đồng với điện lực thì tổng tiền điện mà chủ trọ thu của cả nhà không được cao hơn hoá đơn mà điện lực gửi cho họ. Đây là câu quan trọng nhất cần nhớ, và nó được ghi trong [Thông tư 60/2025](https://thuvienphapluat.vn/hoi-dap-phap-luat/quy-dinh-ve-thu-tien-dien-nha-tro-2026-nhu-the-nao-138089756.html).

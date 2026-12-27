@@ -2,8 +2,7 @@
 tieu_de: Đăng ký tạm trú trên VNeID khi ở trọ, bạn cần giấy tờ gì?
 mo_ta: Ở trọ bao lâu thì phải đăng ký tạm trú, các bước làm trên VNeID, giấy tờ, tiền phải trả, mấy ngày có kết quả, và chủ trọ không hợp tác thì bạn làm sao.
 loai: Ở trọ
-anh: bia-tam-tru
-anh_mo_ta: Hình vẽ ngôi nhà và chiếc điện thoại có dấu tích
+anh: assets/img/bia/dang-ky-tam-tru-tren-vneid.png
 doc_tiep: dat-coc-phong-tro, o-tro-can-mua-nhung-gi
 ngay: 23/12/2026
 ---

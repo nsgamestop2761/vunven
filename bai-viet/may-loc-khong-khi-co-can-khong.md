@@ -2,8 +2,7 @@
 tieu_de: Máy lọc không khí có cần thiết không, phòng bạn cần máy cỡ nào?
 mo_ta: Khi nào nên mua máy lọc không khí, cách tính chỉ số CADR theo mét vuông phòng, tiền thay lõi lọc và những chỗ máy không giúp được.
 loai: Chọn đồ
-anh: bia-may-loc-khong-khi
-anh_mo_ta: Hình vẽ máy lọc không khí hút bụi vào và thổi gió sạch ra
+anh: assets/img/bia/may-loc-khong-khi-co-can-khong.png
 doc_tiep: may-lanh-1hp-cho-phong-bao-nhieu-m2, nom-am-nen-lam-gi
 ngay: 23/12/2026
 ---

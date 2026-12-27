@@ -2,8 +2,7 @@
 tieu_de: Cách chọn size bỉm theo cân nặng, và lúc nào bạn nên lên size?
 mo_ta: Bảng size bỉm theo cân nặng của Huggies và Merries, dấu hiệu cho biết bỉm bị chật, và cách bạn mua để khỏi dư bỉm cỡ nhỏ.
 loai: Chọn cỡ, chọn loại
-anh: bia-size-bim
-anh_mo_ta: Hình vẽ miếng bỉm và cái cân
+anh: assets/img/bia/cach-chon-size-bim-cho-be.png
 doc_tiep: do-di-sinh-cho-me-va-be, giat-do-so-sinh-lan-dau
 ngay: 23/12/2026
 ---

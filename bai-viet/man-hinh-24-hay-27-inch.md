@@ -2,8 +2,7 @@
 tieu_de: Nên mua màn hình 24 hay 27 inch cho bàn của bạn?
 mo_ta: Màn hình 24 hay 27 inch hợp với bàn sâu bao nhiêu, vì sao 27 inch Full HD bị rỗ chữ, và cách bạn đo bàn trong một phút trước khi đặt mua.
 loai: Chọn cỡ, chọn loại
-anh: bia-man-hinh-24-27
-anh_mo_ta: Hình vẽ hai màn hình máy tính, một nhỏ một lớn
+anh: assets/img/bia/man-hinh-24-hay-27-inch.png
 doc_tiep: ke-man-hinh-den-ban, o-cam-dien-bi-nong
 ngay: 23/12/2026
 ---

@@ -2,8 +2,7 @@
 tieu_de: Đi Sapa mùa đông cần mang gì để bạn không bị lạnh?
 mo_ta: Sapa tháng 12 tới tháng 2 lạnh bao nhiêu độ, cách bạn mặc ba lớp, đồ cần mang cho 3 ngày, và những món nên có khi lên đỉnh Fansipan.
 loai: Du lịch
-anh: bia-sapa
-anh_mo_ta: Hình vẽ núi có tuyết và chiếc mũ len
+anh: assets/img/bia/di-sapa-mua-dong-can-mang-gi.png
 doc_tiep: di-da-lat-can-mang-gi, cach-xep-vali-gon
 ngay: 23/12/2026
 ---

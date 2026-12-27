@@ -3,8 +3,7 @@ tieu_de: Vali xách tay bao nhiêu inch thì được mang lên máy bay?
 mo_ta: Vali 20 inch có xách tay được không, 24 inch thì sao, và vé 7kg còn lại bao nhiêu ký cho đồ của bạn. Bài có bảng cân nặng của 4 hãng bay trong nước.
 loai: Chọn cỡ, chọn loại
 ngay: 23/12/2026
-anh: dl-vali
-anh_mo_ta: Vali kéo cỡ xách tay
+anh: assets/img/bia/vali-xach-tay-bao-nhieu-inch.png
 doc_tiep: huong-dan-dat-trip-com, qua-tet-bieu-bo-me
 ---
 Bình thường thì các hãng hàng không sẽ cho xách tay vali từ 20 inch trở xuống, còn nếu vali của bạn 24 inch thì phải ký gửi. Tuy nhiên, số inch chỉ để tham khảo thôi, vì ra tới sân bay thì nhân viên sẽ đo vali bằng cm và cân bằng kg.

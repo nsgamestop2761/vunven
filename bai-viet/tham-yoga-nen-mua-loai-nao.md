@@ -2,8 +2,7 @@
 tieu_de: Thảm yoga nên mua loại nào: TPE, PVC hay cao su?
 mo_ta: So sánh thảm yoga TPE, PVC và cao su về độ bám, cân nặng, độ bền và giá, dày 4mm hay 8mm thì hợp, và cách bạn giữ thảm lâu hư.
 loai: Chọn cỡ, chọn loại
-anh: bia-tham-yoga
-anh_mo_ta: Hình vẽ tấm thảm yoga đang cuộn dở
+anh: assets/img/bia/tham-yoga-nen-mua-loai-nao.png
 doc_tiep: binh-giu-nhiet-bi-hoi, cach-bot-mua-sam-linh-tinh
 ngay: 23/12/2026
 ---

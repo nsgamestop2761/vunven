@@ -2,8 +2,7 @@
 tieu_de: Tủ lạnh mini có hao điện không, và bạn nên mua 50 hay 90 lít?
 mo_ta: Tủ lạnh mini 50 lít và 90 lít tốn khoảng bao nhiêu số điện một tháng, hợp với mấy người, và cách bạn dùng để tủ đỡ hao điện trong phòng trọ.
 loai: Ở trọ
-anh: bia-tu-lanh-mini
-anh_mo_ta: Hình vẽ chiếc tủ lạnh mini một cửa
+anh: assets/img/bia/tu-lanh-mini-co-ton-dien-khong.png
 doc_tiep: tien-dien-phong-tro-tinh-sao, o-tro-can-mua-nhung-gi
 ngay: 23/12/2026
 ---

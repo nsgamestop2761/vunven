@@ -2,8 +2,7 @@
 tieu_de: Cách vệ sinh máy giặt tại nhà, và bao lâu bạn nên làm một lần?
 mo_ta: Vệ sinh lồng giặt, ron cửa, khay xà phòng và lưới lọc thế nào, dùng thuốc tẩy hay giấm, và bạn làm gì khi quần áo giặt xong vẫn hôi.
 loai: Dùng và giữ đồ
-anh: bia-ve-sinh-may-giat
-anh_mo_ta: Hình vẽ máy giặt với bong bóng xà phòng
+anh: assets/img/bia/cach-ve-sinh-may-giat.png
 doc_tiep: may-giat-bao-nhieu-kg-la-vua, nom-am-nen-lam-gi
 ngay: 23/12/2026
 ---

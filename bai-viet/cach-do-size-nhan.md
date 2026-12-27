@@ -2,8 +2,7 @@
 tieu_de: Cách đo size nhẫn tại nhà khi bạn không ra tiệm được
 mo_ta: Đo size nhẫn bằng giấy, bằng thước hoặc bằng nhẫn có sẵn, đổi chu vi ra đường kính, và cách bạn đo lén size nhẫn của người yêu mà không bị lộ.
 loai: Chọn cỡ, chọn loại
-anh: bia-size-nhan
-anh_mo_ta: Hình vẽ chiếc nhẫn và cây thước
+anh: assets/img/bia/cach-do-size-nhan.png
 doc_tiep: qua-8-3-cho-me, cach-nhan-biet-shop-lua-dao
 ngay: 23/12/2026
 ---
