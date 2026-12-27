@@ -5,88 +5,78 @@ main.vv a{color:inherit;text-decoration:none}
 main.vv h1,main.vv h2,main.vv h3,main.vv p,main.vv ul,main.vv ol{margin:0;padding:0}
 main.vv ul,main.vv ol{list-style:none}
 main.vv h1{font-weight:800;font-size:clamp(29px,4.4vw,50px);line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
-main.vv h2{font-weight:800;font-size:clamp(24px,3vw,35px);line-height:1.22;letter-spacing:-.02em;text-wrap:balance}
-main.vv h3{font-weight:700;font-size:17px;line-height:1.35;letter-spacing:-.01em}
-main.vv .dan{text-wrap:balance;font-size:clamp(16px,1.5vw,18px);line-height:1.55;color:var(--phu)}
+main.vv h2{font-weight:800;font-size:clamp(22px,2.2vw,28px);line-height:1.25;letter-spacing:-.02em;text-wrap:balance}
+main.vv h3{font-weight:700;font-size:16px;line-height:1.35;letter-spacing:-.01em}
+main.vv .dan{text-wrap:balance;font-size:16px;line-height:1.55;color:var(--phu)}
 main.vv small,main.vv .nho{font-size:14px;line-height:1.5;color:var(--phu)}
-main.vv .khoi{padding:clamp(52px,6.6vw,88px) var(--le)}
+main.vv .khoi{padding:clamp(40px,4vw,56px) var(--le)}
 main.vv .giua{text-align:center}
 main.vv .giua .dan{max-width:34em;margin-inline:auto}
-main.vv .nut{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--ink);color:var(--vang);font-weight:700;font-size:16px;transition:transform .15s,opacity .15s}
+main.vv .nut{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 22px;border:0;border-radius:999px;background:var(--ink);color:var(--vang);font-weight:700;font-size:15px;transition:transform .15s,opacity .15s}
 main.vv .nut:active{transform:scale(.97);opacity:.85}
 main.vv .nut:focus-visible{border-radius:999px}
 main.vv .nut.phu{background:var(--nhat);color:var(--ink)}
 main.vv .toi{display:inline-flex;align-items:center;min-height:44px;color:var(--link);font-weight:700}
 main.vv .toi::after{content:"";width:7px;height:7px;margin-left:8px;border:solid;border-width:2px 2px 0 0;transform:rotate(45deg)}
 main.vv .toi:hover{text-decoration:underline;text-underline-offset:4px}
-main.vv .mo{background:var(--vang);width:min(1240px,calc(100% - 40px));margin:20px auto 0;border-radius:36px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(20px,3vw,40px);padding:clamp(20px,2.2vw,28px)}
-main.vv .mo>div{padding:20px 0 20px clamp(12px,4vw,56px)}
-main.vv .bang{display:flex;align-items:center;gap:clamp(12px,1.6vw,20px);font-weight:800;font-size:clamp(46px,6.2vw,80px);line-height:1.2;letter-spacing:-.035em;white-space:nowrap}
-main.vv .mo h1{font-size:clamp(20px,2.1vw,26px);letter-spacing:-.01em;margin-top:22px}
+main.vv .mo{background:var(--vang);width:min(1120px,calc(100% - 40px));margin:20px auto 0;border-radius:28px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(20px,3vw,40px);padding:20px}
+main.vv .mo>div{padding:12px 0 12px clamp(12px,3vw,40px)}
+main.vv .bang{display:flex;align-items:center;gap:clamp(12px,1.6vw,20px);font-weight:800;font-size:clamp(44px,5vw,64px);line-height:1.2;letter-spacing:-.035em;white-space:nowrap}
+main.vv .mo h1{font-size:clamp(18px,1.7vw,21px);letter-spacing:-.01em;margin-top:16px}
 main.vv .mo .dan{color:var(--ink);margin:4px 0 10px}
-main.vv .mo img{width:100%;height:clamp(300px,34vw,440px);object-fit:cover;object-position:42% 60%;border-radius:22px}
-main.vv .dan-nhanh{display:flex;gap:8px;max-width:600px;margin:26px auto 12px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:5px}
-main.vv .dan-nhanh input{flex:1;border:0;background:none;min-height:48px;padding:0 18px;border-radius:999px}
+main.vv .mo img{width:100%;height:clamp(240px,24vw,310px);object-fit:cover;object-position:42% 60%;border-radius:22px}
+main.vv .dan-nhanh{display:flex;gap:8px;max-width:540px;margin:18px auto 10px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:5px}
+main.vv .dan-nhanh input{flex:1;border:0;background:none;min-height:44px;padding:0 18px;border-radius:999px}
 main.vv .dan-nhanh input::placeholder{color:var(--phu);opacity:1}
 main.vv .dau-hieu{flex:none;height:1.75em}
 main.vv .mo .toi{color:#6B4500}
-main.vv .san{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:clamp(28px,3vw,40px) 0 20px}
-main.vv .san li{background:#fff;border-radius:28px;padding:32px 20px 26px}
-main.vv .ic{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 16px;border-radius:18px;background:var(--vang)}
-main.vv .ic svg{width:34px;height:34px;fill:var(--ink)}
-main.vv .ic i{font-style:normal;font-weight:800;font-size:20px;letter-spacing:-.03em}
-main.vv .san p{color:var(--phu);margin-top:6px}
-main.vv .san b{display:block;font-weight:800;font-size:clamp(34px,3.8vw,46px);line-height:1.2;letter-spacing:-.04em}
-main.vv .doi{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:clamp(32px,4vw,48px)}
+main.vv .san{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:840px;margin:24px auto 10px}
+main.vv .san li{display:grid;grid-template-columns:40px 1fr auto;column-gap:12px;align-items:center;text-align:left;background:#fff;border-radius:18px;padding:12px 16px 12px 12px}
+main.vv .san img{grid-row:1/3;width:40px;height:40px;border-radius:10px}
+main.vv .san h3{font-size:15px;white-space:nowrap}
+main.vv .san p{grid-column:2;font-size:13px;line-height:1.4;color:var(--phu)}
+main.vv .san b{grid-column:3;grid-row:1/3;font-weight:800;font-size:22px;line-height:1.2;letter-spacing:-.03em}
+main.vv .doi{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(20px,2.4vw,28px)}
 main.vv .nguon{background:var(--nhat)}
-main.vv .cot{border-radius:28px;background:#fff;padding:clamp(24px,3.4vw,40px)}
-main.vv .cot>h3,main.vv .kt>h3{font-weight:800;font-size:clamp(20px,2vw,25px);letter-spacing:-.02em}
-main.vv .cot>p{color:var(--phu);margin:4px 0 22px}
-main.vv .cot ul{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
-main.vv .cot li{background:var(--rat);border-radius:20px;padding:18px;min-height:112px}
-main.vv h4{margin:0;font-size:16px;font-weight:700;line-height:1.35}
+main.vv .cot{border-radius:22px;background:#fff;padding:24px}
+main.vv .cot>h3,main.vv .kt>h3{font-weight:800;font-size:19px;letter-spacing:-.02em}
+main.vv .cot>p{color:var(--phu);margin:2px 0 14px;font-size:15px}
+main.vv .cot ul{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+main.vv .cot li{background:var(--rat);border-radius:16px;padding:12px 14px}
+main.vv h4{margin:0;font-size:15px;font-weight:700;line-height:1.35}
 main.vv .cot li p{font-size:14px;line-height:1.45;color:var(--phu);margin-top:4px}
 main.vv .dam{background:var(--ink);color:var(--nen)}
 main.vv .dam>p,main.vv .dam li p{color:#D9CC94}
 main.vv .dam li{background:#40350D}
 main.vv .nut.sang{background:var(--vang);color:var(--ink)}
-main.vv .kt{background:#fff;border-radius:28px;padding:clamp(24px,3.4vw,40px)}
+main.vv .kt{background:#fff;border-radius:22px;padding:24px}
 main.vv .kt.vang{background:var(--nhat)}
-main.vv .kt>div{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
-main.vv .ot{background:var(--rat);border-radius:20px;padding:20px 18px 18px;display:block}
+main.vv .kt>div{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+main.vv .ot{background:var(--rat);border-radius:16px;padding:14px;display:block}
 main.vv .vang .ot{background:#fff}
-main.vv .ot svg{width:100%;display:block;margin-bottom:14px}
-main.vv .ot h4{font-size:17px}
+main.vv .ot svg{width:100%;height:96px;display:block;margin-bottom:8px}
 main.vv .ot p{font-size:14px;line-height:1.45;color:var(--phu);margin-top:4px}
 main.vv a.ot:hover h4{color:var(--link)}
 main.vv .blog{background:#fff}
 main.vv .dong{display:flex;justify-content:space-between;align-items:end;gap:8px 16px;flex-wrap:wrap}
-main.vv .doc{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 20px;margin-top:36px}
-main.vv .doc img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:22px;margin-bottom:16px}
+main.vv .doc{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 16px;margin-top:22px}
+main.vv .doc img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:18px;margin-bottom:12px}
 main.vv .doc h3{margin-bottom:6px;text-wrap:pretty}
 main.vv .doc a:hover h3{color:var(--link)}
-@media(max-width:700px){main.vv .san{grid-template-columns:1fr;gap:12px}
-main.vv .san li{display:grid;grid-template-columns:52px 1fr auto;column-gap:14px;align-items:center;text-align:left;padding:16px 18px;border-radius:22px}
-main.vv .san .ic{width:52px;height:52px;margin:0;border-radius:15px;grid-row:1/3}
-main.vv .san .ic svg{width:28px;height:28px}
-main.vv .san h3{align-self:end}
-main.vv .san p{grid-column:2;margin:0;align-self:start;font-size:14px}
-main.vv .san b{grid-column:3;grid-row:1/3;font-size:30px}
+@media(max-width:700px){main.vv .san{grid-template-columns:1fr;gap:8px}
 main.vv .doi{grid-template-columns:1fr;gap:12px;margin-inline:-8px}
-main.vv .cot,main.vv .kt{padding:24px 18px}
+main.vv .cot,main.vv .kt{padding:18px 16px}
 main.vv .cot ul{gap:8px}
-main.vv .cot li{padding:14px;border-radius:18px}
 main.vv .cot .nut{width:100%}
 main.vv .kt>div{gap:8px}
-main.vv .ot{padding:14px 14px 16px}
-main.vv .doc{grid-template-columns:1fr;gap:32px}
+main.vv .doc{grid-template-columns:1fr;gap:24px}
 main.vv .mo{width:calc(100% - 24px);margin-top:12px;border-radius:28px;grid-template-columns:1fr;gap:8px;padding:12px;text-align:center}
-main.vv .mo>div{padding:26px 8px 12px}
-main.vv .bang{justify-content:center;font-size:54px}
+main.vv .mo>div{padding:18px 8px 8px}
+main.vv .bang{justify-content:center;font-size:46px}
 main.vv .mo h1{margin-top:16px}
-main.vv .mo img{height:210px;border-radius:18px;object-position:50% 72%}
+main.vv .mo img{height:180px;border-radius:18px;object-position:50% 72%}
 main.vv .dan-nhanh{border:0;background:none;padding:0;flex-direction:column}
-main.vv .dan-nhanh input{flex:none;width:100%;min-height:54px;background:#fff;border:2px solid var(--ink)}}
+main.vv .dan-nhanh input{flex:none;width:100%;min-height:48px;background:#fff;border:2px solid var(--ink)}}
 @media(prefers-reduced-motion:reduce){main.vv .nut{transition:none}}
 main.vv .sap{display:inline-block;vertical-align:3px;margin-left:6px;padding:3px 11px;border-radius:999px;background:var(--vang);color:#2B2200;font-size:13px;font-weight:700;letter-spacing:0;line-height:1.5}
 main.vv .nguon .nho{margin-top:12px;max-width:34em;margin-inline:auto}main.vv .cot ul:last-of-type:not(:has(+ a:not([hidden]))){margin-bottom:0}
