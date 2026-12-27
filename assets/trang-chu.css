@@ -107,3 +107,5 @@ body{font-size:15px;line-height:1.6;overflow-x:clip}
   .duoi a[aria-current]{background:var(--y500);color:var(--ink);font-weight:700}
 }
 @media (prefers-reduced-transparency:reduce){.dau,.duoi{background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none}}
+/* thanh trên do app.js vẽ: chừa sẵn chỗ để trang không bị giật */
+#site-header:empty{min-height:65px}

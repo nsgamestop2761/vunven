@@ -77,6 +77,8 @@ nhap: co
 Dùng được: `**đậm**`, `[chữ](link)`, danh sách, bảng `| a | b |`, khung ghi chú `> ...`.
 `{{mua:massage|Máy massage cổ vai gáy}}` đặt link vào tên món, bấm là mở thẳng món đó trên TikTok Shop. Món nào nhắc tới để mua thì dùng cách này, đừng đặt link ở giá.
 `{{gia:massage}}` tự điền giá thật của sản phẩm, `{{ngay_gia}}` điền ngày lấy giá.
+Tên bài dài hơn 65 chữ thì thêm dòng `tieu_de_tim:` dưới `tieu_de:`, là tiêu đề ngắn hiện trên Google. Link trong web viết không có `.html` (`blog/ten-bai`), vì Cloudflare tự bỏ đuôi đó.
+
 Bài còn chữ "CẦN KIỂM TRA" thì script không cho đăng. Xem thử bài nháp: `node scripts/tao-blog.mjs --nhap=D:\xem-thu`.
 File `.md` nằm trong thư mục web nên ai có link cũng mở được sau khi đăng. Đừng để ghi chú riêng ở đó.
 

@@ -1,5 +1,6 @@
 ---
 tieu_de: Nên mua nệm cao su hay nệm bông ép? Bạn chọn theo lưng, túi tiền và chỗ ở
+tieu_de_tim: Nên mua nệm cao su hay nệm bông ép?
 mo_ta: So nệm cao su, bông ép và lò xo theo độ cứng, độ bền, cân nặng và giá, kèm cách nằm thử để bạn chọn được tấm nệm hợp với mình.
 loai: Chọn đồ
 anh: assets/img/bia/nem-cao-su-hay-nem-bong-ep.png

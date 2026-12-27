@@ -1,5 +1,6 @@
 ---
 tieu_de: Cách không mua sắm linh tinh: bạn để giỏ hàng hai ngày rồi hãy mua
+tieu_de_tim: Cách không mua sắm linh tinh: để giỏ hàng hai ngày
 mo_ta: Bạn hay mua xong rồi tiếc? Cách để giỏ hàng 48 giờ, ba câu nên tự hỏi trước khi trả tiền, và những lúc nào thì mua luôn chứ không cần chờ.
 loai: Mua khôn
 ngay: 23/12/2026

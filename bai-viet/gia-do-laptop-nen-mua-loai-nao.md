@@ -1,5 +1,6 @@
 ---
 tieu_de: Giá đỡ laptop nên mua loại nào để không rung, và bạn có cần không?
+tieu_de_tim: Giá đỡ laptop nên mua loại nào để không rung?
 mo_ta: So giá đỡ laptop gập, chữ Z, đế cố định và đế có quạt, cách bạn đo máy trước khi mua và những dấu hiệu của loại hay lung lay.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/gia-do-laptop-nen-mua-loai-nao.png

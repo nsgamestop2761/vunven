@@ -190,7 +190,7 @@ const posts = (existsSync(src) ? readdirSync(src) : []).filter(f => f.endsWith("
 const titleOf = s => (posts.find(p => p.slug === s) || {}).tieu_de || (BLOG.find(b => (b.url || "").replace(/^blog\/|\.html$/g, "") === s) || {}).title;
 const related = p => {
   const a = (p.doc_tiep || "").split(",").map(s => s.trim()).filter(s => s && s !== p.slug && titleOf(s));
-  return a.length ? `<nav class="art-toc" aria-label="Đọc tiếp"><b>Đọc tiếp</b><ol>${a.map(s => `<li><a href="${BLOG.some(b => b.url === `${s}.html`) ? s : `blog/${s}`}">${esc(titleOf(s))}</a></li>`).join("")}</ol></nav>\n` : "";
+  return a.length ? `<nav class="art-toc" aria-label="Đọc tiếp"><b>Đọc tiếp</b><ol>${a.map(s => `<li><a href="${BLOG.some(b => b.url === s) ? s : `blog/${s}`}">${esc(titleOf(s))}</a></li>`).join("")}</ol></nav>\n` : "";
 };
 for (const p of posts) {
   const md = p.body.replace(/\{\{gia:([\w-]+)\}\}/g, (_, id) => livePrice(id)).replace(/\{\{mua:([\w-]+)\|([^}]+)\}\}/g, (_, id, t) => buyLink(id, t.trim())).replace(/\{\{ngay_gia\}\}/g, priceDate);
@@ -215,10 +215,10 @@ for (const p of posts) {
       author: { "@type": "Organization", name: "Vun Vén" }, publisher: { "@type": "Organization", name: "Vun Vén", logo: { "@type": "ImageObject", url: `${SITE}/assets/icon-512.png` } } },
     { "@type": "BreadcrumbList", itemListElement: [["Trang chủ", `${SITE}/`], ["Blog", `${SITE}/blog`], [p.tieu_de, url]].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) } ] };
   write(`blog/${p.slug}.html`, page({
-    base: "../", title: p.tieu_de.length > 52 ? p.tieu_de : `${p.tieu_de} | Vun Vén`, desc: p.mo_ta, url, img: abs(cover), type: "article",
+    base: "../", title: (t => t.length > 52 ? t : `${t} | Vun Vén`)(p.tieu_de_tim || p.tieu_de), desc: p.mo_ta, url, img: abs(cover), type: "article",
     extra: `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>\n`,
     body: `<article class="guide wrap">
-<nav class="crumbs" aria-label="Đường dẫn"><a href="./">Trang chủ</a> <span>/</span> <a href="blog.html">Blog</a> <span>/</span> <span aria-current="page">${esc(p.loai)}</span></nav>
+<nav class="crumbs" aria-label="Đường dẫn"><a href="./">Trang chủ</a> <span>/</span> <a href="blog">Blog</a> <span>/</span> <span aria-current="page">${esc(p.loai)}</span></nav>
 <h1>${esc(p.tieu_de)}</h1>
 <p class="meta">Vun Vén · Cập nhật <time datetime="${vnDate(upd)}">${upd}</time> · Đọc khoảng ${mins} phút</p>
 ${p.video ? "" : `<figure class="art-cover"><img src="${esc(cover)}" alt="${esc(p.anh_mo_ta || "")}" width="1200" height="750" fetchpriority="high"></figure>\n`}<div class="prose">
@@ -229,11 +229,11 @@ ${cashbackCard}${note}</article>` }));
 /* ---------- thêm bài mới vào BLOG trong assets/noi-dung.js (bài đã có thì chỉ sửa tên, tóm tắt, ngày; giữ nguyên ghim) ---------- */
 const listAll = BLOG.map(b => ({ ...b }));
 for (const p of posts) {
-  const url = `blog/${p.slug}.html`, data = { title: p.tieu_de, desc: p.mo_ta, kind: p.loai, date: p.ngay, url, cover: p.anh, ...(p.video ? { video: p.video, channel: p.kenh } : {}) };
+  const url = `blog/${p.slug}`, data = { title: p.tieu_de, desc: p.mo_ta, kind: p.loai, date: p.ngay, url, cover: p.anh, ...(p.video ? { video: p.video, channel: p.kenh } : {}) };
   const old = listAll.find(b => b.url === url);
   old ? Object.assign(old, data) : listAll.push(data);
 }
-const gone = listAll.filter(b => /^blog\//.test(b.url || "") && !existsSync(join(OUT, b.url)));
+const gone = listAll.filter(b => /^blog\//.test(b.url || "") && !existsSync(join(OUT, `${b.url}.html`)));
 if (gone.length) fail(`BLOG còn bài không có file: ${gone.map(b => b.url).join(", ")}`);
 listAll.sort((a, b) => vnDate(b.date).localeCompare(vnDate(a.date)));
 if (!DRAFT_DIR && posts.length) {

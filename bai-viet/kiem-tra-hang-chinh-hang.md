@@ -1,5 +1,6 @@
 ---
 tieu_de: Cách kiểm tra hàng chính hãng khi bạn mua online, quét mã vạch có đủ không?
+tieu_de_tim: Cách kiểm tra hàng chính hãng khi mua online
 mo_ta: Quét mã vạch chưa đủ để biết hàng thật. Bài chỉ bạn thứ tự kiểm tra: người bán, giá, tem nhãn, mã xác thực và việc cần làm khi nghi hàng giả.
 loai: Mua online an toàn
 anh: assets/img/bia/kiem-tra-hang-chinh-hang.png

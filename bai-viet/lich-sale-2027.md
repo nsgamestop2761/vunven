@@ -1,5 +1,6 @@
 ---
 tieu_de: Lịch sale 2027 của Shopee, Lazada, TikTok Shop: bạn nên chờ đợt nào?
+tieu_de_tim: Lịch sale 2027 của Shopee, Lazada, TikTok Shop
 mo_ta: Các ngày sale lớn trong năm 2027 kèm thứ trong tuần, món nào nên chờ, món nào bạn mua luôn, và cách biết giá sale có rẻ thật hay không.
 loai: Mua khôn
 ngay: 23/12/2026

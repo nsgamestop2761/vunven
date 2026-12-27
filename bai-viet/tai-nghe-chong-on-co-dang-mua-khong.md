@@ -1,5 +1,6 @@
 ---
 tieu_de: Tai nghe chống ồn có đáng mua không? Bạn phân biệt ANC và ENC trước đã
+tieu_de_tim: Tai nghe chống ồn có đáng mua không? ANC và ENC
 mo_ta: ANC và ENC khác nhau ra sao, tai nghe chống ồn giảm được tiếng nào, tầm giá dưới 500.000₫ nên mong gì, và lúc nào nên tắt chống ồn.
 loai: Chọn đồ
 anh: assets/img/bia/tai-nghe-chong-on-co-dang-mua-khong.png

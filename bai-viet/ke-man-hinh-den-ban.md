@@ -1,5 +1,6 @@
 ---
 tieu_de: Tư thế ngồi làm việc máy tính đúng: bạn kê màn hình và đèn ra sao?
+tieu_de_tim: Tư thế ngồi làm việc máy tính đúng: kê màn hình và đèn
 mo_ta: Chiều nào cũng mỏi cổ? Màn hình nên cách mắt bao nhiêu, cao tới đâu, laptop thì kê thế nào và đèn bàn đặt bên nào. Bạn kê lại trong 10 phút.
 loai: Dùng và giữ đồ
 ngay: 23/12/2026

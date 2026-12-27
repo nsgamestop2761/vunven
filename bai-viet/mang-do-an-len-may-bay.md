@@ -1,5 +1,6 @@
 ---
 tieu_de: Bạn có được mang đồ ăn lên máy bay không? Nước mắm, bánh chưng, sầu riêng thì sao?
+tieu_de_tim: Mang đồ ăn lên máy bay được không? Nước mắm, sầu riêng
 mo_ta: Đồ ăn nào được xách tay, món nào phải ký gửi, nước mắm và sầu riêng được bao nhiêu, đóng gói ra sao để không bị giữ lại ở sân bay.
 loai: Du lịch
 anh: assets/img/bia/mang-do-an-len-may-bay.png

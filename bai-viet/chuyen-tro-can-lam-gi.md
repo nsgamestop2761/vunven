@@ -1,5 +1,6 @@
 ---
 tieu_de: Chuyển trọ cần làm gì? Danh sách việc cho bạn từ 30 ngày trước khi dọn
+tieu_de_tim: Chuyển trọ cần làm gì? Danh sách việc từ 30 ngày trước
 mo_ta: Chuyển trọ cần làm gì để lấy lại cọc và không bỏ sót đồ: báo chủ nhà trước 30 ngày, chốt điện nước, dọn phòng, quay video lúc trả phòng.
 loai: Ở trọ
 anh: assets/img/bia/chuyen-tro-can-lam-gi.png

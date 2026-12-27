@@ -1,5 +1,6 @@
 ---
 tieu_de: Bạn nên chọn kích thước đồng hồ treo tường bao nhiêu cho phòng khách?
+tieu_de_tim: Kích thước đồng hồ treo tường bao nhiêu cho phòng khách?
 mo_ta: Đồng hồ treo tường 20cm có nhỏ quá không, bạn ngồi cách tường 3m thì cần cỡ nào, và treo cao bao nhiêu cho dễ nhìn. Có bảng chọn theo khoảng cách.
 loai: Chọn cỡ, chọn loại
 ngay: 23/12/2026

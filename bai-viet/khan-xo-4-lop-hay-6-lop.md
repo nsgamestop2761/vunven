@@ -1,5 +1,6 @@
 ---
 tieu_de: Khăn xô 4 lớp hay 6 lớp, bạn mua loại nào và mua bao nhiêu cho bé?
+tieu_de_tim: Khăn xô 4 lớp hay 6 lớp, mua bao nhiêu cho bé?
 mo_ta: Khăn xô 2, 3, 4 và 6 lớp khác nhau ra sao, loại nào để lau mặt, tắm hay ủ bé, nên mua mấy cái và giặt thế nào trước khi dùng.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/khan-xo-4-lop-hay-6-lop.png

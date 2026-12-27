@@ -1,5 +1,6 @@
 ---
 tieu_de: Nên mua vòng đeo tay hay đồng hồ thông minh? Bạn trả thêm tiền để được gì?
+tieu_de_tim: Nên mua vòng đeo tay hay đồng hồ thông minh?
 mo_ta: So vòng đeo tay thông minh với đồng hồ thông minh về pin, GPS, nghe gọi và độ chính xác, để bạn biết mình có cần trả thêm tiền không.
 loai: Chọn đồ
 anh: assets/img/bia/vong-deo-tay-hay-dong-ho-thong-minh.png

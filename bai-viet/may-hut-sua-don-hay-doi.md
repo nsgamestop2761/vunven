@@ -1,5 +1,6 @@
 ---
 tieu_de: Nên mua máy hút sữa đơn hay đôi? Bạn chọn theo số lần hút mỗi ngày
+tieu_de_tim: Nên mua máy hút sữa đơn hay đôi?
 mo_ta: So máy hút sữa đơn và đôi theo thời gian hút, giá, việc rửa đồ và lượng sữa, để bạn biết mình cần loại nào trước khi mua.
 loai: Chọn đồ
 anh: assets/img/bia/may-hut-sua-don-hay-doi.png

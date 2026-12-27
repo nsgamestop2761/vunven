@@ -1,5 +1,6 @@
 ---
 tieu_de: Lì xì Tết 2027 bao nhiêu là vừa? Bạn chốt tổng tiền trước rồi hãy chia
+tieu_de_tim: Lì xì Tết 2027 bao nhiêu là vừa?
 mo_ta: Cách chia tiền lì xì Tết 2027 cho ông bà, ba mẹ, cháu ruột và con bạn bè theo số tiền mình có, kèm ví dụ với 2 triệu.
 loai: Mua khôn
 anh: assets/img/bia/li-xi-tet-bao-nhieu.png

@@ -1,5 +1,6 @@
 ---
 tieu_de: Người mới tập nên mua tạ bao nhiêu kg? Bạn chọn theo bài tập ở nhà
+tieu_de_tim: Người mới tập nên mua tạ bao nhiêu kg?
 mo_ta: Mức tạ cho người mới tập ở nhà theo nam, nữ và từng bài, cách bạn thử xem tạ có vừa sức không, và nên mua tạ rời hay tạ chỉnh ký.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/nguoi-moi-tap-nen-mua-ta-bao-nhieu-kg.png

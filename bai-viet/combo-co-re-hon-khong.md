@@ -1,5 +1,6 @@
 ---
 tieu_de: Mua combo có rẻ hơn không? Cách bạn tính giá từng món trong một phút
+tieu_de_tim: Mua combo có rẻ hơn không? Cách tính giá từng món
 mo_ta: Cách chia giá combo ra từng món, tính giá theo gram hoặc mililit, và ba kiểu combo nhìn rẻ mà bạn lại trả nhiều tiền hơn.
 loai: Mua khôn
 anh: assets/img/bia/combo-co-re-hon-khong.png
