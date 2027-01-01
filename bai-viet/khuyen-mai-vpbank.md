@@ -1,5 +1,6 @@
 ---
-tieu_de: VPBank đang có khuyến mãi gì? Tháng 1/2027
+tieu_de: #Series VPB: [Tuần 1] Chương trình khuyến mãi VPBank
+tieu_de_tim: VPBank đang có khuyến mãi gì? Tháng 1/2027
 mo_ta: Khuyến mãi VPBank trong tháng 1/2027 xếp theo ngành hàng, kèm hạn, mức giảm thật và loại thẻ được áp dụng.
 loai: Mua khôn
 ngay: 02/01/2027
