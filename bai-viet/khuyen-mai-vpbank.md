@@ -30,7 +30,7 @@ Mấy dòng ghi Mastercard thì thẻ tín dụng VPBank Visa hay JCB không dù
 
 Khoản gửi mới trên app VPBank NEO từ 5.000.000₫, kỳ hạn 6 tới 13 tháng, được [cộng 2,5% một năm](https://www.vpbank.com.vn/uu-dai/retail/saving-promotion-category/ket-nam-sung-tuc-mo-nam-thinh-vuong). Gửi 50 triệu đồng trong 6 tháng thì phần cộng thêm là khoảng 625.000₫.
 
-Lúc gửi phải nhập mã **CT254**. Mã hết hiệu lực khi VPBank chốt giao dịch trong ngày 05/01, không chờ tới nửa đêm, nên bạn gửi từ ngày 04 cho chắc. Rút trước hạn thì chỉ còn lãi không kỳ hạn, nên tiền tiêu Tết thì bạn đừng gửi vào đây.
+Lúc gửi phải nhập mã **CT254**. Mã hết hiệu lực khi VPBank chốt giao dịch trong ngày 05/01, không chờ tới nửa đêm, nên bạn gửi chậm nhất là ngày 04 cho chắc. Rút trước hạn thì chỉ còn lãi không kỳ hạn, nên tiền tiêu Tết thì bạn đừng gửi vào đây.
 
 ## Hoàn 50.000₫ khi quẹt thẻ tính những ngành hàng nào?
 
@@ -43,6 +43,7 @@ Bạn phải đăng ký trước rồi mới quẹt thẻ: trên app, vào Thẻ
 - **TikTok Shop:** mỗi người một lần một tháng, mỗi ngày 126 lượt.
 - **Lazada:** không áp dụng cho thẻ cào, nạp tiền online, sữa bột và phụ kiện cho bé. Mã 18% có 3.755 lượt cho cả đợt từ tháng 9/2026, hết thì còn mã 80.000₫ cho đơn từ 800.000₫.
 - **Lotte Mall:** mỗi ngày 40 voucher 500.000₫. Hoá đơn từ 3.000.000₫ thì được voucher 1.000.000₫, mỗi ngày 10 cái.
+- **Điện Máy Chợ Lớn:** đưa mã **EOALLA27412VPB** khi trả tiền, cả chương trình có 400 lượt mỗi tháng. Chỉ tính sản phẩm có loại giá X, Y, A, B, C hoặc D trên bảng giá.
 - **Be và beFood:** mỗi loại 4 lượt một tháng.
 - **Shopee:** các mã VPBank trên Shopee đã hết hạn ngày 31/12/2026, dù trang ưu đãi vẫn ghi chung là tới 28/02/2027.
 
