@@ -479,7 +479,6 @@ function initHome() {
     links.forEach(l => l.getAttribute("href") === want ? l.setAttribute("aria-current", on ? "true" : "page") : l.removeAttribute("aria-current"));
   };
   addEventListener("scroll", () => { if (!wait) wait = requestAnimationFrame(mark); }, { passive: true });
-  if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   mark();
 }
 
@@ -703,10 +702,6 @@ function initProduct() {
 function initBlog() {
   renderChrome();
   const posts = document.querySelector("main .posts"); if (posts) foldPosts(posts, "vv-blog-n");
-  document.querySelector(".art-toc")?.addEventListener("click", e => {
-    const a = e.target.closest("a"), el = a && document.getElementById(a.hash.slice(1));
-    if (el) { e.preventDefault(); el.scrollIntoView(); }
-  });
 }
 
 /* ---------- thẻ tín dụng: lọc, mở chi tiết, so sánh 2 tới 3 thẻ, tra mã MCC ---------- */
@@ -763,8 +758,9 @@ function initCards() {
   const all = withIds(realFirst(CARDS).filter(c => c.tt !== "Ngừng phát hành"), "ten");
   const banks = [...new Set(all.map(c => c.nh))].sort((a, b) => a.localeCompare(b, "vi")), needs = CARD_NEEDS.filter(([k]) => all.some(c => c.nhu?.includes(k)));
   const st = { nhu: needs.some(([k]) => k === q.get("nhu")) ? q.get("nhu") : "", nh: banks.includes(q.get("nh")) ? q.get("nh") : "", xep: q.get("xep") === "phi" ? "phi" : "" };
-  let shown = STEP, picked = [], name = "", only = null, mccOn = false;
-  box.innerHTML = `<nav class="ctabs" aria-label="Trong trang này"><a href="#tim-the" class="on">Tìm thẻ</a><a href="#ma-mcc">Tra mã MCC</a></nav>
+  let shown = STEP, picked = [], name = "", only = null, mccOn = false, mcc = q.get("xem") === "mcc" || toi === "ma-mcc";
+  if (["tim-the", "ma-mcc"].includes(toi)) toi = "";
+  box.innerHTML = `<nav class="ctabs" aria-label="Trong trang này"><a href="the-tin-dung" class="on">Tìm thẻ</a><a href="the-tin-dung?xem=mcc" data-mcc>Tra mã MCC</a></nav>
     <section id="tim-the"><h2 class="hq" id="needH"${needs.length ? "" : " hidden"}>Bạn hay chi vào đâu?</h2><div class="chips"${needs.length ? "" : " hidden"} role="group" aria-labelledby="needH"><button type="button" data-nhu="">Tất cả</button>${needs.map(([k, n]) => `<button type="button" data-nhu="${k}">${esc(n)}</button>`).join("")}</div>
     <div class="cbar"><label>Ngân hàng<select name="nh"><option value="">Tất cả</option>${banks.map(b => `<option>${esc(b)}</option>`).join("")}</select></label>
       <label>Xếp theo<select name="xep"><option value="">Hoàn tiền trước</option><option value="phi">Phí năm thấp</option></select></label>
@@ -774,12 +770,15 @@ function initCards() {
     <div class="ctray" hidden><p></p><button type="button" class="btn gold" data-open>So sánh</button><button type="button" class="ctray-x" data-none>Bỏ chọn</button></div>
     <dialog class="cdlg" aria-labelledby="cdlgH"><header><h2 id="cdlgH">So sánh thẻ</h2><button type="button" data-close aria-label="Đóng">✕</button></header><div class="cdlg-in"></div></dialog>`;
   const $ = s => box.querySelector(s), grid = $(".cgrid"), more = $(".cmore"), tray = $(".ctray"), dlg = $(".cdlg"), num = (v, z) => typeof v === "number" ? v : z;
+  /* bộ lọc và mục đang mở nằm sau dấu ?, không dùng dấu # */
+  const addr = () => { const p = new URLSearchParams(Object.entries({ ...st, xem: mcc ? "mcc" : "" }).filter(([, v]) => v)).toString(); return location.pathname + (p ? `?${p}` : ""); };
+  const go = m => { if (m !== mcc) { mcc = m; history.pushState(null, "", addr()); } tab(); };
   const tab = () => {
-    const m = location.hash === "#ma-mcc";
+    const m = mcc;
     $("#ma-mcc").hidden = !m; $("#tim-the").hidden = m;
-    box.querySelectorAll(".ctabs a").forEach(a => { const on = (a.hash === "#ma-mcc") === m; a.classList.toggle("on", on); on ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"); });
+    box.querySelectorAll(".ctabs a").forEach(a => { const on = ("mcc" in a.dataset) === m; a.classList.toggle("on", on); on ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"); });
     tray.hidden = m || !picked.length;
-    if (m && !mccOn) { mccOn = true; drawMcc($(".mcc-in"), all, (names, label) => { only = { names, label }; name = ""; st.nhu = st.nh = ""; shown = STEP; location.hash = "tim-the"; draw(); pick(); $(".ctabs").scrollIntoView(); }).catch(() => { mccOn = false; $(".mcc-in").innerHTML = '<div class="empty-box">Chưa tải được danh sách mã. Bạn tải lại trang nha.</div>'; }); }
+    if (m && !mccOn) { mccOn = true; drawMcc($(".mcc-in"), all, (names, label) => { only = { names, label }; name = ""; st.nhu = st.nh = ""; shown = STEP; go(false); draw(); pick(); $(".ctabs").scrollIntoView(); }).catch(() => { mccOn = false; $(".mcc-in").innerHTML = '<div class="empty-box">Chưa tải được danh sách mã. Bạn tải lại trang nha.</div>'; }); }
   };
   const draw = () => {
     const w = flat(name).split(/\s+/).filter(Boolean), rank = new Map(all.map(c => [c, cardRank(c)]));
@@ -793,8 +792,7 @@ function initCards() {
     $(".ccount").textContent = `${list.length} thẻ`;
     grid.innerHTML = list.length ? list.slice(0, shown).map(c => cardBox(c, picked.includes(c.id), st.nhu)).join("") : `<div class="empty-box">Chưa có thẻ nào hợp với lựa chọn này. <button type="button" class="btn" data-clear>Bỏ lọc</button></div>`;
     more.hidden = list.length <= shown;
-    const p = new URLSearchParams(Object.entries(st).filter(([, v]) => v)).toString();
-    history.replaceState(null, "", location.pathname + (p ? `?${p}` : "") + location.hash);
+    history.replaceState(null, "", addr());
   };
   const pick = () => {
     box.querySelectorAll("[data-cmp]").forEach(b => { const on = picked.includes(b.dataset.cmp); b.setAttribute("aria-pressed", on); b.disabled = !on && picked.length === MAX; });
@@ -821,7 +819,9 @@ function initCards() {
   };
   $(".cbar").onchange = e => { if (e.target.name === "ten") return; st[e.target.name] = e.target.value; shown = STEP; draw(); pick(); };
   $(".cname input").oninput = e => { name = e.target.value; shown = STEP; draw(); pick(); };
-  window.addEventListener("hashchange", tab);
+  $(".ctabs").addEventListener("click", e => { const a = e.target.closest("a"); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); go("mcc" in a.dataset); });
+  addEventListener("hashchange", () => { if (["tim-the", "ma-mcc"].includes(toi)) { const m = toi === "ma-mcc"; toi = ""; go(m); } });
+  addEventListener("popstate", () => { if (location.hash) return; mcc = new URLSearchParams(location.search).get("xem") === "mcc"; tab(); history.replaceState(null, "", addr()); });
   draw(); tab();
 }
 /* tra MCC: gõ mã, ngành hàng hoặc tên thẻ, không cần dấu. Dữ liệu chỉ tải khi mở mục này. */
@@ -855,5 +855,40 @@ async function drawMcc(el, cards, openCards) {
   inp.oninput = sel.onchange = draw; draw();
 }
 
+/* ---------- nhảy tới mục mà thanh địa chỉ không có dấu # ----------
+   Link tới mục vẫn viết #ten-muc. Bấm trong trang thì cuộn tới, sang trang khác thì nhớ tên mục rồi mở địa chỉ sạch.
+   Link # cũ đã lưu hay chia sẻ vẫn tới đúng chỗ, tới nơi thì bỏ dấu #. */
+let toi = "";
+function layMuc() {
+  if (location.href.includes("#")) {
+    try { toi = decodeURIComponent(location.hash.slice(1)); } catch { toi = location.hash.slice(1); }
+    history.replaceState(history.state, "", location.pathname + location.search);
+  }
+}
+const cuonToi = (id, behavior = "auto") => { const el = id ? document.getElementById(id) : null; el?.scrollIntoView({ behavior }); return el; };
+try { toi = sessionStorage.getItem("vv-toi") || ""; sessionStorage.removeItem("vv-toi"); } catch {}
+layMuc();
+addEventListener("hashchange", () => { layMuc(); cuonToi(toi); });
+document.addEventListener("click", e => {
+  const a = e.target.closest("a[href*='#']");
+  if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || a.target === "_blank" || a.origin !== location.origin || a.hash.length < 2) return;
+  const id = decodeURIComponent(a.hash.slice(1)), path = p => p.replace(/(index)?\.html$/, "");
+  if (path(a.pathname) === path(location.pathname)) {
+    const el = cuonToi(id); if (!el) return;
+    e.preventDefault();
+    if (!el.hasAttribute("tabindex")) el.tabIndex = -1;
+    el.focus({ preventScroll: true });
+    return;
+  }
+  try { sessionStorage.setItem("vv-toi", id); } catch { return; }
+  e.preventDefault(); location.href = a.pathname + a.search;
+});
+
 /* ---------- khởi động theo trang ---------- */
 ({ home: initHome, search: initSearch, review: initReview, product: initProduct, guide: () => renderChrome(), blog: initBlog, homes: initHomes, jobs: initJobs, cards: initCards, legal: () => renderChrome() })[document.body.dataset.page]?.();
+/* ảnh tải xong làm trang dài ra thì cuộn lại cho đúng chỗ, trừ khi người đọc đã tự cuộn */
+if (cuonToi(toi, "instant")) {
+  const muc = toi, thoi = new AbortController();
+  ["wheel", "touchstart", "keydown", "pointerdown"].forEach(t => addEventListener(t, () => thoi.abort(), { signal: thoi.signal, passive: true }));
+  addEventListener("load", () => { cuonToi(muc, "instant"); thoi.abort(); }, { signal: thoi.signal });
+}
