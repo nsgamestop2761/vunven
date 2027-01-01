@@ -1,5 +1,6 @@
 ---
-tieu_de: HDBank đang có khuyến mãi gì? Tháng 1/2027
+tieu_de: #Series 1: [Tuần 1] Chương trình khuyến mãi HDBank
+tieu_de_tim: HDBank đang có khuyến mãi gì? Tháng 1/2027
 mo_ta: Khuyến mãi HDBank trong tháng 1/2027 xếp theo ngành hàng, kèm ngày, mức giảm thật và điều kiện.
 loai: Mua khôn
 ngay: 02/01/2027

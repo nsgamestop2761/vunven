@@ -161,7 +161,7 @@ const HOME_SKIP = { title: "Đừng phí tiền vội", items: [
 const PINNED_LABEL = "Đọc nhiều";   /* đổi chữ trên bài ghim ở đây */
 const BLOG_PAGE = "blog";   /* link của chữ "Xem tất cả" */
 const BLOG = [
-  { title: "HDBank đang có khuyến mãi gì? Tháng 1/2027",
+  { title: "#Series 1: [Tuần 1] Chương trình khuyến mãi HDBank",
     desc: "Khuyến mãi HDBank trong tháng 1/2027 xếp theo ngành hàng, kèm ngày, mức giảm thật và điều kiện.",
     kind: "Mua khôn",
     date: "02/01/2027",
