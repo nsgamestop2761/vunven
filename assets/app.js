@@ -463,6 +463,12 @@ function initHome() {
   if (showHomes()) { const o = document.querySelector("[data-nha]"), l = document.createElement("a"); l.className = o.className; l.href = "nha"; l.append(...o.childNodes); l.querySelector("p").textContent = "Thuê, mua hoặc bán"; o.replaceWith(l); }
   /* mang link vừa dán sang trang hoàn tiền; để sau dấu # nên không gửi lên máy chủ */
   document.getElementById("nhanh").addEventListener("submit", e => { e.preventDefault(); const v = document.getElementById("lk0").value.trim(); location.href = CASHBACK + (v ? "/#link=" + encodeURIComponent(v) : ""); });
+  /* nút hút nhẹ theo chuột, chỉ khi dùng chuột và không bật giảm chuyển động */
+  const vung = document.getElementById("nhanh"), nutHut = vung.querySelector(".nut");
+  if (matchMedia("(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)").matches) {
+    vung.addEventListener("pointermove", e => { const r = nutHut.getBoundingClientRect(), x = e.clientX - r.x - r.width / 2, y = e.clientY - r.y - r.height / 2, gan = Math.hypot(x, y) < 130; nutHut.style.translate = gan ? `${Math.max(-10, Math.min(10, x * .18))}px ${Math.max(-6, Math.min(6, y * .25))}px` : "0 0"; });
+    vung.addEventListener("pointerleave", () => { nutHut.style.translate = "0 0"; });
+  }
   /* cuộn tới mục nào thì sáng mục đó ở menu */
   const links = document.querySelectorAll(".dau nav a, .duoi a"), ids = ["nguon-thu", "tiet-kiem", "blog"];
   let wait = 0;
