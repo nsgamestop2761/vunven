@@ -161,6 +161,12 @@ const HOME_SKIP = { title: "Đừng phí tiền vội", items: [
 const PINNED_LABEL = "Đọc nhiều";   /* đổi chữ trên bài ghim ở đây */
 const BLOG_PAGE = "blog";   /* link của chữ "Xem tất cả" */
 const BLOG = [
+  { title: "HDBank đang có khuyến mãi gì? Tháng 1/2027",
+    desc: "Các khuyến mãi HDBank đang chạy trong tháng 1/2027, kèm ngày, mức giảm thật, số lượt và điều kiện dễ bị bỏ sót.",
+    kind: "Mua khôn",
+    date: "02/01/2027",
+    url: "blog/khuyen-mai-hdbank",
+    cover: "bia-hdbank" },
   { title: "Hoàn tiền mua sắm là gì? Tiền ở đâu ra?",
     desc: "Hoàn tiền mua sắm là gì, có lừa đảo không, một đơn trên Shopee, Lazada, TikTok Shop được khoảng bao nhiêu và lúc nào thì mất.",
     kind: "Hiểu hoàn tiền",
