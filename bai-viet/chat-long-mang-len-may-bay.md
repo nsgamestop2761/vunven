@@ -1,9 +1,11 @@
 ---
 tieu_de: Chất lỏng mang lên máy bay được bao nhiêu ml, bạn soạn thế nào?
+tieu_de_tim: Chất lỏng mang lên máy bay được bao nhiêu ml?
 mo_ta: Bay quốc tế mỗi chai tối đa 100ml, bay trong nước thì thoải mái hơn. Nước mắm, rượu, sữa cho bé và mỹ phẩm thì bạn để ở đâu cho đúng.
 loai: Du lịch
 anh: assets/img/bia/chat-long-mang-len-may-bay.png
-doc_tiep: vali-xach-tay-bao-nhieu-inch, sac-du-phong-di-may-bay
+anh_mo_ta: Bốn chai nhỏ đựng trong túi zip trong suốt, phía trên có máy bay
+doc_tiep: mang-do-an-len-may-bay, vali-xach-tay-bao-nhieu-inch, sac-du-phong-di-may-bay
 ngay: 23/12/2026
 ---
 Bay quốc tế thì mỗi chai xách tay chỉ được tối đa 100ml, tổng cộng không quá 1 lít mỗi người. Bay trong nước thì Vietnam Airlines không giới hạn số ml, miễn là hành lý còn trong mức cân và kích thước. Riêng nước mắm và rượu mạnh có quy định riêng, nên bạn xem phần bên dưới trước khi soạn đồ.
@@ -52,7 +54,7 @@ Rượu tự ngâm đựng trong chai nhựa thì rắc rối, vì không có nh
 
 ## Sữa cho bé và thuốc thì sao?
 
-Bay quốc tế, sữa và đồ ăn cho em bé được mang quá 100ml khi có bé đi cùng. Thuốc theo đơn cũng được, bạn mang kèm toa có tên trùng với tên trên vé. Lúc soi chiếu thì lấy riêng ra và nói trước với nhân viên, đừng để họ phải tự tìm trong túi.
+Bay quốc tế, sữa và [đồ ăn cho em bé](blog/mang-do-an-len-may-bay) được mang quá 100ml khi [có bé đi cùng](blog/tre-em-di-may-bay-can-giay-to-gi). Thuốc theo đơn cũng được, bạn mang kèm toa có tên trùng với tên trên vé. Lúc soi chiếu thì lấy riêng ra và nói trước với nhân viên, đừng để họ phải tự tìm trong túi.
 
 Bạn chỉ mang lượng đủ cho chuyến bay, cộng thêm một ít phòng khi bị hoãn chuyến. Phần còn lại thì ký gửi.
 

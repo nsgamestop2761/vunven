@@ -4,7 +4,8 @@ mo_ta: Nên bôi gì trước và bôi gì sau, buổi sáng khác buổi tối 
 loai: Chăm da
 ngay: 23/12/2026
 anh: assets/img/bia/thu-tu-skincare-sang-toi.png
-doc_tiep: da-bi-rat-khi-skincare, boi-kem-chong-nang-bao-nhieu-la-du
+anh_mo_ta: Bốn món skincare đánh số từ 1 tới 4, phía trên là mặt trời và mặt trăng
+doc_tiep: retinol-cho-nguoi-moi, niacinamide-va-vitamin-c, kem-chong-nang-dang-gel-hay-sua
 ---
 Vào buổi sáng, bạn rửa mặt, bôi serum, bôi kem dưỡng rồi bôi chống nắng. Vào buổi tối thì rửa mặt, bôi thuốc hoặc serum rồi kết thúc bằng kem dưỡng. Ai có dùng toner thì bôi ngay sau khi rửa mặt.
 
@@ -24,7 +25,7 @@ Mình thì nghiêng về bên ít bước hơn. Mới bắt đầu thì ba món 
 
 1. **Rửa mặt.** Đầu tiên, bạn dùng sữa rửa mặt loại dịu, rồi vỗ cho mặt khô chứ đừng chà khăn lên da.
 2. **Toner.** Nếu có toner thì bôi ở bước này. Còn nếu bác sĩ có kê thuốc bôi buổi sáng thì bạn bôi thuốc ngay sau khi rửa mặt.
-3. **Serum.** Tới đây mới bôi serum, ví dụ như vitamin C hoặc niacinamide.
+3. **Serum.** Tới đây mới bôi serum, ví dụ như [vitamin C hoặc niacinamide](blog/niacinamide-va-vitamin-c).
 4. **Kem mắt.** Bạn nên bôi kem mắt bằng ngón áp út, vì ngón này yếu nhất nên ít kéo da.
 5. **Kem dưỡng.** Sau khi serum đã ráo thì bôi kem dưỡng lên cả mặt.
 6. **Chống nắng.** Trước khi ra ngoài chừng 15 phút, bạn bôi đủ lượng kem bằng hai ngón tay.
@@ -44,7 +45,7 @@ Nếu đang dùng thuốc bôi do bác sĩ kê thì bạn hãy làm theo lời b
 
 - **Dầu dưỡng** là món bạn có thể bỏ trước tiên.
 - **Toner làm se** thì nên bỏ nếu bôi xong bạn thấy da bị căng.
-- **Kem dưỡng** thì đừng bỏ, chỉ cần đổi sang dạng gel hoặc dạng sữa cho nhẹ mặt.
+- **Kem dưỡng** thì đừng bỏ, chỉ cần đổi sang [dạng gel hoặc dạng sữa](blog/kem-chong-nang-dang-gel-hay-sua) cho nhẹ mặt.
 - **Chống nắng** thì da nào cũng cần, nên đây là bước phải giữ lại.
 
 Mụn sưng đau hoặc để lại sẹo thì bạn nên đi khám da liễu, vì việc đổi thứ tự bôi không chữa được những loại mụn đó.
@@ -59,7 +60,7 @@ Vào những buổi sáng bận rộn, bạn có thể bôi serum xong rồi đi
 
 Loại nào lỏng hơn thì bôi trước. Nếu hai loại lỏng như nhau thì bạn bôi trước loại mà da mình cần hơn.
 
-Tuy nhiên, đừng gom nhiều hoạt chất mạnh vào cùng một buổi, vì bôi quá nhiều món thì da dễ bị kích ứng, nhất là khi dùng hơn một món chống lão hoá. Bạn có thể dùng retinol vào một tối và tẩy da chết vào một tối khác, đồng thời đọc nhãn để xem hãng dặn mấy ngày dùng một lần.
+Tuy nhiên, đừng gom nhiều hoạt chất mạnh vào cùng một buổi, vì bôi quá nhiều món thì da dễ bị kích ứng, nhất là khi dùng hơn một món chống lão hoá. Bạn có thể [dùng retinol](blog/retinol-cho-nguoi-moi) vào một tối và tẩy da chết vào một tối khác, đồng thời đọc nhãn để xem hãng dặn mấy ngày dùng một lần.
 
 ## Hỏi nhanh đáp gọn
 

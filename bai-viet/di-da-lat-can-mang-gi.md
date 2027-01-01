@@ -4,7 +4,8 @@ mo_ta: Đồ cần xếp cho 3 ngày 2 đêm ở Đà Lạt, mỗi mùa lạnh c
 loai: Du lịch
 ngay: 23/12/2026
 anh: assets/img/bia/di-da-lat-can-mang-gi.png
-doc_tiep: vali-xach-tay-bao-nhieu-inch, boi-kem-chong-nang-bao-nhieu-la-du
+anh_mo_ta: Ba lô màu vàng giữa rừng thông và ly nước nóng
+doc_tiep: di-sapa-mua-dong-can-mang-gi, di-phu-quoc-can-mang-gi, vali-xach-tay-bao-nhieu-inch
 ---
 Khi đi Đà Lạt, bạn cần nhất là một cái áo khoác ấm, một đôi giày bám đường, kem chống nắng và một cái áo mưa mỏng. Thiếu một trong bốn món này thì chuyến đi sẽ khá cực, trừ mùa khô thì áo mưa có thể bỏ lại. Còn những món khác mà lỡ quên thì vẫn mua được ở trên đó.
 
@@ -36,7 +37,7 @@ Trước ngày đi khoảng hai hôm, bạn nên xem lại dự báo thời ti�
 **Đồ che nắng và che mưa**
 
 - 1 áo mưa mỏng. Đi xe máy thì mỗi người nên có một cái, kể cả khi không chắc sẽ dùng tới.
-- Kem chống nắng, nón và kính mát. Trời ở đó mát nên dễ quên, trong khi nắng trên cao vẫn làm cháy da.
+- Kem chống nắng, nón và [kính mát](blog/kinh-phan-cuc-la-gi). Trời ở đó mát nên dễ quên, trong khi nắng trên cao vẫn làm cháy da.
 
 **Túi nhỏ luôn mang theo người**
 
@@ -61,7 +62,7 @@ Khi đi săn mây, bạn phải ra khỏi phòng từ khoảng bốn năm giờ 
 
 ## Đi với em bé hoặc ba mẹ thì bạn chuẩn bị thêm gì?
 
-Với em bé, bạn cho bé mặc thêm một lớp áo so với người lớn, rồi mang theo mũ che tai, khăn mỏng và giấy khai sinh nếu đi máy bay. Bạn cũng nên để sẵn một bộ đồ thay của bé ở ngăn ngoài của túi cho dễ lấy.
+Với em bé, bạn cho bé mặc thêm một lớp áo so với người lớn, rồi mang theo mũ che tai, khăn mỏng và [giấy khai sinh](blog/tre-em-di-may-bay-can-giay-to-gi) nếu đi máy bay. Bạn cũng nên để sẵn một bộ đồ thay của bé ở ngăn ngoài của túi cho dễ lấy.
 
 Với ba mẹ lớn tuổi, bạn chia sẵn thuốc đang uống theo từng ngày và mang dư thêm một ngày. Mình cũng nên chọn chỗ ở có ít bậc thang, và trước khi đặt phòng có thể nhắn hỏi như thế này:
 

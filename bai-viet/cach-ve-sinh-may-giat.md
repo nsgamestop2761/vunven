@@ -1,8 +1,10 @@
 ---
 tieu_de: Cách vệ sinh máy giặt tại nhà, và bao lâu bạn nên làm một lần?
+tieu_de_tim: Cách vệ sinh máy giặt tại nhà, bao lâu một lần?
 mo_ta: Vệ sinh lồng giặt, ron cửa, khay xà phòng và lưới lọc thế nào, dùng thuốc tẩy hay giấm, và bạn làm gì khi quần áo giặt xong vẫn hôi.
 loai: Dùng và giữ đồ
 anh: assets/img/bia/cach-ve-sinh-may-giat.png
+anh_mo_ta: Máy giặt cửa trước, chai nước vệ sinh và bong bóng xà phòng
 doc_tiep: may-giat-bao-nhieu-kg-la-vua, nom-am-nen-lam-gi
 ngay: 23/12/2026
 ---
@@ -24,7 +26,7 @@ Dùng nhiều nước giặt hơn mức ghi trên chai thì đồ không sạch 
 4. Chạy xong, bạn cho xả và vắt thêm một lần nữa cho hết cặn.
 5. Lau khô bên trong, mở cửa để vài tiếng.
 
-Không có bột chuyên dụng thì theo hướng dẫn mà [VnExpress](https://vnexpress.net/ve-sinh-may-giat-the-nao-4711883.html) dẫn lại, có thể dùng khoảng nửa cốc thuốc tẩy clo cho vào ngăn nước giặt rồi chạy nước nóng. Bạn mở cửa cho thoáng, đeo găng tay, và mẻ đầu tiên sau đó nên giặt đồ trắng.
+Không có bột chuyên dụng thì theo hướng dẫn mà [VnExpress](https://vnexpress.net/ve-sinh-may-giat-the-nao-4711883.html) dẫn lại, có thể dùng khoảng nửa cốc thuốc tẩy clo cho vào ngăn nước giặt rồi chạy nước nóng. Bạn mở cửa cho thoáng, đeo găng tay, và [mẻ đầu tiên sau đó nên giặt đồ trắng](blog/ao-trang-bi-o-vang).
 
 ## Bạn dùng giấm và baking soda có được không?
 
@@ -40,7 +42,7 @@ Không có bột chuyên dụng thì theo hướng dẫn mà [VnExpress](https:/
 - **Bộ lọc xả ở góc dưới máy cửa trước:** một, hai tháng mở một lần. Nhớ rút điện và để sẵn khăn với cái thau, vì nước sẽ chảy ra.
 - **Lưới ở đầu ống cấp nước:** khoá vòi, tháo ra rửa khi thấy nước vào chậm.
 
-Phần thân ống và lồng bên trong thì mình không tự tháo, nhất là máy còn bảo hành. Vệ sinh ngoài hết rồi mà vẫn còn vụn đen thì bạn gọi thợ tháo lồng.
+Phần thân ống và lồng bên trong thì mình không tự tháo, nhất là [máy còn bảo hành](blog/bao-hanh-do-mua-online). Vệ sinh ngoài hết rồi mà vẫn còn vụn đen thì bạn gọi thợ tháo lồng.
 
 ## Làm sao để máy lâu bẩn lại?
 

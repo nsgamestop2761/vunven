@@ -4,7 +4,8 @@ tieu_de_tim: Tai nghe chống ồn có đáng mua không? ANC và ENC
 mo_ta: ANC và ENC khác nhau ra sao, tai nghe chống ồn giảm được tiếng nào, tầm giá dưới 500.000₫ nên mong gì, và lúc nào nên tắt chống ồn.
 loai: Chọn đồ
 anh: assets/img/bia/tai-nghe-chong-on-co-dang-mua-khong.png
-doc_tiep: cu-sac-nhanh-bao-nhieu-w, sac-du-phong-di-may-bay
+anh_mo_ta: Tai nghe chụp đầu màu vàng chặn sóng âm hai bên
+doc_tiep: vong-deo-tay-hay-dong-ho-thong-minh, cu-sac-nhanh-bao-nhieu-w
 ngay: 23/12/2026
 ---
 Đáng mua nếu bạn hay ngồi xe buýt, máy bay hoặc phòng có tiếng quạt, máy lạnh chạy đều. Còn nếu mình muốn hết nghe hàng xóm nói chuyện hay tiếng còi xe thì tai nghe chống ồn giúp rất ít. Trước khi trả tiền, bạn xem trên hộp ghi ANC hay ENC, vì hai chữ này làm hai việc khác hẳn nhau.
@@ -36,7 +37,7 @@ Bảng này mình tóm từ [Hoàng Hà Mobile](https://hoanghamobile.com/tin-tu
 
 Tầm giá này vẫn có tai nghe ghi ANC. Bạn nên mong nó làm nhẹ tiếng quạt và tiếng máy xe, đừng mong yên lặng như tai nghe vài triệu.
 
-Con số như “giảm 40dB” là đo trong phòng thử, ngoài đời thường thấp hơn. Hai hãng đo hai cách thì cũng không so với nhau được. Đọc đánh giá thì bạn tìm chữ “ù”, “rè khi bật chống ồn”, “rớt kết nối”, vì đó là những chỗ hay hỏng ở loại rẻ.
+Con số như “giảm 40dB” là đo trong phòng thử, ngoài đời thường thấp hơn. Hai hãng đo hai cách thì cũng không so với nhau được. [Đọc đánh giá](blog/cach-nhan-biet-danh-gia-ao-tren-shopee) thì bạn tìm chữ “ù”, “rè khi bật chống ồn”, “rớt kết nối”, vì đó là những chỗ hay hỏng ở loại rẻ.
 
 {{mon:tai-nghe-anc}} Trong tầm này bạn có thể xem {{mua:tai-nghe-anc|tai nghe TRANYOO M02}} ({{gia:tai-nghe-anc}}), shop giới thiệu là có giảm tiếng ồn. Mình chưa dùng thử, nên bạn hỏi rõ đó là ANC hay ENC trước khi đặt.
 
@@ -46,7 +47,7 @@ Con số như “giảm 40dB” là đo trong phòng thử, ngoài đời thư�
 2. Có mấy cỡ nút cao su. Nút không khít thì tiếng ồn lọt vào hết, chống ồn cỡ nào cũng vô ích.
 3. Chế độ nghe xuyên âm, để nghe tiếng xung quanh mà không phải tháo ra.
 4. Độ trễ, nếu hay chơi game hoặc xem phim.
-5. Bảo hành mấy tháng, một đổi một hay gửi sửa.
+5. [Bảo hành mấy tháng](blog/bao-hanh-do-mua-online), một đổi một hay gửi sửa.
 
 ## Lúc nào thì bạn nên tắt chống ồn?
 

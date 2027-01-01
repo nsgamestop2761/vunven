@@ -1,12 +1,15 @@
 ---
 tieu_de: Vì sao đơn của bạn không được hoàn tiền? Sáu lý do hay gặp nhất
+tieu_de_tim: Vì sao đơn không được hoàn tiền? Sáu lý do hay gặp
 mo_ta: Vì sao mua qua link hoàn tiền mà không thấy đơn hoặc chỉ được 0₫, trả một món thì sao, ví chưa đủ mức rút thì làm gì, và cách tránh cho lần sau.
 loai: Hiểu hoàn tiền
 anh: assets/img/bia/don-khong-duoc-hoan-tien.png
+anh_mo_ta: Đơn hàng ghi 0 đồng có dấu X đỏ và hai đồng tiền
 doc_tiep: hoan-tien-mua-sam-la-gi, khong-dung-duoc-ma-giam-gia-shopee
 ngay: 23/12/2026
+cap_nhat: 02/01/2027
 ---
-Đơn không được hoàn tiền thường là vì bạn bấm thêm một link khác sau link hoàn tiền, đơn bị huỷ hoặc trả lại, hoặc món đó thuộc nhóm sàn không trả hoa hồng. Mới mua hôm nay mà chưa thấy đơn thì chưa phải là mất, vì sàn cần thời gian để báo về.
+Đơn không được hoàn tiền thường là vì bạn bấm thêm một link khác sau link hoàn tiền, đơn bị huỷ hoặc trả lại, hoặc món đó thuộc nhóm sàn [không trả hoa hồng](blog/hoan-tien-mua-sam-la-gi). Mới mua hôm nay mà chưa thấy đơn thì chưa phải là mất, vì sàn cần thời gian để báo về.
 
 {{hinh:hoan-tien-mat-o-dau}}
 
@@ -27,10 +30,10 @@ Chỗ dễ mất là lúc chuyển từ trình duyệt sang app. Bấm link tron
 
 Cách chắc hơn là bạn làm một mạch:
 
-1. Quyết xong mới tạo link. So giá, đọc đánh giá trước.
+1. Quyết xong mới tạo link. So giá, [đọc đánh giá](blog/cach-nhan-biet-danh-gia-ao-tren-shopee) trước.
 2. Mở link vừa tạo, chờ hiện đúng món.
 3. Chọn phân loại và đặt luôn trong lượt đó.
-4. Đang mua thì đừng ghé live hay bấm quảng cáo.
+4. Đang mua thì đừng [ghé live](blog/mua-hang-livestream) hay bấm quảng cáo.
 
 Món đã nằm trong giỏ từ trước thì mình xoá ra, mở link rồi bỏ vào lại. Mình không có số liệu nào cho biết giỏ cũ mất bao nhiêu phần trăm, nhưng bước này chỉ tốn vài giây.
 
@@ -52,11 +55,11 @@ ShopBack ghi là đơn có thể mất tới 48 giờ mới hiện. Vì vậy ch
 
 ## Ví mới có vài nghìn thì bạn làm gì?
 
-Tiền vẫn nằm đó. [Chính sách hoàn tiền](https://hoantien.vunven.com/chinh-sach) cho rút từ 10.000₫, nên chưa đủ thì bạn cứ để cộng dồn với đơn sau. Đừng mua thêm đồ chỉ để cho đủ mức rút, vì như vậy tốn nhiều hơn số nhận về.
+Tiền vẫn nằm đó. [Chính sách hoàn tiền](https://hoantien.vunven.com/chinh-sach) cho rút từ 10.000₫ và cần đăng nhập bằng Google trước khi rút, nên chưa đủ thì bạn cứ để cộng dồn với đơn sau. Đừng mua thêm đồ chỉ để cho đủ mức rút, vì như vậy tốn nhiều hơn số nhận về.
 
 ## Hỏi nhanh đáp gọn
 
-**Đơn đã ghi nhận mà sau đó về 0₫ thì sao?** Có thể sàn không duyệt, đơn đã trả, hoặc món thuộc nhóm không có hoa hồng. “Đã ghi nhận” chỉ có nghĩa là sàn đã thấy đơn.
+**Đơn đang chờ mà sau đó về 0₫ thì sao?** Có thể sàn không duyệt, đơn đã trả, hoặc món thuộc nhóm không có hoa hồng. “Đang chờ” chỉ có nghĩa là sàn đã thấy đơn.
 
 **Số tiền ít hơn lúc đầu là vì sao?** Hoa hồng mỗi ngành một mức, và sàn chỉ chốt con số sau khi duyệt đơn. Bạn chỉ nên tin con số ở mốc đã xác nhận.
 

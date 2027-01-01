@@ -1,8 +1,10 @@
 ---
 tieu_de: Mua iPhone cũ cần kiểm tra gì trước khi bạn trả tiền?
+tieu_de_tim: Mua iPhone cũ cần kiểm tra gì trước khi trả tiền?
 mo_ta: Mua iPhone cũ nên check gì: iCloud, IMEI, pin, linh kiện đã thay, sim, Face ID. Danh sách bạn làm được trong 15 phút ngay trước mặt người bán.
 loai: Mua online an toàn
 anh: assets/img/bia/mua-iphone-cu-can-kiem-tra-gi.png
+anh_mo_ta: Mặt lưng chiếc iPhone dưới kính lúp và danh sách cần kiểm tra
 doc_tiep: cach-nhan-biet-shop-lua-dao, bi-lua-chuyen-khoan-phai-lam-sao
 ngay: 23/12/2026
 ---
@@ -53,7 +55,7 @@ Cầm máy một lúc mà thấy nóng ran dù không làm gì thì bạn cũng 
 
 ## Mua online, không gặp mặt thì bạn làm sao?
 
-Máy cũ là món mình không nên chuyển khoản trước cho người lạ. Nếu mua trên sàn thì bạn chọn shop có chính sách trả hàng rõ ràng, trả tiền qua sàn, rồi quay video từ lúc khui hộp tới lúc thử xong các bước ở trên. Đừng bấm “Đã nhận được hàng” khi chưa kiểm hết.
+Máy cũ là món mình không nên [chuyển khoản trước](blog/cach-nhan-biet-shop-lua-dao) cho người lạ. Nếu mua trên sàn thì bạn chọn shop có chính sách trả hàng rõ ràng, trả tiền qua sàn, rồi quay video từ lúc khui hộp tới lúc thử xong các bước ở trên. Đừng bấm “Đã nhận được hàng” khi chưa kiểm hết.
 
 Giá rẻ hơn hẳn những chỗ khác là lý do để hỏi thêm, không phải lý do để chốt nhanh. Người bán hối bạn cọc giữ máy vì “có người khác đang hỏi” thì cứ để người kia mua.
 

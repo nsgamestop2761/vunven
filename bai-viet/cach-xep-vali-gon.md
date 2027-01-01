@@ -1,12 +1,14 @@
 ---
 tieu_de: Cách xếp vali gọn để bạn khỏi phải ngồi lên mới đóng được
+tieu_de_tim: Cách xếp vali gọn, không cần ngồi lên mới đóng được
 mo_ta: Thứ tự xếp vali, đồ nào cuộn, đồ nào gấp, giày và mỹ phẩm để ở đâu, và cách bạn cân vali ở nhà để khỏi mất tiền quá cân ở sân bay.
 loai: Du lịch
 anh: assets/img/bia/cach-xep-vali-gon.png
-doc_tiep: vali-xach-tay-bao-nhieu-inch, vali-khoa-sap-hay-khoa-keo
+anh_mo_ta: Vali mở ra, quần áo bên trong được cuộn và xếp gọn
+doc_tiep: vali-xach-tay-bao-nhieu-inch, di-phu-quoc-can-mang-gi, di-sapa-mua-dong-can-mang-gi
 ngay: 23/12/2026
 ---
-Bạn xếp đồ nặng xuống phía bánh xe trước, tới quần áo cuộn tròn ở giữa, áo dễ nhăn trải lên trên cùng, rồi nhét đồ nhỏ vào các khe. Nhưng muốn vali nhẹ thì phần quan trọng hơn là bớt đồ ngay từ lúc soạn. Cho chuyến ba, bốn ngày, một vali 20 inch là đủ cho một người.
+Bạn xếp đồ nặng xuống phía bánh xe trước, tới quần áo cuộn tròn ở giữa, áo dễ nhăn trải lên trên cùng, rồi nhét đồ nhỏ vào các khe. Nhưng muốn vali nhẹ thì phần quan trọng hơn là bớt đồ ngay từ lúc soạn. Cho chuyến ba, bốn ngày, một [vali 20 inch](blog/vali-xach-tay-bao-nhieu-inch) là đủ cho một người.
 
 {{hinh:xep-vali-tung-lop}}
 

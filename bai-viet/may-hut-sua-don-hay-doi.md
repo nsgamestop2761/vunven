@@ -4,6 +4,7 @@ tieu_de_tim: Nên mua máy hút sữa đơn hay đôi?
 mo_ta: So máy hút sữa đơn và đôi theo thời gian hút, giá, việc rửa đồ và lượng sữa, để bạn biết mình cần loại nào trước khi mua.
 loai: Chọn đồ
 anh: assets/img/bia/may-hut-sua-don-hay-doi.png
+anh_mo_ta: Một bình hút sữa đơn so với cặp bình hút sữa đôi
 doc_tiep: do-size-pheu-hut-sua, sua-me-de-duoc-bao-lau
 ngay: 23/12/2026
 ---
@@ -60,7 +61,7 @@ Chưa sinh mà còn phân vân thì bạn khoan mua. Có nơi cho thuê máy the
 2. Chạy pin hay phải cắm điện. Hút ở công ty thì có pin sẽ dễ hơn.
 3. Độ ồn, nếu bạn hút ban đêm cạnh bé.
 4. Sữa có chảy ngược vào dây được không. Máy có màng chắn, gọi là hệ thống kín, thì dễ giữ sạch hơn.
-5. Bảo hành mấy tháng, gửi về đâu.
+5. [Bảo hành mấy tháng](blog/bao-hanh-do-mua-online), gửi về đâu.
 
 {{mon:may-hut-sua}} Nếu đang nghiêng về máy đôi thì bạn có thể xem {{mua:may-hut-sua|máy hút sữa điện đôi EMOON}}, giá từ {{gia:may-hut-sua}} tuỳ mẫu. Mình chưa dùng máy này, nên bạn hỏi shop về size phễu và phụ kiện thay thế trước khi đặt.
 

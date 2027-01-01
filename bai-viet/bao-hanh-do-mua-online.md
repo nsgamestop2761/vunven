@@ -1,9 +1,11 @@
 ---
 tieu_de: Đồ mua online bị hỏng thì bạn bảo hành ở đâu?
+tieu_de_tim: Hàng mua online bị hỏng thì bảo hành ở đâu?
 mo_ta: Đồ mua online hỏng thì gọi shop, gọi hãng hay báo sàn trước, bạn cần giữ giấy tờ gì, và luật bắt bên bán phải làm gì khi sửa hoài không xong.
 loai: Mua online an toàn
 anh: assets/img/bia/bao-hanh-do-mua-online.png
-doc_tiep: cach-tra-hang-hoan-tien-shopee, quay-video-mo-hang
+anh_mo_ta: Thùng hàng đang mở và tờ phiếu bảo hành có dấu tích
+doc_tiep: cach-tra-hang-hoan-tien-shopee, tra-hang-lazada, kiem-tra-hang-chinh-hang
 ngay: 23/12/2026
 ---
 Món vừa nhận vài ngày đã hỏng thì bạn trả hàng trên sàn trước, vì cách này nhanh hơn bảo hành và thường lấy lại được tiền. Hết hạn trả hàng rồi thì mới tính tới bảo hành: hàng có hãng thì gọi thẳng trung tâm bảo hành của hãng, hàng không có hãng thì nhắn shop. Trong mọi trường hợp, mình cần có mã đơn hàng và hình chụp chỗ hỏng.

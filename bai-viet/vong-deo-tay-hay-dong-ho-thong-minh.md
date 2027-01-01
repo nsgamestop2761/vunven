@@ -4,7 +4,8 @@ tieu_de_tim: Nên mua vòng đeo tay hay đồng hồ thông minh?
 mo_ta: So vòng đeo tay thông minh với đồng hồ thông minh về pin, GPS, nghe gọi và độ chính xác, để bạn biết mình có cần trả thêm tiền không.
 loai: Chọn đồ
 anh: assets/img/bia/vong-deo-tay-hay-dong-ho-thong-minh.png
-doc_tiep: tham-yoga-nen-mua-loai-nao, cu-sac-nhanh-bao-nhieu-w
+anh_mo_ta: Vòng đeo tay thông minh đặt cạnh đồng hồ thông minh
+doc_tiep: tai-nghe-chong-on-co-dang-mua-khong, nguoi-moi-tap-nen-mua-ta-bao-nhieu-kg, cu-sac-nhanh-bao-nhieu-w
 ngay: 23/12/2026
 ---
 Bạn chỉ cần đếm bước, xem giấc ngủ, nhịp tim và nhận thông báo thì vòng đeo tay là đủ, lại ít phải sạc. Nên trả thêm tiền cho đồng hồ khi mình thật sự dùng tới một trong ba thứ: nghe gọi ngay trên tay, đo quãng đường chạy mà không mang điện thoại, hoặc cài thêm ứng dụng.
@@ -49,7 +50,7 @@ Muốn số đỡ lệch thì đeo ôm vừa tay, cao hơn xương cổ tay kho�
 3. Có loa và micro không, nếu cần nghe gọi.
 4. Số ngày pin khi bật đo liên tục, vì số trên quảng cáo thường là lúc tắt bớt.
 5. App có tiếng Việt không, dây thay có dễ mua không.
-6. Bản quốc tế hay bản nội địa Trung Quốc. Bản nội địa rẻ hơn nhưng có thể thiếu tiếng Việt.
+6. Bản quốc tế hay [bản nội địa Trung Quốc](blog/mua-hang-quoc-te-shopee). Bản nội địa rẻ hơn nhưng có thể thiếu tiếng Việt.
 
 {{mon:dong-ho}} Nếu chọn vòng thì bạn có thể xem {{mua:dong-ho|Xiaomi Smart Band 11}}, giá từ {{gia:dong-ho}} tuỳ mẫu. [Trang của Xiaomi](https://www.mi.com/vn/product/xiaomi-smart-band-11/specs/) ghi màn hình 1,72 inch, nặng khoảng 16g chưa tính dây, chống nước 5ATM, và không thấy nhắc tới GPS riêng hay loa. Mình chưa đeo thử nên không nói được pin thực tế.
 

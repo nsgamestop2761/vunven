@@ -4,6 +4,7 @@ tieu_de_tim: Khăn xô 4 lớp hay 6 lớp, mua bao nhiêu cho bé?
 mo_ta: Khăn xô 2, 3, 4 và 6 lớp khác nhau ra sao, loại nào để lau mặt, tắm hay ủ bé, nên mua mấy cái và giặt thế nào trước khi dùng.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/khan-xo-4-lop-hay-6-lop.png
+anh_mo_ta: Chồng khăn xô 4 lớp và chồng khăn xô 6 lớp dày hơn
 doc_tiep: giat-do-so-sinh-lan-dau, do-di-sinh-cho-me-va-be
 ngay: 23/12/2026
 ---
@@ -50,7 +51,7 @@ Chia khăn theo màu hoặc hình cho dễ nhớ, ví dụ khăn có viền xanh
 
 Long Châu khuyên giặt bằng nước ấm rồi phơi khô tự nhiên trước lần dùng đầu tiên, để bớt bụi vải. Khăn xô thường mềm dần sau vài lần giặt, nên lúc mới mua mà hơi cứng thì cũng bình thường.
 
-- Dùng nước giặt dịu, không mùi. Đừng dùng nước xả vải, vì cặn của nó có thể làm da bé khó chịu và làm khăn thấm kém đi.
+- [Dùng nước giặt dịu](blog/giat-do-so-sinh-lan-dau), không mùi. Đừng dùng nước xả vải, vì cặn của nó có thể làm da bé khó chịu và làm khăn thấm kém đi.
 - Giặt sau mỗi lần dùng, đừng treo lại dùng tiếp.
 - Phơi cho khô hẳn, tốt nhất là chỗ có nắng.
 - Khăn sờn, cứng hoặc ố vàng thì thay.

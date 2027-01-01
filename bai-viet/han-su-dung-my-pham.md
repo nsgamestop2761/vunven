@@ -1,10 +1,12 @@
 ---
 tieu_de: Hạn sử dụng mỹ phẩm sau khi mở nắp, bạn đọc ở đâu?
+tieu_de_tim: Hạn sử dụng mỹ phẩm sau khi mở nắp: ký hiệu 6M, 12M
 mo_ta: Ký hiệu 6M, 12M trên hũ kem nghĩa là gì, hai hạn khác nhau thì bạn theo hạn nào, và khi nào nên bỏ mascara hay kem chống nắng.
 loai: Chăm da
 ngay: 23/12/2026
 anh: assets/img/bia/han-su-dung-my-pham.png
-doc_tiep: da-bi-rat-khi-skincare, thu-tu-skincare-sang-toi
+anh_mo_ta: Hũ kem in ký hiệu 12M bên cạnh tờ lịch
+doc_tiep: cach-giat-co-trang-diem, da-bi-rat-khi-skincare, thu-tu-skincare-sang-toi
 ---
 Bạn hãy lật đáy hũ kem lên và tìm hình một cái hũ đang mở nắp, bên cạnh có một con số và chữ M. Thấy ghi “12M” thì nên dùng hết trong 12 tháng kể từ ngày mở nắp, còn ghi “6M” thì có 6 tháng.
 
@@ -35,7 +37,7 @@ Những mốc dưới đây là ước chừng của các chuyên gia mà [NBC N
 
 Mascara có hạn ngắn nhất, vì mỗi lần dùng là cây cọ chạm vào lông mi rồi lại cắm vào ống. [FDA](https://www.fda.gov/cosmetics/cosmetics-labeling/shelf-life-and-expiration-dating-cosmetics) cho biết các hãng thường khuyên bỏ mascara sau khi mua 2 tới 4 tháng, và dặn rằng khi mascara bị khô thì bỏ luôn chứ đừng nhỏ thêm nước vào.
 
-Còn kem chống nắng bán ở Mỹ thì phải giữ được độ mạnh trong ba năm, nếu cất đúng cách và trên chai không ghi hạn sớm hơn. Nhưng nếu mỗi ngày đều bôi đủ hai ngón tay thì bạn sẽ dùng hết chai sớm hơn thế nhiều. Ngày nào cũng dùng mà một chai chống nắng suốt hai năm chưa hết thì nhiều khả năng là đang bôi thiếu.
+Còn [kem chống nắng](blog/kem-chong-nang-dang-gel-hay-sua) bán ở Mỹ thì phải giữ được độ mạnh trong ba năm, nếu cất đúng cách và trên chai không ghi hạn sớm hơn. Nhưng nếu mỗi ngày đều bôi đủ hai ngón tay thì bạn sẽ dùng hết chai sớm hơn thế nhiều. Ngày nào cũng dùng mà một chai chống nắng suốt hai năm chưa hết thì nhiều khả năng là đang bôi thiếu.
 
 ## Khi nào bạn nên bỏ dù mỹ phẩm vẫn còn hạn?
 

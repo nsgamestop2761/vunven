@@ -1,10 +1,12 @@
 ---
 tieu_de: Trà gừng đường nâu An Nhiên có gì, bạn uống mỗi ngày được không?
+tieu_de_tim: Trà gừng đường nâu An Nhiên: uống mỗi ngày được không?
 mo_ta: Trong gói trà gừng đường nâu An Nhiên có những gì, đường nhiều hay ít, uống lúc nào thì hợp và những ai nên hỏi bác sĩ trước khi uống.
 loai: Dùng và giữ đồ
 ngay: 23/12/2026
 anh: assets/img/bia/tra-gung-duong-nau.png
-doc_tiep: qua-tet-bieu-bo-me, am-sieu-toc-moi-mua
+anh_mo_ta: Ly trà gừng nóng, củ gừng và mấy viên đường nâu
+doc_tiep: qua-tet-bieu-bo-me, qua-8-3-cho-me, binh-giu-nhiet-bi-hoi
 ---
 Trong gói trà này có đường nâu, nụ hồng, táo đỏ, gừng, kỳ tử và long nhãn, trong đó đường nâu được trang bán liệt kê đầu tiên. Người khoẻ mạnh thì thỉnh thoảng uống một ly không sao, nhưng nếu bạn định uống mỗi ngày thì hãy tính luôn phần đường trong gói.
 
@@ -32,7 +34,7 @@ Nếu thích vị gừng mà ngại đường thì bạn có thể tự pha bằ
 Tiệm Trà An Nhiên hướng dẫn hai cách, và cách nào cũng dùng một gói với 300ml nước:
 
 1. Đun sôi gói trà trong 5 phút, hợp khi bạn đang ở nhà và có bếp.
-2. Ủ gói trà trong nước nóng trên 80 độ khoảng 10 tới 15 phút, hợp với lúc ở chỗ làm và có sẵn bình giữ nhiệt.
+2. Ủ gói trà trong nước nóng trên 80 độ khoảng 10 tới 15 phút, hợp với lúc ở chỗ làm và có sẵn [bình giữ nhiệt](blog/binh-giu-nhiet-bi-hoi).
 
 Trà pha xong thì nên uống hết trong ngày. Nếu thấy ngọt quá thì bạn châm thêm nước cho dễ uống, nhưng uống hết ly thì lượng đường vẫn y như cũ. Muốn bớt đường thật thì chỉ có cách uống nửa ly, hoặc chia một gói cho hai người.
 

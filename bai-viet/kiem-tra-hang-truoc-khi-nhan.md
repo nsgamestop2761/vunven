@@ -1,10 +1,12 @@
 ---
 tieu_de: Bạn có được kiểm tra hàng trước khi nhận không?
+tieu_de_tim: Có được kiểm tra hàng trước khi nhận (đồng kiểm) không?
 mo_ta: Đơn Shopee có nhãn thì bạn được đồng kiểm, còn TikTok Shop thì chưa chắc. Bài chỉ bạn được mở gì, không được đụng gì, và làm sao khi shipper không cho mở.
 loai: Mua online an toàn
 ngay: 23/12/2026
 anh: assets/img/bia/kiem-tra-hang-truoc-khi-nhan.png
-doc_tiep: khong-dat-hang-nhung-van-giao, hoan-tien-mua-sam-la-gi
+anh_mo_ta: Thùng hàng đang mở, món đồ bên trong được soi bằng kính lúp có dấu tích
+doc_tiep: quay-video-mo-hang, khong-dat-hang-nhung-van-giao, cach-tra-hang-hoan-tien-shopee
 ---
 Mua trên Shopee thì bạn được kiểm tra trước, miễn là đơn có nhãn “Được đồng kiểm”. Còn trên TikTok Shop thì đừng chắc vội, vì chuyện này còn tuỳ từng đơn và tuỳ hãng giao hàng.
 

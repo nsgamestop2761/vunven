@@ -1,9 +1,11 @@
 ---
 tieu_de: Phòng trọ nóng quá thì bạn làm mát thế nào khi chưa có máy lạnh?
+tieu_de_tim: Phòng trọ nóng: cách làm mát khi chưa có máy lạnh
 mo_ta: Phòng trọ nóng, nhất là phòng sát mái, thì che nắng, mở cửa và đặt quạt lúc nào cho đúng, món nào đáng mua và khi nào quạt không còn giúp được.
 loai: Ở trọ
 anh: assets/img/bia/phong-tro-nong.png
-doc_tiep: quat-dieu-hoa-co-mat-khong, may-lanh-1hp-cho-phong-bao-nhieu-m2
+anh_mo_ta: Quạt điện trước cửa sổ nắng gắt và nhiệt kế chỉ mức cao
+doc_tiep: quat-dieu-hoa-co-mat-khong, may-lanh-1hp-cho-phong-bao-nhieu-m2, tien-dien-phong-tro-tinh-sao
 ngay: 23/12/2026
 ---
 Muốn phòng trọ bớt nóng thì bạn chặn nắng trước, rồi mới nghĩ tới chuyện mua thêm quạt. Ban ngày kéo rèm và khép cửa ở phía có nắng, còn chiều tối trời dịu thì mở hết cửa ra, đặt một cây quạt để đẩy hơi nóng ra ngoài. Làm hai việc này thì gần như không tốn tiền, mà nhiều phòng lại đang làm ngược.
@@ -42,7 +44,7 @@ Có một giới hạn mà ít người để ý: cũng theo Hội Chữ thập 
 | Quạt điều hoà hơi nước | Nơi khô và thoáng. Phòng kín, trời ẩm thì càng bí |
 | Quạt mini để bàn | Chỉ mát mặt, không đỡ được cho cả phòng |
 
-Để thau nước đá trước quạt thì mát được một lúc ở ngay chỗ ngồi, còn cả phòng thì gần như không đổi. Đá tan ra lại làm phòng ẩm thêm.
+[Để thau nước đá trước quạt](blog/quat-dieu-hoa-co-mat-khong) thì mát được một lúc ở ngay chỗ ngồi, còn cả phòng thì gần như không đổi. Đá tan ra lại làm phòng ẩm thêm.
 
 Tấm cách nhiệt gắn trần thì bạn hỏi shop loại chống cháy lan, và đừng để nó chạm vào bóng đèn hoặc dây điện.
 
@@ -50,18 +52,18 @@ Tấm cách nhiệt gắn trần thì bạn hỏi shop loại chống cháy lan,
 
 - Nấu ăn vào sáng sớm hoặc chiều tối. Hôm nóng quá thì ăn món không cần nấu.
 - Rút sạc, tắt máy tính và tắt đèn khi không dùng, vì món nào cắm điện cũng toả ra chút nhiệt.
-- Đổi ga giường sang vải cotton mỏng. Nệm mút dày ôm người nên nằm nóng hơn trải chiếu.
+- Đổi ga giường sang vải cotton mỏng. [Nệm mút dày](blog/nem-cao-su-hay-nem-bong-ep) ôm người nên nằm nóng hơn trải chiếu.
 - Lau sàn bằng khăn vắt kỹ vào chiều tối, lúc cửa đang mở.
 
 ## Khi nào thì bạn không nên cố chịu?
 
 Người thấy chóng mặt, nhức đầu, buồn nôn hoặc vọp bẻ sau một buổi ở phòng nóng thì cần ra chỗ mát, nới quần áo và uống nước từng ngụm. Còn nếu có người lơ mơ, nói lẫn hoặc ngất, thì bạn gọi 115 ngay, vì đó có thể là sốc nhiệt.
 
-Phòng có người già, em bé hoặc người bệnh mà ngày nào cũng trên 35 độ thì mình nghĩ nên tính tới máy lạnh hoặc đổi phòng, hơn là mua thêm đồ làm mát.
+Phòng có người già, em bé hoặc người bệnh mà ngày nào cũng trên 35 độ thì mình nghĩ nên [tính tới máy lạnh](blog/may-lanh-1hp-cho-phong-bao-nhieu-m2) hoặc đổi phòng, hơn là mua thêm đồ làm mát.
 
 ## Hỏi nhanh đáp gọn
 
-**Quạt chạy cả đêm thì bạn tốn bao nhiêu điện?** Quạt 50W chạy 10 giờ hết khoảng nửa số điện. So với máy lạnh thì ít hơn nhiều.
+**Quạt chạy cả đêm thì bạn tốn bao nhiêu điện?** Quạt 50W chạy 10 giờ hết khoảng [nửa số điện](blog/tien-dien-phong-tro-tinh-sao). So với máy lạnh thì ít hơn nhiều.
 
 **Tưới nước lên mái tôn có đỡ nóng không?** Có đỡ một lúc, nhưng tốn nước và mái khô là nóng lại. Bạn cũng đừng tự leo lên mái.
 

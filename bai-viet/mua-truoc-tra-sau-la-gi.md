@@ -1,9 +1,11 @@
 ---
-tieu_de: Mua trước trả sau là sao, và bạn mất thêm bao nhiêu tiền?
+tieu_de: Mua trước trả sau là gì, và bạn mất thêm bao nhiêu tiền?
+tieu_de_tim: Mua trước trả sau là gì, mất thêm bao nhiêu tiền?
 mo_ta: Mua trước trả sau có thật là 0% không, phí hằng tháng và phí trễ hạn của SPayLater, Ví Trả Sau MoMo là bao nhiêu, khi nào bạn nên dùng, khi nào nên thôi.
 loai: Mua khôn
 anh: assets/img/bia/mua-truoc-tra-sau-la-gi.png
-doc_tiep: cach-bot-mua-sam-linh-tinh, lich-sale-2027
+anh_mo_ta: Điện thoại mua hàng có mũi tên chỉ tới lịch trả tiền
+doc_tiep: cach-bot-mua-sam-linh-tinh, lich-sale-2027, combo-co-re-hon-khong
 ngay: 23/12/2026
 ---
 Mua trước trả sau là một khoản vay nhỏ: bạn lấy hàng hôm nay, bên cho vay trả tiền cho shop, rồi mình trả lại họ trong tháng sau hoặc chia ra nhiều tháng. Có loại không tính thêm đồng nào nếu mình trả hết trong một kỳ và đúng hạn. Còn chia nhiều kỳ hoặc trả trễ thì tiền cộng thêm khá nhiều, nhất là với đơn nhỏ.

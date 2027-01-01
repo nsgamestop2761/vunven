@@ -1,9 +1,11 @@
 ---
 tieu_de: Quạt điều hoà có mát không, hay bạn nên mua thẳng máy lạnh?
+tieu_de_tim: Quạt điều hoà có mát không, có nên mua không?
 mo_ta: Quạt điều hoà mát tới đâu, vì sao để trong phòng kín lại càng oi, tốn bao nhiêu điện so với máy lạnh, và nhà bạn có hợp dùng hay không.
 loai: Chọn đồ
 anh: assets/img/bia/quat-dieu-hoa-co-mat-khong.png
-doc_tiep: may-lanh-1hp-cho-phong-bao-nhieu-m2, tien-dien-phong-tro-tinh-sao
+anh_mo_ta: Quạt điều hoà đang thổi gió, bên cạnh là mấy viên đá
+doc_tiep: phong-tro-nong, may-lanh-1hp-cho-phong-bao-nhieu-m2, may-loc-khong-khi-co-can-khong
 ngay: 23/12/2026
 ---
 Quạt điều hoà mát hơn quạt thường khi trời khô và chỗ ngồi thoáng gió, nhưng không làm lạnh cả phòng như máy lạnh. Ở nơi ẩm hoặc trong phòng đóng kín, quạt còn có thể làm bạn thấy oi hơn. Vì vậy phòng ngủ kín mà cần ngủ mát thì mình để dành tiền mua máy lạnh, còn quán ăn, phòng khách mở cửa thì quạt điều hoà đáng cân nhắc.
@@ -14,7 +16,7 @@ Quạt điều hoà mát hơn quạt thường khi trời khô và chỗ ngồi 
 
 Tên nghe giống máy lạnh nhưng bên trong không có máy nén. Quạt hút không khí đi qua một tấm giấy thấm nước, nước bay hơi lấy bớt nhiệt nên luồng gió thổi ra mát hơn. Bạn sẽ thấy rõ nhất khi ngồi ngay trước quạt.
 
-Vì phải dựa vào nước bay hơi, trời càng ẩm thì quạt càng yếu. [META](https://meta.vn/hotro/quat-dieu-hoa-co-mat-khong-co-ton-dien-khong-1978) ghi là quạt có thể giảm 5 tới 15 độ, nhưng đó là đo ngay họng gió, lúc trời rất nóng và độ ẩm chỉ 30 tới 40%. Ở nhiều nơi tại Việt Nam, độ ẩm mùa mưa hay ở mức 70 tới 80%, nên bạn đừng mong mát được như con số đó.
+Vì phải dựa vào nước bay hơi, trời càng ẩm thì quạt càng yếu. [META](https://meta.vn/hotro/quat-dieu-hoa-co-mat-khong-co-ton-dien-khong-1978) ghi là quạt có thể giảm 5 tới 15 độ, nhưng đó là đo ngay họng gió, lúc trời rất nóng và [độ ẩm](blog/nom-am-nen-lam-gi) chỉ 30 tới 40%. Ở nhiều nơi tại Việt Nam, độ ẩm mùa mưa hay ở mức 70 tới 80%, nên bạn đừng mong mát được như con số đó.
 
 ## Vì sao phòng đóng kín lại càng oi?
 

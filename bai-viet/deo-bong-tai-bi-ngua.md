@@ -1,12 +1,14 @@
 ---
 tieu_de: Đeo bông tai bị ngứa là do đâu, bạn đổi sang loại nào cho đỡ?
+tieu_de_tim: Đeo bông tai bị ngứa là do đâu, nên đổi loại nào?
 mo_ta: Đeo bông tai bị ngứa, đỏ hay rỉ nước thường do niken. Cách phân biệt với nhiễm trùng, chất liệu ít gây ngứa và lúc nào nên đi khám.
 loai: Dùng cho đúng
 anh: assets/img/bia/deo-bong-tai-bi-ngua.png
-doc_tiep: cach-do-size-nhan, da-bi-rat-khi-skincare
+anh_mo_ta: Đôi bông tai treo trên giá có vạch đỏ báo ngứa và chai thuốc sát trùng
+doc_tiep: bac-bi-den-lam-sao-cho-sang, da-bi-rat-khi-skincare
 ngay: 23/12/2026
 ---
-Đeo bông tai mà ngứa, đỏ và nổi mẩn sau một hai ngày thì nguyên nhân hay gặp nhất là niken, một kim loại có trong nhiều món trang sức giá rẻ. Bạn tháo ra, để tai lành hẳn, rồi đổi sang titan, thép y tế, bạc 925 hoặc vàng từ 18K. Còn nếu chỗ đeo sưng, nóng và có mủ thì đó có thể là nhiễm trùng, nên đi khám.
+Đeo bông tai mà ngứa, đỏ và nổi mẩn sau một hai ngày thì nguyên nhân hay gặp nhất là niken, một kim loại có trong nhiều món trang sức giá rẻ. Bạn tháo ra, để tai lành hẳn, rồi đổi sang titan, thép y tế, [bạc 925](blog/bac-bi-den-lam-sao-cho-sang) hoặc vàng từ 18K. Còn nếu chỗ đeo sưng, nóng và có mủ thì đó có thể là nhiễm trùng, nên đi khám.
 
 {{hinh:bong-tai-ngua-hay-nhiem-trung}}
 

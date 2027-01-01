@@ -4,7 +4,8 @@ tieu_de_tim: Cách kiểm tra hàng chính hãng khi mua online
 mo_ta: Quét mã vạch chưa đủ để biết hàng thật. Bài chỉ bạn thứ tự kiểm tra: người bán, giá, tem nhãn, mã xác thực và việc cần làm khi nghi hàng giả.
 loai: Mua online an toàn
 anh: assets/img/bia/kiem-tra-hang-chinh-hang.png
-doc_tiep: cach-nhan-biet-danh-gia-ao-tren-shopee, cach-tra-hang-hoan-tien-shopee
+anh_mo_ta: Hộp hàng có mã vạch đang được soi dưới kính lúp
+doc_tiep: cach-nhan-biet-danh-gia-ao-tren-shopee, mua-iphone-cu-can-kiem-tra-gi, cach-tra-hang-hoan-tien-shopee
 ngay: 23/12/2026
 ---
 Quét mã vạch chưa đủ để kết luận là hàng thật, vì mã vạch in trên hộp thì ai cũng chép lại được. Cách chắc hơn là bạn xem người bán có nằm trong danh sách của hãng không, rồi tra mã riêng của từng món, như số IMEI hoặc mã cào dưới tem, trên đúng trang của hãng.
@@ -24,7 +25,7 @@ Quét mã vẫn có ích ở một chỗ: nếu app hiện ra một món hoàn t
 1. **Vào trang của hãng** và tìm mục “Nơi bán” hoặc “Đại lý”. Nhiều hãng gắn sẵn link tới gian hàng thật của họ trên sàn. Bạn bấm từ đó sang thì khỏi lạc vào shop nhái tên.
 2. **Xem nhãn gian hàng.** Trên Shopee, gian chính hãng có nhãn Mall màu đỏ cạnh tên shop. [Shopee](https://shopee.vn/blog/shopee-mall-la-gi/) viết là các gian này cam kết hàng chính hãng, và người mua gặp hàng giả thì được hoàn tiền theo quy định. Nhãn này giúp yên tâm hơn chứ không phải tuyệt đối, [báo chí từng ghi nhận](https://vnbusiness.vn/ngo-ngang-mua-hang-tren-shopee-mall-official-store-cung-dinh-hang-nhai.html) gian có nhãn mà khách vẫn phản ánh là gặp hàng nhái.
 3. **So giá.** Mỹ phẩm, tai nghe, giày của hãng lớn mà rẻ hơn giá trên trang hãng tới một nửa, lại có sẵn đủ màu đủ size, thì bạn nên nghi.
-4. **Hỏi thẳng một câu:** “Hàng có hoá đơn và bảo hành của hãng không?”. Shop trả lời vòng vo kiểu “hàng công ty”, “hàng xuất dư” thì mình đi chỗ khác.
+4. **Hỏi thẳng một câu:** “Hàng có hoá đơn và [bảo hành của hãng](blog/bao-hanh-do-mua-online) không?”. Shop trả lời vòng vo kiểu “hàng công ty”, “hàng xuất dư” thì mình đi chỗ khác.
 
 ## Nhận hàng rồi thì bạn soi chỗ nào?
 
@@ -34,7 +35,7 @@ Quét mã vẫn có ích ở một chỗ: nếu app hiện ra một món hoàn t
 - **Nhãn phụ tiếng Việt** với hàng nhập khẩu, có tên và địa chỉ nơi nhập. Hàng xách tay thì không có, và khi đó cũng khó đòi bảo hành.
 - **Mùi, màu, độ nặng** khác hẳn chai cũ của mình. Hãng đôi khi đổi công thức, nên một dấu hiệu này chưa đủ để kết luận.
 
-Nhớ quay video lúc mở hộp, từ lúc gói còn nguyên. Khi cần trả thì đây là bằng chứng dễ dùng nhất.
+Nhớ [quay video lúc mở hộp](blog/quay-video-mo-hang), từ lúc gói còn nguyên. Khi cần trả thì đây là bằng chứng dễ dùng nhất.
 
 ## Mỗi loại hàng thì bạn tra mã ở đâu?
 
@@ -53,7 +54,7 @@ Với mỹ phẩm còn có số công bố. Số này cho biết công ty đã �
 
 1. Ngưng dùng, nhất là đồ bôi lên da và đồ ăn uống. Giữ nguyên hộp, tem, phiếu giao hàng.
 2. Chụp chỗ khác nhau, đặt cạnh ảnh trên trang hãng.
-3. Gửi yêu cầu trả hàng trên app trước khi hết hạn, chọn lý do hàng giả. Đừng bấm “Đã nhận hàng”.
+3. Gửi [yêu cầu trả hàng](blog/cach-tra-hang-hoan-tien-shopee) trên app trước khi hết hạn, chọn lý do hàng giả. Đừng bấm “Đã nhận hàng”.
 4. Nhắn hãng nhờ xác nhận. Câu trả lời của hãng là bằng chứng mạnh.
 
 Shop rủ hoàn tiền riêng để bạn huỷ yêu cầu thì đừng huỷ. Cứ chờ tiền về qua app.

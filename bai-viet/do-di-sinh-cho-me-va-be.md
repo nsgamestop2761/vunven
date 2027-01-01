@@ -1,12 +1,14 @@
 ---
 tieu_de: Đồ đi sinh cho mẹ và bé gồm những gì, bạn soạn khi nào?
+tieu_de_tim: Đồ đi sinh cho mẹ và bé gồm những gì, soạn khi nào?
 mo_ta: Danh sách đồ đi sinh cho mẹ, cho bé và cho người đi cùng, kèm số lượng vừa đủ. Bạn nên soạn từ tuần 36 và hỏi bệnh viện phát sẵn món gì trước khi mua.
 loai: Chọn đồ
 anh: assets/img/bia/do-di-sinh-cho-me-va-be.png
-doc_tiep: giat-do-so-sinh-lan-dau, binh-giu-nhiet-bi-hoi
+anh_mo_ta: Giỏ đồ đi sinh màu hồng và bình sữa cho bé
+doc_tiep: giat-do-so-sinh-lan-dau, may-hut-sua-don-hay-doi, di-tham-ba-de-nen-mua-gi
 ngay: 23/12/2026
 ---
-Bạn cần ba nhóm đồ: giấy tờ và tiền, đồ cho mẹ và đồ cho bé, cộng thêm một túi nhỏ cho người đi cùng. Bạn bắt đầu soạn từ khoảng tuần 36, để lỡ sinh sớm thì xách đi được ngay. Trước khi mua, mình gọi hỏi bệnh viện định sinh xem họ phát sẵn những món nào, vì nhiều nơi có sẵn quần áo, tã và khăn trong những ngày nằm viện.
+Bạn cần ba nhóm đồ: giấy tờ và tiền, đồ cho mẹ và đồ cho bé, cộng thêm một túi nhỏ cho người đi cùng. Bạn bắt đầu soạn từ khoảng tuần 36, để lỡ sinh sớm thì xách đi được ngay. Trước khi mua, mình gọi hỏi bệnh viện định sinh xem họ phát sẵn những món nào, vì nhiều nơi có sẵn [quần áo, tã và khăn](blog/cach-chon-size-bim-cho-be) trong những ngày nằm viện.
 
 {{hinh:do-di-sinh-ba-tui}}
 
@@ -66,7 +68,7 @@ Chia thành hai giỏ sẽ dễ tìm hơn một vali lớn. Giỏ thứ nhất n
 
 ## Những món nào bạn chưa cần mua trước khi sinh?
 
-- **Máy hút sữa.** Vinmec khuyên mang theo, phòng khi sinh mổ mà chưa cho bé bú trực tiếp được. Bạn hỏi bệnh viện có máy cho mượn không. Có thì mình chờ sinh xong rồi hãy mua, vì có mẹ không cần dùng tới. Còn nếu đã hẹn lịch mổ mà viện không có máy thì nên chuẩn bị trước.
+- **[Máy hút sữa](blog/may-hut-sua-don-hay-doi).** Vinmec khuyên mang theo, phòng khi sinh mổ mà chưa cho bé bú trực tiếp được. Bạn hỏi bệnh viện có máy cho mượn không. Có thì mình chờ sinh xong rồi hãy mua, vì có mẹ không cần dùng tới. Còn nếu đã hẹn lịch mổ mà viện không có máy thì nên chuẩn bị trước.
 - **Tã số lượng lớn.** Bé lớn nhanh và có thể không hợp một loại, nên một gói nhỏ là đủ cho mấy ngày đầu.
 - **Sữa công thức.** Bạn hỏi bác sĩ trước, đừng tự mua sẵn để phòng hờ.
 - **Quần áo sơ sinh cả chục bộ.** Nhiều bé chỉ mặc cỡ nhỏ nhất vài tuần.

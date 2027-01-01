@@ -6,7 +6,7 @@ loai: Mua khôn
 ngay: 02/01/2027
 anh: bia-hdbank
 anh_mo_ta: Hình vẽ thẻ ngân hàng và tờ lịch tháng 1
-doc_tiep: lich-sale-2027, cach-bot-mua-sam-linh-tinh
+doc_tiep: khuyen-mai-vib, lich-sale-2027, cach-bot-mua-sam-linh-tinh
 ---
 Khuyến mãi lớn nhất của HDBank trong tháng 1/2027 là hoàn 100% một giao dịch, tối đa 500.000₫, vào ngày 04 và 05/01. Các ngày khác thì có mã giảm khi mua online, đi xe, ăn uống, xem phim và đặt vé.
 

@@ -1,9 +1,11 @@
 ---
 tieu_de: Ổ cắm điện bị nóng, bạn nên rút ra liền hay kệ?
+tieu_de_tim: Ổ cắm điện bị nóng có nguy hiểm không, nên làm gì?
 mo_ta: Vì sao ổ cắm nhà bạn bị nóng, ổ 10A 250V chịu được bao nhiêu W, món nào không nên cắm chung, và khi nào phải thay ổ mới.
 loai: Dùng và giữ đồ
 ngay: 23/12/2026
 anh: assets/img/bia/o-cam-dien-bi-nong.png
+anh_mo_ta: Ổ cắm điện bị nóng, có ngọn lửa và phích cắm đã rút ra
 doc_tiep: tien-dien-phong-tro-tinh-sao, o-tro-can-mua-nhung-gi
 ---
 Bạn nên rút ra liền chứ đừng kệ, nhưng nếu ổ đang nóng nhiều thì hãy tắt cầu dao trước rồi mới rút phích cắm. Khi ổ nóng tới mức sờ vào phải rụt tay lại, hoặc có mùi khét, hoặc phần nhựa đã ngả vàng thì ngưng dùng ổ đó luôn.
@@ -22,9 +24,9 @@ Con số này là tổng của tất cả những gì đang cắm chung vào ổ
 
 {{hinh:o-cam-cong-lai}}
 
-Một chiếc ấm siêu tốc trên 1,8 lít [thường có công suất từ 1.500W tới 2.500W](https://meta.vn/hotro/cong-suat-cua-am-sieu-toc-19092), nên chỉ riêng cái ấm đã chiếm gần hết sức của ổ. Cắm thêm nồi lẩu vào đó nữa thì ổ sẽ bị quá tải.
+Một chiếc [ấm siêu tốc](blog/am-sieu-toc-hay-binh-thuy-dien) trên 1,8 lít [thường có công suất từ 1.500W tới 2.500W](https://meta.vn/hotro/cong-suat-cua-am-sieu-toc-19092), nên chỉ riêng cái ấm đã chiếm gần hết sức của ổ. Cắm thêm nồi lẩu vào đó nữa thì ổ sẽ bị quá tải.
 
-Còn sạc điện thoại, quạt và đèn bàn thì dùng rất ít điện, nên bạn có thể cắm chung mấy món này mà không phải lo.
+Còn [sạc điện thoại](blog/cu-sac-nhanh-bao-nhieu-w), quạt và đèn bàn thì dùng rất ít điện, nên bạn có thể cắm chung mấy món này mà không phải lo.
 
 ## Những món nào bạn không nên cắm vào ổ nối dài?
 

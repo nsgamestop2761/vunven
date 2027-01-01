@@ -1,8 +1,10 @@
 ---
 tieu_de: Cách chọn size bỉm theo cân nặng, và lúc nào bạn nên lên size?
+tieu_de_tim: Cách chọn size bỉm theo cân nặng, khi nào nên lên size?
 mo_ta: Bảng size bỉm theo cân nặng của Huggies và Merries, dấu hiệu cho biết bỉm bị chật, và cách bạn mua để khỏi dư bỉm cỡ nhỏ.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/cach-chon-size-bim-cho-be.png
+anh_mo_ta: Ba miếng bỉm cỡ S, M và L xếp từ nhỏ tới lớn
 doc_tiep: do-di-sinh-cho-me-va-be, giat-do-so-sinh-lan-dau
 ngay: 23/12/2026
 ---
@@ -47,7 +49,7 @@ Còn nếu bỉm bị tràn ở đùi mà bụng vẫn rộng, có khe hở, th�
 
 ## Bạn nên dùng tã dán hay tã quần?
 
-Bé sơ sinh nằm nhiều thì tã dán tiện hơn, vì mở ra xem được mà không phải lột hết đồ. Khi bé biết lật, biết bò, thường từ khoảng 6 tháng, thì tã quần đỡ phải vật lộn hơn. Nhiều nhà dùng tã quần ban ngày và tã dán ban đêm.
+[Bé sơ sinh nằm nhiều](blog/do-di-sinh-cho-me-va-be) thì tã dán tiện hơn, vì mở ra xem được mà không phải lột hết đồ. Khi bé biết lật, biết bò, thường từ khoảng 6 tháng, thì tã quần đỡ phải vật lộn hơn. Nhiều nhà dùng tã quần ban ngày và tã dán ban đêm.
 
 Dù dùng loại nào thì cũng nên [3 tới 4 tiếng thay một lần](https://hellobacsi.com/nuoi-day-con/be-0-1-tuoi/cham-soc-be/ta-em-be/), và thay ngay khi bé đi tiêu.
 

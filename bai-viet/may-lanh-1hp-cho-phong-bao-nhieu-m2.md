@@ -1,9 +1,11 @@
 ---
 tieu_de: Máy lạnh 1HP cho phòng bao nhiêu m2, khi nào bạn cần 1,5HP?
+tieu_de_tim: Máy lạnh 1HP cho phòng bao nhiêu m2? Khi nào cần 1,5HP?
 mo_ta: Máy lạnh 1HP hợp với phòng tới 15m², 1,5HP cho phòng 15 tới 20m². Cách tính nhanh cho phòng có gác, trần cao, hoặc phòng của bạn bị nắng chiều.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/may-lanh-1hp-cho-phong-bao-nhieu-m2.png
-doc_tiep: tien-dien-phong-tro-tinh-sao, o-cam-dien-bi-nong
+anh_mo_ta: Máy lạnh thổi xuống sàn phòng rộng 15 mét vuông
+doc_tiep: phong-tro-nong, quat-dieu-hoa-co-mat-khong, tien-dien-phong-tro-tinh-sao
 ngay: 23/12/2026
 ---
 Máy lạnh 1HP hợp với phòng từ 15m² trở xuống, trần cao không quá 3m. Phòng trên 15m² tới 20m² thì bạn chọn 1,5HP, còn trên 20m² tới 30m² thì chọn 2HP. Phòng có gác lửng hoặc bị nắng chiều chiếu thẳng vào thì mình nên tính lại, vì có khi phải lên một cỡ.

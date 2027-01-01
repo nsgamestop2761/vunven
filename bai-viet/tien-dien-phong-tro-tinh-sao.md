@@ -4,7 +4,8 @@ mo_ta: Chủ trọ được thu tối đa bao nhiêu, phòng hai người dùng 
 loai: Ở trọ
 ngay: 23/12/2026
 anh: assets/img/bia/tien-dien-phong-tro-tinh-sao.png
-doc_tiep: dat-coc-phong-tro, o-tro-can-mua-nhung-gi
+anh_mo_ta: Công tơ điện và bóng đèn đang sáng
+doc_tiep: dat-coc-phong-tro, tu-lanh-mini-co-ton-dien-khong, phong-tro-nong
 ---
 Nếu bạn không tự ký hợp đồng với điện lực thì tổng tiền điện mà chủ trọ thu của cả nhà không được cao hơn hoá đơn mà điện lực gửi cho họ. Đây là câu quan trọng nhất cần nhớ, và nó được ghi trong [Thông tư 60/2025](https://thuvienphapluat.vn/hoi-dap-phap-luat/quy-dinh-ve-thu-tien-dien-nha-tro-2026-nhu-the-nao-138089756.html).
 

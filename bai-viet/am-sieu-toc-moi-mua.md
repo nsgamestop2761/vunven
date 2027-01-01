@@ -1,10 +1,12 @@
 ---
 tieu_de: Ấm siêu tốc mới mua về, bạn nên làm gì trước khi uống?
+tieu_de_tim: Ấm siêu tốc mới mua về nên làm gì trước khi dùng?
 mo_ta: Ấm mới nên đun rồi đổ mấy lần, khử mùi nhựa bằng gì, và bạn tẩy cặn trắng dưới đáy ấm bằng giấm hay axit citric với lượng bao nhiêu.
 loai: Dùng cho đúng
 ngay: 23/12/2026
 anh: assets/img/bia/am-sieu-toc-moi-mua.png
-doc_tiep: inox-304-va-316, qua-tet-bieu-bo-me
+anh_mo_ta: Ấm siêu tốc màu trắng có vạch báo mực nước, đang bốc hơi
+doc_tiep: am-sieu-toc-hay-binh-thuy-dien, inox-304-va-316, binh-giu-nhiet-bi-hoi
 ---
 Bạn hãy tráng sơ ấm, đổ nước tới vạch MAX, đun sôi rồi đổ nước đó đi. Làm như vậy ba lần rồi hãy dùng ấm để pha trà. Nếu vẫn còn ngửi thấy mùi nhựa thì đun thêm một lần với giấm hoặc chanh.
 
@@ -21,7 +23,7 @@ Bạn hãy tráng sơ ấm, đổ nước tới vạch MAX, đun sôi rồi đ�
 
 Bạn đổ nửa ấm nước, thêm giấm trắng hoặc nước chanh cho tới vạch MAX, đun sôi rồi đổ đi. Sau đó đun thêm một ấm nước sạch nữa để hết mùi giấm. Ấm lớn thì làm vậy sẽ tốn gần cả chai giấm, nên bạn có thể thay bằng axit citric, với lượng mình ghi ở phần dưới.
 
-Mở nắp để ấm khô qua đêm thì mùi cũng bớt đi. Nếu đã làm hết mấy cách này trong chừng một tuần mà nước vẫn nồng mùi nhựa thì bạn nên trả lại shop. Shopee và TikTok Shop thường cho 15 ngày kể từ lúc giao xong để gửi yêu cầu trả hàng, nên hãy thử ấm ngay hôm nhận chứ đừng cất vào tủ.
+Mở nắp để ấm khô qua đêm thì mùi cũng bớt đi. Nếu đã làm hết mấy cách này trong chừng một tuần mà nước vẫn nồng mùi nhựa thì bạn nên trả lại shop. Shopee và TikTok Shop thường cho 15 ngày kể từ lúc giao xong để gửi [yêu cầu trả hàng](blog/cach-tra-hang-hoan-tien-shopee), nên hãy thử ấm ngay hôm nhận chứ đừng cất vào tủ.
 
 ## Cặn trắng dưới đáy ấm là gì?
 

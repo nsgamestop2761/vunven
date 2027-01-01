@@ -1,12 +1,14 @@
 ---
-tieu_de: Tủ lạnh mini có hao điện không, và bạn nên mua 50 hay 90 lít?
+tieu_de: Tủ lạnh mini có tốn điện không, và bạn nên mua 50 hay 90 lít?
+tieu_de_tim: Tủ lạnh mini có tốn điện không, nên mua 50 hay 90 lít?
 mo_ta: Tủ lạnh mini 50 lít và 90 lít tốn khoảng bao nhiêu số điện một tháng, hợp với mấy người, và cách bạn dùng để tủ đỡ hao điện trong phòng trọ.
 loai: Ở trọ
 anh: assets/img/bia/tu-lanh-mini-co-ton-dien-khong.png
-doc_tiep: tien-dien-phong-tro-tinh-sao, o-tro-can-mua-nhung-gi
+anh_mo_ta: Tủ lạnh mini nối với công tơ điện
+doc_tiep: tien-dien-phong-tro-tinh-sao, cach-khu-mui-tu-lanh, o-tro-can-mua-nhung-gi
 ngay: 23/12/2026
 ---
-Tủ lạnh mini không hao điện nhiều. Loại 50 lít tốn khoảng 15 số điện một tháng, loại 90 lít khoảng 19 số, tính ra chừng 60.000₫ tới 75.000₫ nếu chủ trọ lấy 4.000₫ một số. Hai cỡ chỉ chênh nhau vài số điện, nên bạn chọn theo lượng đồ ăn mình hay trữ thì hợp lý hơn là chọn theo tiền điện.
+Tủ lạnh mini không hao điện nhiều. Loại 50 lít tốn khoảng [15 số điện một tháng](blog/tien-dien-phong-tro-tinh-sao), loại 90 lít khoảng 19 số, tính ra chừng 60.000₫ tới 75.000₫ nếu chủ trọ lấy 4.000₫ một số. Hai cỡ chỉ chênh nhau vài số điện, nên bạn chọn theo lượng đồ ăn mình hay trữ thì hợp lý hơn là chọn theo tiền điện.
 
 {{hinh:tu-lanh-50-90}}
 
@@ -39,7 +41,7 @@ Với đa số người ở trọ có nấu ăn, mình nghiêng về loại 90 l
 1. Chừa khoảng 10cm phía sau và hai bên, vì tủ cần chỗ để thoát hơi nóng.
 2. Tránh nắng chiếu, tránh đặt sát bếp.
 3. Kê cho bằng, cửa tủ đóng lại phải kín. Bạn thử kẹp một tờ giấy vào mép cửa, rút ra thấy nặng tay là ron còn tốt.
-4. Cắm riêng một ổ, đừng cắm chung ổ với ấm siêu tốc hay bếp điện.
+4. Cắm riêng một ổ, đừng [cắm chung ổ](blog/o-cam-dien-bi-nong) với ấm siêu tốc hay bếp điện.
 5. Mới chở về thì để đứng yên vài tiếng rồi hãy cắm điện, nhất là khi trên xe tủ đã bị đặt nằm.
 
 ## Dùng hằng ngày thì bạn nhớ mấy điều gì?

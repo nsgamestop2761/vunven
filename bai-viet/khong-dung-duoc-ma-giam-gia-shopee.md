@@ -1,9 +1,11 @@
 ---
 tieu_de: Vì sao bạn không dùng được mã giảm giá Shopee, và sửa ra sao?
+tieu_de_tim: Không dùng được mã giảm giá Shopee: lý do và cách sửa
 mo_ta: Các lý do mã giảm giá Shopee không áp được, ý nghĩa mấy mã lỗi hay gặp, một đơn dùng được mấy voucher và khi nào nên tách đơn.
 loai: Mua online an toàn
 anh: assets/img/bia/khong-dung-duoc-ma-giam-gia-shopee.png
-doc_tiep: lich-sale-2027, cach-bot-mua-sam-linh-tinh, shopee-giao-hang-cham
+anh_mo_ta: Phiếu giảm giá màu đỏ bị đánh dấu X
+doc_tiep: lich-sale-2027, hoan-tien-mua-sam-la-gi, combo-co-re-hon-khong
 ngay: 23/12/2026
 ---
 Mã không áp được thường là do đơn chưa đủ số tiền tối thiểu, món hàng không nằm trong nhóm được giảm, chọn sai cách thanh toán, hoặc mã đã hết lượt. Bạn mở mã ra đọc phần điều kiện, so từng dòng với giỏ hàng, là tìm ra lý do trong một phút.
@@ -49,7 +51,7 @@ Ví dụ giỏ hàng 220.000₫, mã giảm 10% bớt được 22.000₫, còn m
 - Giỏ hàng lớn mà mã có mức giảm tối đa thấp thì tách làm hai, nếu còn đủ mã ship cho cả hai đơn.
 - Mua thêm đồ chỉ để đủ mức thì tính lại. Đang ở 180.000₫, thêm món 40.000₫ để được giảm 30.000₫ thì vẫn phải trả nhiều hơn lúc đầu 10.000₫, và chỉ đáng khi món đó có dùng.
 
-Khi trả hàng thì mã cũng bị ảnh hưởng. Trả một món làm đơn tụt xuống dưới mức tối thiểu thì số tiền nhận lại có thể ít hơn giá món đó, bạn xem kỹ con số trước khi bấm gửi.
+Khi [trả hàng](blog/cach-tra-hang-hoan-tien-shopee) thì mã cũng bị ảnh hưởng. Trả một món làm đơn tụt xuống dưới mức tối thiểu thì số tiền nhận lại có thể ít hơn giá món đó, bạn xem kỹ con số trước khi bấm gửi.
 
 ## Bạn lưu mã trước ngày sale ra sao?
 

@@ -1,9 +1,11 @@
 ---
 tieu_de: Bị lừa chuyển khoản, bạn phải làm gì ngay bây giờ?
+tieu_de_tim: Bị lừa chuyển khoản phải làm sao? Việc cần làm ngay
 mo_ta: Lỡ chuyển tiền cho kẻ lừa đảo thì bạn gọi ngân hàng trước, giữ bằng chứng, rồi báo công an phường, xã. Các bước theo thứ tự, và cách tránh bị lừa lần hai.
 loai: Mua online an toàn
 anh: assets/img/bia/bi-lua-chuyen-khoan-phai-lam-sao.png
-doc_tiep: cach-nhan-biet-shop-lua-dao, gia-shipper-goi-dien
+anh_mo_ta: Điện thoại hiện nút khoá tài khoản, ổ khoá và mấy đồng tiền đang bay đi
+doc_tiep: cach-nhan-biet-shop-lua-dao, gia-shipper-goi-dien, mua-do-cu-online-can-kiem-tra-gi
 ngay: 23/12/2026
 ---
 Bạn gọi ngay cho ngân hàng của mình theo số in ở mặt sau thẻ hoặc trong app, báo là vừa bị lừa và nhờ họ liên hệ với ngân hàng của người nhận. Sau đó chụp lại toàn bộ tin nhắn, biên lai, rồi tới công an phường hoặc xã gần nhất để trình báo. Làm càng sớm thì càng có cơ hội giữ được tiền, nhưng không ai chắc được là sẽ lấy lại.
@@ -41,7 +43,7 @@ Lúc trình báo, bạn hỏi xin giấy xác nhận đã tiếp nhận tin báo
 
 Vẫn nên. Mức để xử lý hình sự tội lừa đảo thường tính từ 2 triệu đồng, [theo Luật Minh Khuê](https://luatminhkhue.vn/bi-lua-dao-qua-mang-can-lam-gi.aspx), nhưng dưới mức đó vẫn có trường hợp bị xử lý, ví dụ người này từng bị phạt vì chiếm đoạt tài sản. Ngoài ra, một số tài khoản có thể đã lừa hàng chục người, mỗi người một ít. Tin báo của bạn giúp công an ghép các vụ lại, và ngân hàng cũng có cơ sở để cảnh báo người chuyển sau.
 
-Mua hàng trên sàn thì khác. Nếu trả tiền qua sàn, bạn vào đơn bấm trả hàng, hoàn tiền trước đã. Đừng bấm “Đã nhận được hàng” khi chưa xem kỹ, vì bấm rồi thì sàn có thể chuyển tiền cho người bán.
+Mua hàng trên sàn thì khác. Nếu trả tiền qua sàn, bạn vào đơn [bấm trả hàng, hoàn tiền](blog/cach-tra-hang-hoan-tien-shopee) trước đã. Đừng bấm “Đã nhận được hàng” khi chưa xem kỹ, vì bấm rồi thì sàn có thể chuyển tiền cho người bán.
 
 ## Có lấy lại được tiền không?
 

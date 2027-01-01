@@ -1,8 +1,10 @@
 ---
 tieu_de: Thớt gỗ bị mốc thì bạn có nên dùng tiếp không?
+tieu_de_tim: Thớt gỗ bị mốc có dùng tiếp được không, xử lý sao?
 mo_ta: Thớt gỗ bị mốc ngoài mặt thì xử lý ra sao, mốc tới mức nào thì nên bỏ, và cách rửa, phơi để thớt nhà bạn không mốc lại trong mùa nồm.
 loai: Dùng và giữ đồ
 anh: assets/img/bia/thot-go-bi-moc.png
+anh_mo_ta: Thớt gỗ có nhiều đốm mốc xanh và chai nước rửa
 doc_tiep: nom-am-nen-lam-gi, chao-chong-dinh-khi-nao-nen-bo
 ngay: 23/12/2026
 ---
@@ -44,7 +46,7 @@ Sau khi cắt thịt cá sống, thớt nên được khử khuẩn thêm. Cũng
 
 ## Trời nồm thì bạn làm gì cho thớt khỏi mốc?
 
-Mùa nồm thì phơi cả ngày thớt vẫn ẩm. Bạn lau thật khô rồi để trước quạt vài tiếng, hoặc treo gần chỗ có máy hút ẩm. Có hai tấm thớt thì dùng xen kẽ, tấm này nghỉ cho khô hẳn rồi mới dùng lại.
+[Mùa nồm](blog/nom-am-nen-lam-gi) thì phơi cả ngày thớt vẫn ẩm. Bạn lau thật khô rồi để trước quạt vài tiếng, hoặc treo gần chỗ có máy hút ẩm. Có hai tấm thớt thì dùng xen kẽ, tấm này nghỉ cho khô hẳn rồi mới dùng lại.
 
 Đừng cất thớt còn ẩm vào tủ kín. Phơi nắng nhẹ thì tốt, nhưng nắng gắt cả ngày sẽ làm gỗ nứt.
 

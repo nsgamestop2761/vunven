@@ -1,9 +1,11 @@
 ---
 tieu_de: Trả hàng Shopee thế nào, và bao lâu thì bạn nhận được tiền?
+tieu_de_tim: Cách trả hàng Shopee, bao lâu thì nhận được tiền?
 mo_ta: Bạn có 15 ngày để trả hàng Shopee kể từ lúc giao thành công. Các bước bấm trong app, tiền về đâu, mất mấy ngày, và đổi ý thì có trả được không.
 loai: Mua online an toàn
 anh: assets/img/bia/cach-tra-hang-hoan-tien-shopee.png
-doc_tiep: tra-hang-lazada, quay-video-mo-hang
+anh_mo_ta: Thùng hàng có mũi tên quay về mấy đồng tiền
+doc_tiep: tra-hang-lazada, quay-video-mo-hang, shopee-giao-hang-cham
 ngay: 23/12/2026
 ---
 Bạn vào đơn hàng, bấm Trả hàng/Hoàn tiền trong vòng 15 ngày kể từ lúc đơn báo giao thành công. Shopee nhận lại hàng và chấp nhận hoàn tiền rồi thì tiền về ShopeePay trong khoảng 24 giờ, về tài khoản ngân hàng thì khoảng 2 ngày làm việc, còn về thẻ tín dụng có thể mất tới 14 ngày làm việc.

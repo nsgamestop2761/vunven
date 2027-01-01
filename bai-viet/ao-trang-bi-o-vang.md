@@ -1,9 +1,11 @@
 ---
 tieu_de: Áo trắng bị ố vàng ở nách thì bạn tẩy thế nào cho sạch?
+tieu_de_tim: Cách tẩy áo trắng bị ố vàng ở nách
 mo_ta: Áo trắng ố vàng ở nách và cổ là do mồ hôi gặp lăn khử mùi. Cách ngâm bột tẩy oxy, lỗi làm vết ố bám chặt hơn và cách ngừa.
 loai: Dùng và giữ đồ
 anh: assets/img/bia/ao-trang-bi-o-vang.png
-doc_tiep: cach-giat-co-trang-diem, cach-ve-sinh-may-giat
+anh_mo_ta: Áo thun trắng treo trên móc, hai bên nách có vết ố vàng
+doc_tiep: giat-giay-trang-bi-o-vang, cach-ve-sinh-may-giat
 ngay: 23/12/2026
 ---
 Áo trắng bị ố vàng ở nách thì bạn ngâm nước ấm với bột tẩy oxy từ 30 phút tới qua đêm, rồi giặt như bình thường. Trước khi vết ố ra hết thì mình đừng sấy, vì hơi nóng làm vết bám chặt hơn. Cũng đừng dùng nước tẩy có clo, vì loại này có thể làm chỗ ố vàng thêm.
@@ -45,7 +47,7 @@ Mấy món trong bếp yếu hơn bột tẩy oxy, nên với vết đã để v
 
 - Sấy hoặc ủi khi chỗ ố chưa hết.
 - Để áo ướt mồ hôi trong giỏ mấy ngày rồi mới giặt.
-- Đổ thật nhiều bột giặt. Bột dư bám lại trên vải, áo cứng và lâu ngày lại ngả màu.
+- [Đổ thật nhiều bột giặt](blog/cach-ve-sinh-may-giat). Bột dư bám lại trên vải, áo cứng và lâu ngày lại ngả màu.
 - Dùng nhiều nước xả vải cho áo thể thao, làm vải khó thấm và giữ mùi.
 - Chà mạnh bằng bàn chải cứng, vết chưa ra mà vải đã xù.
 

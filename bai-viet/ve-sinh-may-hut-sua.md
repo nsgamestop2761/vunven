@@ -1,10 +1,11 @@
 ---
 tieu_de: Vệ sinh máy hút sữa thế nào, và bạn phải tiệt trùng mấy lần một ngày?
-tieu_de_tim: Vệ sinh máy hút sữa thế nào, tiệt trùng mấy lần một ngày?
+tieu_de_tim: Cách vệ sinh máy hút sữa, tiệt trùng mấy lần một ngày?
 mo_ta: Cách rửa máy hút sữa sau mỗi lần hút, lúc nào cần tiệt trùng, dây hút bị đọng nước hay mốc thì làm sao, và cách bạn xoay xở khi ở công ty.
 loai: Dùng cho đúng
 anh: assets/img/bia/ve-sinh-may-hut-sua.png
-doc_tiep: sua-me-de-duoc-bao-lau, do-size-pheu-hut-sua
+anh_mo_ta: Phễu, bình và cọ rửa trong chậu nước xà phòng
+doc_tiep: sua-me-de-duoc-bao-lau, do-size-pheu-hut-sua, may-hut-sua-don-hay-doi
 ngay: 23/12/2026
 ---
 Sau mỗi lần hút, bạn tháo rời mọi món có chạm vào sữa, xả nước, rửa bằng nước ấm với nước rửa chén rồi để khô tự nhiên. Tiệt trùng thì một lần mỗi ngày là đủ, và chủ yếu cần cho bé dưới 2 tháng tuổi, bé sinh non hoặc bé có sức đề kháng yếu. Riêng dây hút và thân máy thì không đem ngâm nước.
@@ -15,8 +16,8 @@ Sau mỗi lần hút, bạn tháo rời mọi món có chạm vào sữa, xả n
 
 Mình tóm lại từ [hướng dẫn của CDC](https://www.cdc.gov/hygiene/childcare/breast-pump.html), cơ quan y tế công cộng của Mỹ:
 
-1. Cất sữa trước. Bạn đậy nắp, ghi ngày giờ rồi cho vào tủ lạnh.
-2. Tháo rời phễu, van, màng, đầu nối và bình. Mấy cái van nhỏ là chỗ sữa hay đọng lại nhất.
+1. Cất sữa trước. Bạn đậy nắp, ghi ngày giờ rồi [cho vào tủ lạnh](blog/sua-me-de-duoc-bao-lau).
+2. [Tháo rời phễu](blog/do-size-pheu-hut-sua), van, màng, đầu nối và bình. Mấy cái van nhỏ là chỗ sữa hay đọng lại nhất.
 3. Xả các món đó dưới vòi nước cho trôi hết sữa thừa.
 4. Rửa bằng nước ấm và nước rửa chén trong một cái thau chỉ dành cho đồ của bé.
 5. Tráng lại cho sạch xà phòng.

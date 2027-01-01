@@ -3,7 +3,8 @@ tieu_de: Thảm yoga nên mua loại nào: TPE, PVC hay cao su?
 mo_ta: So sánh thảm yoga TPE, PVC và cao su về độ bám, cân nặng, độ bền và giá, dày 4mm hay 8mm thì hợp, và cách bạn giữ thảm lâu hư.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/tham-yoga-nen-mua-loai-nao.png
-doc_tiep: binh-giu-nhiet-bi-hoi, cach-bot-mua-sam-linh-tinh
+anh_mo_ta: Thảm yoga màu xanh đang trải, gạch tập và bình nước
+doc_tiep: nguoi-moi-tap-nen-mua-ta-bao-nhieu-kg, binh-giu-nhiet-bi-hoi
 ngay: 23/12/2026
 ---
 Mới tập, mỗi tuần vài buổi ở nhà thì bạn chọn thảm TPE dày khoảng 6mm, vì nhẹ, êm và không quá đắt. Tập thử cho biết thì PVC là loại rẻ nhất. Còn ai tập động tác khó, hay chống tay và tập đều mỗi ngày thì thảm cao su bám tốt hơn, đổi lại là nặng và mắc hơn.
@@ -53,7 +54,7 @@ Thảm TPE giá mềm thì có {{mua:tham-yoga|thảm yoga TPE TOPBODY}}, giá t
 
 ## Hỏi nhanh đáp gọn
 
-**Thảm yoga dùng để tập tạ được không?** Tập tạ nhẹ, tập bụng thì được. Đừng thả tạ lên thảm yoga, vì thảm mỏng không đỡ được sàn nhà. Muốn để tạ thì bạn mua thảm cao su lót sàn riêng.
+**Thảm yoga dùng để tập tạ được không?** [Tập tạ nhẹ](blog/nguoi-moi-tap-nen-mua-ta-bao-nhieu-kg), tập bụng thì được. Đừng thả tạ lên thảm yoga, vì thảm mỏng không đỡ được sàn nhà. Muốn để tạ thì bạn mua thảm cao su lót sàn riêng.
 
 **Thảm mới có mùi thì làm sao?** Bạn trải ra chỗ thoáng, có gió, tránh nắng khoảng vài ngày. Hơn một tuần mà mùi vẫn gắt, ngửi thấy nhức đầu thì mình nên trả lại.
 

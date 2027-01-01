@@ -1,9 +1,11 @@
 ---
 tieu_de: Máy giặt bao nhiêu kg là vừa, và bao nhiêu kg thì giặt được chăn?
+tieu_de_tim: Máy giặt bao nhiêu kg là vừa? Mấy kg giặt được chăn?
 mo_ta: Nhà mấy người thì mua máy giặt bao nhiêu kg, số kg trên máy nghĩa là gì, và bạn cần máy cỡ nào để giặt được chăn mỏng hay chăn dày.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/may-giat-bao-nhieu-kg-la-vua.png
-doc_tiep: may-lanh-1hp-cho-phong-bao-nhieu-m2, giat-do-so-sinh-lan-dau
+anh_mo_ta: Máy giặt cửa trước và giỏ quần áo đầy
+doc_tiep: cach-ve-sinh-may-giat, ao-trang-bi-o-vang, giat-do-so-sinh-lan-dau
 ngay: 23/12/2026
 ---
 Nhà 1 tới 3 người thì máy 7 tới 8kg là vừa, nhà 3 tới 6 người thì chọn 8 tới 9kg, đông hơn nữa thì từ 9kg trở lên. Còn nếu bạn muốn tự giặt chăn dày ở nhà thì nên lấy máy từ 10kg. Số kg này là đồ khô, và mình chỉ nên cho vào khoảng 70 tới 80% thôi.
@@ -26,7 +28,7 @@ Nhà bạn có em bé, có người làm việc ngoài trời hoặc hay thay đ
 
 Đó là lượng quần áo khô nhiều nhất cho một mẻ, ở chế độ giặt thường. [Panasonic](https://www.panasonic.com/vn/consumer/home-appliances/washing-machine-learn/how-to-choose/select-your-washing-machine-by-load-capacity.html) ước tính mỗi người thay ra khoảng 1,5kg đồ một ngày, và khuyên chỉ nên giặt khoảng 70% sức chứa. Máy 10kg thì mình nên bỏ chừng 7kg.
 
-Nhồi đầy lồng thì quần áo không đảo được, xà phòng không trôi hết và lồng dễ bị lệch, kêu rầm rầm lúc vắt. Bạn không cần cân, chỉ cần nhìn: đồ khô bỏ vào mà vẫn đặt lọt một bàn tay dựng đứng ở phía trên là vừa.
+Nhồi đầy lồng thì quần áo không đảo được, [xà phòng không trôi hết](blog/cach-ve-sinh-may-giat) và lồng dễ bị lệch, kêu rầm rầm lúc vắt. Bạn không cần cân, chỉ cần nhìn: đồ khô bỏ vào mà vẫn đặt lọt một bàn tay dựng đứng ở phía trên là vừa.
 
 Chế độ giặt nhanh thì còn chứa ít hơn nữa. Máy 9kg mà giặt nhanh 15 phút thì thường chỉ giặt được 1 tới 2kg, bạn xem bảng trong sách hướng dẫn cho đúng máy của mình.
 

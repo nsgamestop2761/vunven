@@ -1,9 +1,11 @@
 ---
 tieu_de: Cách giặt cọ trang điểm tại nhà: bạn dùng gì để không hư lông cọ?
+tieu_de_tim: Cách giặt cọ trang điểm tại nhà không hư lông cọ
 mo_ta: Giặt cọ trang điểm bằng dầu gội được không, bao lâu giặt một lần, phơi thế nào cho khỏi rụng lông, và khi nào thì bạn nên thay cọ mới.
 loai: Chăm da
 ngay: 23/12/2026
 anh: assets/img/bia/cach-giat-co-trang-diem.png
+anh_mo_ta: Ba cây cọ trang điểm ngâm trong tô nước xà phòng
 doc_tiep: han-su-dung-my-pham, thu-tu-skincare-sang-toi
 ---
 Bạn giặt cọ bằng dầu gội dịu nhẹ pha với nước ấm, chỉ làm ướt phần lông cọ, xả tới khi nước trong rồi đặt cọ nằm ngang cho khô. Giặt vào buổi tối thì cọ nhỏ thường khô vào sáng hôm sau, còn cọ to và dày lông có thể lâu hơn.
@@ -43,7 +45,7 @@ Hai nơi mình đọc khuyên khác nhau. Viện Da liễu Mỹ nói nên giặt
 
 Nếu ngày nào cũng trang điểm hoặc da đang nổi mụn thì bạn nên theo mốc 7 tới 10 ngày. Còn một tuần chỉ trang điểm một hai lần thì theo bảng trên là vừa sức.
 
-Cọ bẩn giữ lại dầu, phấn cũ và vi khuẩn. Cleveland Clinic cho biết nó có thể làm da nổi mụn, kích ứng, và cọ mắt thì có thể gây đau mắt đỏ.
+Cọ bẩn giữ lại dầu, phấn cũ và vi khuẩn. Cleveland Clinic cho biết nó có thể làm da nổi mụn, [kích ứng](blog/da-bi-rat-khi-skincare), và cọ mắt thì có thể gây đau mắt đỏ.
 
 ## Mút trang điểm thì bạn giặt thế nào?
 

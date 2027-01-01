@@ -1,9 +1,11 @@
 ---
 tieu_de: Nồi chiên không dầu bao nhiêu lít thì vừa cho nhà bạn?
+tieu_de_tim: Nồi chiên không dầu bao nhiêu lít là đủ cho gia đình?
 mo_ta: Nhà 2 người, 4 người hay 6 người nên chọn nồi chiên không dầu mấy lít, muốn nướng gà nguyên con cần cỡ nào, và bạn cần đo gì trước khi mua.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/noi-chien-khong-dau-bao-nhieu-lit.png
-doc_tiep: noi-com-dien-bao-nhieu-lit, o-cam-dien-bi-nong
+anh_mo_ta: Ba nồi chiên không dầu cỡ nhỏ, vừa và lớn
+doc_tiep: noi-com-dien-bao-nhieu-lit, hop-nhua-quay-lo-vi-song-duoc-khong, o-cam-dien-bi-nong
 ngay: 23/12/2026
 ---
 Nhà 2 tới 3 người thì nồi 4 lít là vừa, còn nhà 4 tới 6 người thì bạn nên chọn cỡ 7 tới 8 lít. Nếu hay nướng gà nguyên con thì mình lấy từ 5 lít trở lên, và nhớ đo lòng rổ vì hai nồi cùng số lít chưa chắc chứa được con gà như nhau.

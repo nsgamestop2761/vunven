@@ -4,7 +4,8 @@ tieu_de_tim: Lì xì Tết 2027 bao nhiêu là vừa?
 mo_ta: Cách chia tiền lì xì Tết 2027 cho ông bà, ba mẹ, cháu ruột và con bạn bè theo số tiền mình có, kèm ví dụ với 2 triệu.
 loai: Mua khôn
 anh: assets/img/bia/li-xi-tet-bao-nhieu.png
-doc_tiep: qua-tet-bieu-bo-me, cach-bot-mua-sam-linh-tinh
+anh_mo_ta: Ba bao lì xì đỏ, cành mai và mấy đồng tiền vàng
+doc_tiep: qua-tet-bieu-bo-me, cach-bot-mua-sam-linh-tinh, banh-chung-de-duoc-bao-lau
 ngay: 23/12/2026
 ---
 Không có mức lì xì nào là đúng cho mọi nhà. Cách dễ nhất là bạn chốt trước tổng số tiền mình chịu được, rồi chia cho số người theo ba nhóm: ông bà ba mẹ, cháu ruột, và con của bạn bè hay hàng xóm. Mùng 1 Tết Đinh Mùi rơi vào ngày 6/2/2027, nên từ giờ tới đó mình vẫn còn thời gian để tính.

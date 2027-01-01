@@ -1,12 +1,14 @@
 ---
 tieu_de: Đi Phú Quốc cần mang gì? Danh sách đồ cho bạn đi 3 tới 4 ngày
+tieu_de_tim: Đi Phú Quốc cần mang gì? Danh sách cho 3 tới 4 ngày
 mo_ta: Đồ cần mang khi đi Phú Quốc mùa khô và mùa mưa, giấy tờ, thuốc say sóng, đồ lặn biển, và bãi nào êm vào tháng nào.
 loai: Du lịch
 anh: assets/img/bia/di-phu-quoc-can-mang-gi.png
-doc_tiep: cach-xep-vali-gon, vali-xach-tay-bao-nhieu-inch, di-da-lat-can-mang-gi
+anh_mo_ta: Vali đỏ, kem chống nắng trên bãi biển có cây dừa
+doc_tiep: cach-xep-vali-gon, di-da-lat-can-mang-gi, kinh-phan-cuc-la-gi
 ngay: 23/12/2026
 ---
-Bạn mang căn cước, hai bộ đồ bơi, đồ mỏng mau khô, kem chống nắng, thuốc say sóng và một áo khoác mỏng cho buổi tối. Đi từ tháng 11 tới tháng 4 thì trời ít mưa, còn từ tháng 5 tới tháng 10 thì thêm áo mưa mỏng và túi chống nước. Đồ quên thì trên đảo đều mua được, chỉ là thường đắt hơn trong đất liền.
+Bạn mang căn cước, hai bộ đồ bơi, đồ mỏng mau khô, [kem chống nắng](blog/boi-kem-chong-nang-bao-nhieu-la-du), thuốc say sóng và một áo khoác mỏng cho buổi tối. Đi từ tháng 11 tới tháng 4 thì trời ít mưa, còn từ tháng 5 tới tháng 10 thì thêm áo mưa mỏng và túi chống nước. Đồ quên thì trên đảo đều mua được, chỉ là thường đắt hơn trong đất liền.
 
 {{hinh:phu-quoc-hai-mua}}
 
@@ -29,7 +31,7 @@ Lịch này chỉ để chọn chỗ ở. Tới nơi thì bạn hỏi khách s�
 
 **Giấy tờ**
 
-- Căn cước hoặc hộ chiếu. Bé dưới 14 tuổi thì mang giấy khai sinh.
+- Căn cước hoặc hộ chiếu. Bé dưới 14 tuổi thì mang [giấy khai sinh](blog/tre-em-di-may-bay-can-giay-to-gi).
 - Vé và mã đặt phòng, chụp màn hình sẵn phòng khi mất mạng.
 - Bằng lái, nếu định thuê xe máy.
 - Một ít tiền mặt cho chợ đêm và quán nhỏ.
@@ -44,7 +46,7 @@ Lịch này chỉ để chọn chỗ ở. Tới nơi thì bạn hỏi khách s�
 **Cho ngày đi biển**
 
 - Kem chống nắng ghi kháng nước, thoa lại sau khi bơi.
-- Kính râm, nón có dây.
+- [Kính râm](blog/kinh-phan-cuc-la-gi), nón có dây.
 - Túi chống nước cho điện thoại. Bạn thử trước ở nhà bằng cách bỏ giấy vào rồi nhúng nước.
 - Kính lặn riêng nếu ngại dùng chung.
 

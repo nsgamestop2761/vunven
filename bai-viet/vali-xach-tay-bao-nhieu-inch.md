@@ -3,8 +3,10 @@ tieu_de: Vali xách tay bao nhiêu inch thì được mang lên máy bay?
 mo_ta: Vali 20 inch có xách tay được không, 24 inch thì sao, và vé 7kg còn lại bao nhiêu ký cho đồ của bạn. Bài có bảng cân nặng của 4 hãng bay trong nước.
 loai: Chọn cỡ, chọn loại
 ngay: 23/12/2026
+cap_nhat: 02/01/2027
 anh: assets/img/bia/vali-xach-tay-bao-nhieu-inch.png
-doc_tiep: huong-dan-dat-trip-com, qua-tet-bieu-bo-me
+anh_mo_ta: Vali xách tay cao 20 inch có vạch đo, bên cạnh là máy bay
+doc_tiep: vali-khoa-sap-hay-khoa-keo, chat-long-mang-len-may-bay, mang-do-an-len-may-bay, huong-dan-dat-trip-com
 ---
 Bình thường thì các hãng hàng không sẽ cho xách tay vali từ 20 inch trở xuống, còn nếu vali của bạn 24 inch thì phải ký gửi. Tuy nhiên, số inch chỉ để tham khảo thôi, vì ra tới sân bay thì nhân viên sẽ đo vali bằng cm và cân bằng kg.
 
@@ -12,7 +14,7 @@ Các hãng bay trong nước đang dùng chung một cỡ là **56 × 36 × 23cm
 
 {{hinh:vali-do-ca-banh}} Số đo trong hình được lấy từ [trang thông số vali Xiaomi 20 inch](https://www.mi.com/vn/product/xiaomi-luggage-classic-pro/specs/).
 
-Chiếc vali trong hình có phần thân cao 51,5cm, cộng thêm bánh xe thì đúng 56cm. Bề ngang của nó là 37cm, tức là lố 1cm so với mức cho phép. Có bị giữ lại vì 1cm đó hay không thì còn tuỳ người đứng ở cửa hôm ấy, nên nếu đang chọn mua vali mới thì bạn lấy chiếc nhỏ hơn một chút cho khỏi hồi hộp.
+Chiếc vali trong hình có phần thân cao 51,5cm, cộng thêm bánh xe thì đúng 56cm. Bề ngang của nó là 37cm, tức là lố 1cm so với mức cho phép. Có bị giữ lại vì 1cm đó hay không thì còn tuỳ người đứng ở cửa hôm ấy, nên nếu đang [chọn mua vali mới](blog/vali-khoa-sap-hay-khoa-keo) thì bạn lấy chiếc nhỏ hơn một chút cho khỏi hồi hộp.
 
 ## Bạn có mang vali 24 inch lên máy bay được không?
 
@@ -58,7 +60,7 @@ Vietjet cũng cân lại hành lý ở cửa, và giá ở đó cao hơn giá �
 
 Sạc dự phòng phải để trong hành lý xách tay, mỗi người được mang tối đa hai cục và khi đang ở trên máy bay thì không được sạc cho nó, cũng không được dùng nó để sạc điện thoại. Đây là [quy định của Cục Hàng không](https://caa.gov.vn/hoat-dong-nganh/tu-ngay-01-7-2026-sac-du-phong-phai-duoc-van-chuyen-trong-hanh-ly-xach-tay-20260624135011119.htm) áp dụng từ ngày 01/07/2026. Trong lúc bay, bạn còn cần lấy cục sạc ra khỏi túi và để ở chỗ dễ nhìn thấy.
 
-Cục sạc 20.000mAh loại thường có khoảng 74Wh, vẫn nằm dưới mức 100Wh được phép mang. Còn loại 30.000mAh thì khoảng 111Wh, nên bạn phải được hãng bay đồng ý trước chuyến đi. Loại trên 160Wh thì không được mang.
+Cục sạc 20.000mAh loại thường có khoảng 74Wh, vẫn nằm dưới mức 100Wh được phép mang. Còn loại 30.000mAh thì khoảng 111Wh, và từ ngày 01/01/2027 nhiều hãng không nhận loại trên 100Wh nữa, nên bạn để ở nhà cho chắc. Mình ghi rõ từng hãng ở bài [sạc dự phòng đi máy bay](blog/sac-du-phong-di-may-bay).
 
 ## Hỏi nhanh đáp gọn
 

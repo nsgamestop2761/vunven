@@ -1,12 +1,14 @@
 ---
 tieu_de: Đi thăm bà đẻ nên mua gì? Quà bạn mang mà mẹ dùng được thật
+tieu_de_tim: Đi thăm bà đẻ nên mua gì cho thiết thực?
 mo_ta: Gợi ý quà đi thăm bà đẻ theo số tiền, món dễ bị trùng, nên tới lúc nào, và những điều bạn cần tránh khi tới gần em bé mới sinh.
 loai: Chọn đồ
 anh: assets/img/bia/di-tham-ba-de-nen-mua-gi.png
-doc_tiep: do-di-sinh-cho-me-va-be, sua-me-de-duoc-bao-lau
+anh_mo_ta: Giỏ trái cây và hộp quà nhỏ đi thăm bà đẻ
+doc_tiep: do-di-sinh-cho-me-va-be, khan-xo-4-lop-hay-6-lop, cach-chon-size-bim-cho-be
 ngay: 23/12/2026
 ---
-Món được dùng nhiều nhất thường là đồ ăn nấu sẵn cho mẹ, tã đúng cỡ của bé, hoặc phong bì. Quần áo sơ sinh thì gần như ai cũng tặng, nên bé mặc không kịp. Trước khi mua, bạn nhắn hỏi một câu: “Nhà đang thiếu gì để mình mua luôn?”, vì ba mẹ mới sinh thường rất mừng khi được hỏi như vậy.
+Món được dùng nhiều nhất thường là đồ ăn nấu sẵn cho mẹ, [tã đúng cỡ](blog/cach-chon-size-bim-cho-be) của bé, hoặc phong bì. Quần áo sơ sinh thì gần như ai cũng tặng, nên bé mặc không kịp. Trước khi mua, bạn nhắn hỏi một câu: “Nhà đang thiếu gì để mình mua luôn?”, vì ba mẹ mới sinh thường rất mừng khi được hỏi như vậy.
 
 {{hinh:tham-ba-de-qua}}
 

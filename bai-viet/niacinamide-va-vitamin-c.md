@@ -1,12 +1,14 @@
 ---
 tieu_de: Niacinamide và vitamin C dùng cùng lúc được không, cái nào trước?
+tieu_de_tim: Niacinamide và vitamin C dùng chung được không?
 mo_ta: Niacinamide và vitamin C dùng chung được, vậy bạn thoa cái nào trước, da nào hợp cái nào, và nếu chỉ mua một chai thì nên bắt đầu từ đâu.
 loai: Chăm da
 anh: assets/img/bia/niacinamide-va-vitamin-c.png
+anh_mo_ta: Chai niacinamide và chai vitamin C có dấu cộng ở giữa
 doc_tiep: thu-tu-skincare-sang-toi, da-bi-rat-khi-skincare
 ngay: 23/12/2026
 ---
-Bạn dùng niacinamide và vitamin C trong cùng một buổi được, thoa chai lỏng hơn trước rồi tới chai đặc hơn. Nếu da dễ đỏ rát thì mình tách ra cho nhẹ, vitamin C buổi sáng, niacinamide buổi tối. Còn nếu mới bắt đầu và chỉ định mua một chai thì niacinamide thường dễ chịu hơn cho da.
+Bạn dùng niacinamide và vitamin C trong cùng một buổi được, thoa chai lỏng hơn trước rồi tới chai đặc hơn. Nếu da [dễ đỏ rát](blog/da-bi-rat-khi-skincare) thì mình tách ra cho nhẹ, vitamin C buổi sáng, niacinamide buổi tối. Còn nếu mới bắt đầu và chỉ định mua một chai thì niacinamide thường dễ chịu hơn cho da.
 
 {{hinh:niacinamide-vitamin-c}}
 
@@ -40,7 +42,7 @@ Nồng độ thì không phải cứ cao là tốt. Người mới dùng thườ
 
 Cách dễ theo nhất là tách ra:
 
-1. Sáng: rửa mặt, vitamin C, dưỡng ẩm, kem chống nắng.
+1. Sáng: rửa mặt, vitamin C, dưỡng ẩm, [kem chống nắng](blog/boi-kem-chong-nang-bao-nhieu-la-du).
 2. Tối: rửa mặt, niacinamide, dưỡng ẩm.
 
 Muốn dùng chung một buổi thì sau khi rửa mặt, bạn thoa vitamin C trước vì chai này thường lỏng hơn, chờ da ráo rồi thoa niacinamide, cuối cùng là dưỡng ẩm. Buổi sáng thì thêm kem chống nắng, vì bỏ bước này là thâm nám dễ quay lại.

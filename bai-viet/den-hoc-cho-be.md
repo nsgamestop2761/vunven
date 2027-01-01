@@ -4,6 +4,7 @@ tieu_de_tim: Đèn học cho bé nên mua loại nào? Có cần đèn chống c
 mo_ta: Đèn học chống cận làm được gì, chọn độ sáng và màu ánh sáng bao nhiêu, đặt bên nào của bàn, và việc giúp mắt bé nhiều hơn cái đèn.
 loai: Chọn đồ
 anh: assets/img/bia/den-hoc-cho-be.png
+anh_mo_ta: Đèn học chiếu xuống quyển vở trên bàn, cạnh ống bút
 doc_tiep: ke-man-hinh-den-ban, o-cam-dien-bi-nong
 ngay: 23/12/2026
 ---
@@ -50,7 +51,7 @@ Mở camera điện thoại, đưa lại gần bóng đèn đang sáng. Thấy c
 
 1. Cho ra ngoài chơi mỗi ngày. Đi bộ đi học, chơi sân trường giờ ra chơi cũng tính.
 2. Học khoảng 20 tới 30 phút thì đứng dậy, nhìn ra xa một chút.
-3. Ghế và bàn vừa người, để vở cách mắt khoảng một cánh tay gập. Bé cứ cúi sát thì có khi do bàn thấp, có khi do đã cận.
+3. [Ghế và bàn vừa người](blog/ke-man-hinh-den-ban), để vở cách mắt khoảng một cánh tay gập. Bé cứ cúi sát thì có khi do bàn thấp, có khi do đã cận.
 4. Đo mắt mỗi năm một lần. Bé hay nheo mắt, ngồi sát tivi hoặc kêu nhức đầu thì bạn đưa đi khám sớm hơn.
 
 ## Hỏi nhanh đáp gọn

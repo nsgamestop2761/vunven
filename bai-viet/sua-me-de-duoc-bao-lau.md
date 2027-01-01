@@ -1,8 +1,10 @@
 ---
 tieu_de: Sữa mẹ để được bao lâu ở ngoài, trong ngăn mát và ngăn đá?
+tieu_de_tim: Sữa mẹ để được bao lâu ở ngoài, ngăn mát, ngăn đá?
 mo_ta: Sữa mẹ vắt ra để ngoài được mấy tiếng, để ngăn mát được mấy ngày, trữ đông được mấy tháng, và bạn rã đông, hâm lại thế nào cho an toàn.
 loai: Dùng cho đúng
 anh: assets/img/bia/sua-me-de-duoc-bao-lau.png
+anh_mo_ta: Bình sữa, túi trữ sữa mẹ và chiếc đồng hồ
 doc_tiep: ve-sinh-may-hut-sua, do-size-pheu-hut-sua
 ngay: 23/12/2026
 ---

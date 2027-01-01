@@ -1,8 +1,10 @@
 ---
 tieu_de: Máy lọc không khí có cần thiết không, phòng bạn cần máy cỡ nào?
+tieu_de_tim: Máy lọc không khí có cần thiết không, nên mua cỡ nào?
 mo_ta: Khi nào nên mua máy lọc không khí, cách tính chỉ số CADR theo mét vuông phòng, tiền thay lõi lọc và những chỗ máy không giúp được.
 loai: Chọn đồ
 anh: assets/img/bia/may-loc-khong-khi-co-can-khong.png
+anh_mo_ta: Máy lọc không khí đang hút bụi, bên cạnh là chậu cây
 doc_tiep: may-lanh-1hp-cho-phong-bao-nhieu-m2, nom-am-nen-lam-gi
 ngay: 23/12/2026
 ---
@@ -21,7 +23,7 @@ Nên mua:
 Chưa cần vội:
 
 - Phòng thoáng, không khí bên ngoài sạch. Mở cửa là đủ.
-- Vấn đề chính là nấm mốc. Phải xử lý chỗ thấm và độ ẩm trước, máy không chữa được tường mốc.
+- Vấn đề chính là nấm mốc. Phải [xử lý chỗ thấm và độ ẩm](blog/nom-am-nen-lam-gi) trước, máy không chữa được tường mốc.
 - Chỉ muốn hết mùi nấu ăn. Hút mùi hoặc mở cửa làm việc này tốt hơn.
 
 [Cơ quan Bảo vệ Môi trường Mỹ EPA](https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home) nói rõ rằng bớt nguồn gây bẩn và cho không khí sạch vào nhà vẫn là cách hiệu quả nhất, còn máy lọc chỉ để bổ sung. Đừng hút thuốc trong phòng rồi trông vào cái máy.
@@ -67,6 +69,6 @@ Trước khi đặt, mình gõ tên máy kèm chữ “lõi lọc”. Không th�
 
 **Máy lạnh có lọc được bụi mịn không?** Rất ít. Lưới trong máy lạnh chủ yếu giữ bụi to để bảo vệ máy.
 
-**Chạy cả ngày thì bạn tốn điện nhiều không?** Thường không nhiều, vì máy nhỏ chỉ vài chục watt. Máy 30W chạy 24 giờ hết khoảng 0,7 số điện.
+**Chạy cả ngày thì bạn tốn điện nhiều không?** Thường không nhiều, vì máy nhỏ chỉ vài chục watt. Máy 30W chạy 24 giờ hết khoảng [0,7 số điện](blog/tien-dien-phong-tro-tinh-sao).
 
 **Cây xanh có thay được máy lọc không?** Không. Vài chậu cây trong phòng làm đẹp là chính, chứ không kéo bụi mịn xuống được bao nhiêu.

@@ -1,18 +1,20 @@
 ---
 tieu_de: Giặt đồ sơ sinh lần đầu: bạn giặt khăn xô và quần áo bé thế nào?
+tieu_de_tim: Giặt đồ sơ sinh lần đầu: khăn xô, quần áo bé giặt sao?
 mo_ta: Đồ sơ sinh mới mua có cần giặt không, giặt máy được không, dùng nước giặt nào, có nên cho nước xả, và vì sao khăn xô nên tránh nước xả.
 loai: Dùng và giữ đồ
 ngay: 23/12/2026
 anh: assets/img/bia/giat-do-so-sinh-lan-dau.png
-doc_tiep: kiem-tra-hang-truoc-khi-nhan, quay-video-mo-hang
+anh_mo_ta: Áo, khăn và vớ em bé phơi trên dây, bên dưới là chậu xà phòng
+doc_tiep: khan-xo-4-lop-hay-6-lop, cach-chon-size-bim-cho-be, do-di-sinh-cho-me-va-be
 ---
-Đồ mới mua về, bạn nên giặt một lần trước khi dùng cho bé, kể cả khăn xô. Giặt bằng máy được, dùng nước giặt dịu nhẹ không mùi là đủ, còn nước xả thì bỏ qua. Giặt xong thì phơi cho khô hẳn rồi mới cất.
+Đồ mới mua về, bạn nên giặt một lần trước khi dùng cho bé, kể cả [khăn xô](blog/khan-xo-4-lop-hay-6-lop). Giặt bằng máy được, dùng nước giặt dịu nhẹ không mùi là đủ, còn nước xả thì bỏ qua. Giặt xong thì phơi cho khô hẳn rồi mới cất.
 
 {{hinh:do-so-sinh-bon-buoc}}
 
 ## Vì sao đồ mới mà bạn vẫn nên giặt?
 
-Da của bé mới sinh rất nhạy, mà bộ đồ thì đã qua nhiều người cầm, từ xưởng may tới kho rồi tới shop. [Viện Hàn lâm Nhi khoa Mỹ](https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Cleaning-Baby-Clothes.aspx) cũng khuyên nên giặt trước khi mặc, trừ áo khoác mặc bên ngoài thì không bắt buộc.
+Da của bé mới sinh rất nhạy, mà bộ đồ thì đã qua nhiều người cầm, từ xưởng may tới kho rồi tới shop. [Trang sức khoẻ WebMD](https://www.webmd.com/parenting/baby/skin-care-laundry-tips) cũng khuyên nên giặt trước khi mặc, trừ áo khoác mặc bên ngoài thì không bắt buộc.
 
 Riêng khăn xô thì lần giặt đầu còn giúp [bớt bụi sợi](https://nhathuoclongchau.com.vn/bai-viet/khan-xo-la-gi-tac-dung-va-cach-su-dung-khan-xo-dung-cach.html). Bụi này bám vào mặt bé lúc lau thì rất khó chịu.
 
@@ -42,7 +44,7 @@ Khăn xô bị cứng sau khi phơi thì bạn vò nhẹ vài cái là mềm l�
 
 ## Bạn nên giặt trước khi sinh bao lâu?
 
-Mình nghĩ nên làm trước ngày dự sinh khoảng một tháng, vì bé có thể ra sớm hơn. Giặt xong và phơi khô hẳn thì bạn gấp lại, cho vào túi kín, rồi để sẵn vài bộ trong giỏ đi sinh.
+Mình nghĩ nên làm trước ngày dự sinh khoảng một tháng, vì bé có thể ra sớm hơn. Giặt xong và phơi khô hẳn thì bạn gấp lại, cho vào túi kín, rồi để sẵn vài bộ trong [giỏ đi sinh](blog/do-di-sinh-cho-me-va-be).
 
 Bạn cũng đừng giặt hết một lượt. Mấy bộ cỡ lớn hoặc còn phân vân thì cứ để nguyên tem, lỡ không vừa hay được tặng trùng thì còn đổi được.
 

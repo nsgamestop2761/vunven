@@ -3,7 +3,8 @@ tieu_de: Nên mua màn hình 24 hay 27 inch cho bàn của bạn?
 mo_ta: Màn hình 24 hay 27 inch hợp với bàn sâu bao nhiêu, vì sao 27 inch Full HD bị rỗ chữ, và cách bạn đo bàn trong một phút trước khi đặt mua.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/man-hinh-24-hay-27-inch.png
-doc_tiep: ke-man-hinh-den-ban, o-cam-dien-bi-nong
+anh_mo_ta: Màn hình 24 inch đặt cạnh màn hình 27 inch
+doc_tiep: ke-man-hinh-den-ban, gia-do-laptop-nen-mua-loai-nao
 ngay: 23/12/2026
 ---
 Bàn sâu khoảng 60cm trở xuống thì bạn chọn 24 inch, độ phân giải Full HD là đủ nét. Bàn sâu từ 70cm trở lên và hay mở hai cửa sổ cạnh nhau thì 27 inch đáng tiền hơn, nhưng nên lấy bản 2K. Trước khi đặt, mình đo bàn trước đã rồi mới xem tới giá.
@@ -23,7 +24,7 @@ Số đo là của [FPT Shop](https://fptshop.com.vn/tin-tuc/danh-gia/so-sanh-ma
 
 ## Bàn của bạn đặt vừa màn hình cỡ nào?
 
-Mắt nên cách màn hình khoảng 50 tới 70cm. Chân đế của màn hình lại sâu gần 20cm, nên cái cần đo là chiều sâu của bàn chứ không phải bề ngang.
+[Mắt nên cách màn hình](blog/ke-man-hinh-den-ban) khoảng 50 tới 70cm. Chân đế của màn hình lại sâu gần 20cm, nên cái cần đo là chiều sâu của bàn chứ không phải bề ngang.
 
 1. Đo từ mép bàn chỗ mình ngồi tới sát tường.
 2. Trừ đi khoảng 10 tới 15cm, vì mặt màn hình nằm giữa chân đế chứ không sát tường.

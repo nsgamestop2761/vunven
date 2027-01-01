@@ -1,12 +1,14 @@
 ---
 tieu_de: Retinol cho người mới: bạn bắt đầu thế nào cho đỡ bong tróc?
+tieu_de_tim: Retinol cho người mới bắt đầu: dùng sao cho đỡ bong tróc?
 mo_ta: Người mới dùng retinol nên chọn nồng độ nào, mỗi tuần mấy lần, bôi trước hay sau kem dưỡng, và ai thì không nên dùng, nhất là khi mang thai.
 loai: Chăm da
 anh: assets/img/bia/retinol-cho-nguoi-moi.png
+anh_mo_ta: Chai retinol bên cạnh tờ lịch, phía trên là mặt trăng
 doc_tiep: da-bi-rat-khi-skincare, thu-tu-skincare-sang-toi
 ngay: 23/12/2026
 ---
-Bạn bắt đầu bằng loại retinol nhẹ, khoảng 0,1 tới 0,2%, bôi buổi tối, mỗi tuần một hoặc hai lần, mỗi lần một hạt đậu cho cả mặt. Da quen rồi mới tăng dần, và ban ngày thì phải bôi kem chống nắng. Đang mang thai, đang cho con bú hoặc định có em bé thì mình đừng dùng.
+Bạn bắt đầu bằng loại retinol nhẹ, khoảng 0,1 tới 0,2%, bôi buổi tối, mỗi tuần một hoặc hai lần, mỗi lần một hạt đậu cho cả mặt. Da quen rồi mới tăng dần, và ban ngày thì phải [bôi kem chống nắng](blog/boi-kem-chong-nang-bao-nhieu-la-du). Đang mang thai, đang cho con bú hoặc định có em bé thì mình đừng dùng.
 
 {{hinh:retinol-lich-tang-dan}}
 
@@ -18,7 +20,7 @@ Nếu da đang ổn và chưa có điều gì muốn cải thiện thì bạn ch
 
 ## Tuần đầu thì bạn bôi ra sao?
 
-1. Rửa mặt, chờ da khô hẳn. Bôi lúc da còn ướt thì dễ rát hơn.
+1. Rửa mặt, chờ da khô hẳn. Bôi lúc da còn ướt thì [dễ rát](blog/da-bi-rat-khi-skincare) hơn.
 2. Lấy một lượng bằng hạt đậu, chấm lên trán, hai má, mũi, cằm rồi thoa đều.
 3. Chừa vùng quanh mắt, khoé mũi và khoé miệng, vì da ở đó mỏng.
 4. Bôi kem dưỡng ẩm lên trên.
@@ -48,7 +50,7 @@ Bạn ngưng hẳn khi da rát cả lúc rửa mặt bằng nước, sưng, nứ
 - **Benzoyl peroxide:** không bôi cùng lúc, trừ khi bác sĩ kê như vậy.
 - **Wax, lột da, laser:** ngưng retinol trước đó 5 tới 7 ngày.
 
-Niacinamide, hyaluronic acid và kem dưỡng có ceramide thì dùng chung được, còn giúp da đỡ khô. Vitamin C thì bạn để buổi sáng cho gọn.
+[Niacinamide](blog/niacinamide-va-vitamin-c), hyaluronic acid và kem dưỡng có ceramide thì dùng chung được, còn giúp da đỡ khô. Vitamin C thì bạn để buổi sáng cho gọn.
 
 ## Những ai không nên dùng?
 

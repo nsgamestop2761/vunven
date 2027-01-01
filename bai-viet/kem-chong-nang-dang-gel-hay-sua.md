@@ -1,8 +1,10 @@
 ---
 tieu_de: Kem chống nắng dạng gel hay sữa, da bạn hợp loại nào?
+tieu_de_tim: Kem chống nắng dạng gel hay sữa, da nào hợp loại nào?
 mo_ta: Kem chống nắng dạng gel và dạng sữa khác nhau thế nào, da dầu, da khô, da nhạy cảm nên chọn loại nào, và những chữ bạn cần đọc trên vỏ chai.
 loai: Chăm da
 anh: assets/img/bia/kem-chong-nang-dang-gel-hay-sua.png
+anh_mo_ta: Tuýp kem chống nắng dạng gel và chai dạng sữa dưới mặt trời
 doc_tiep: boi-kem-chong-nang-bao-nhieu-la-du, thu-tu-skincare-sang-toi
 ngay: 23/12/2026
 ---
@@ -35,13 +37,13 @@ Cồn trên bảng thành phần thường ghi là “alcohol”, “alcohol den
 1. **SPF:** cho biết mức chống tia UVB, tia làm da cháy nắng. Đi làm bình thường thì chọn từ SPF 30 trở lên.
 2. **PA hoặc “broad spectrum”:** cho biết có chống tia UVA, tia làm da sạm và lão hoá. Bạn chọn từ PA+++ trở lên.
 3. **“Water resistant”:** cần khi đi biển, chơi thể thao hoặc ra nhiều mồ hôi. Chữ này vẫn không có nghĩa là bôi một lần cho cả ngày.
-4. **Hạn dùng và ký hiệu mở nắp:** chai mở từ mùa hè năm ngoái thì nên xem lại.
+4. **Hạn dùng và [ký hiệu mở nắp](blog/han-su-dung-my-pham):** chai mở từ mùa hè năm ngoái thì nên xem lại.
 
 Chai có đủ mấy chữ này mà da mình thấy dễ chịu thì là chai hợp. Chai xịn tới đâu mà bôi lên thấy bí, rồi ngày nào cũng ngại bôi, thì cũng không bảo vệ được da.
 
 ## Bôi dạng nào thì bạn cũng cần nhớ gì?
 
-Gel và sữa đều mỏng nên rất dễ bôi thiếu. Cho mặt và cổ, bạn lấy khoảng hai lóng tay kem, tức là kéo một đường dài trên hai ngón tay. Bôi trước khi ra nắng khoảng 15 phút, ở ngoài trời thì cứ hai tiếng bôi lại, và bôi lại ngay sau khi bơi hoặc lau mồ hôi.
+Gel và sữa đều mỏng nên rất dễ bôi thiếu. Cho mặt và cổ, bạn lấy khoảng [hai lóng tay kem](blog/boi-kem-chong-nang-bao-nhieu-la-du), tức là kéo một đường dài trên hai ngón tay. Bôi trước khi ra nắng khoảng 15 phút, ở ngoài trời thì cứ hai tiếng bôi lại, và bôi lại ngay sau khi bơi hoặc lau mồ hôi.
 
 Dạng sữa hay bị tách lớp khi để yên, nên có chai phải lắc trước khi dùng. Nếu bạn nghe tiếng viên bi bên trong thì đúng là loại cần lắc.
 

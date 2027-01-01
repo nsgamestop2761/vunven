@@ -1,9 +1,11 @@
 ---
 tieu_de: Bình giữ nhiệt bị hôi, bạn rửa chỗ nào mới hết?
+tieu_de_tim: Bình giữ nhiệt bị hôi: cách khử mùi và chỗ hay bị bỏ sót
 mo_ta: Bình giữ nhiệt thường hôi ở vòng cao su trên nắp. Bài chỉ bạn cách tháo rửa bằng baking soda, thứ không được đổ vào bình, và cách thử bình còn giữ nhiệt không.
 loai: Dùng và giữ đồ
 ngay: 23/12/2026
 anh: assets/img/bia/binh-giu-nhiet-bi-hoi.png
+anh_mo_ta: Bình giữ nhiệt màu vàng, cọ rửa bình và miếng bọt biển
 doc_tiep: inox-304-va-316, am-sieu-toc-moi-mua
 ---
 Bạn hãy thử tháo cái vòng cao su trên nắp ra rồi ngửi nó. Lòng bình đã rửa nhiều lần mà vẫn hôi thì mùi thường nằm ở chỗ đó, vì nước và sữa hay đọng lại bên dưới vòng mà mình thì ít khi tháo nó ra.

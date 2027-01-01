@@ -1,12 +1,14 @@
 ---
 tieu_de: Bánh chưng để được bao lâu, và bạn cất ở đâu cho khỏi mốc?
+tieu_de_tim: Bánh chưng để được bao lâu, bảo quản sao cho khỏi mốc?
 mo_ta: Bánh chưng để ngoài, trong ngăn mát và ngăn đá được mấy ngày, bánh mốc một góc có ăn được không, và cách hâm lại để bánh mềm như lúc mới luộc.
 loai: Dùng cho đúng
 anh: assets/img/bia/banh-chung-de-duoc-bao-lau.png
+anh_mo_ta: Bánh chưng buộc lạt, một miếng đã cắt và chiếc đồng hồ
 doc_tiep: qua-tet-bieu-bo-me, am-sieu-toc-moi-mua
 ngay: 23/12/2026
 ---
-Tính từ ngày luộc, nếu trời mát và khô thì bánh chưng còn nguyên lá để ngoài được khoảng 3 tới 5 ngày. Bạn cất trong ngăn mát thì được khoảng 7 tới 10 ngày, còn để ngăn đá thì được 2 tới 3 tuần. Gặp lúc trời nồm hoặc nóng thì mình nên cho vào tủ lạnh sớm, đừng đợi đủ ngày.
+Tính từ ngày luộc, nếu trời mát và khô thì bánh chưng còn nguyên lá để ngoài được khoảng 3 tới 5 ngày. Bạn cất trong ngăn mát thì được khoảng 7 tới 10 ngày, còn để ngăn đá thì được 2 tới 3 tuần. Gặp lúc [trời nồm](blog/nom-am-nen-lam-gi) hoặc nóng thì mình nên cho vào tủ lạnh sớm, đừng đợi đủ ngày.
 
 {{hinh:banh-chung-may-ngay}}
 

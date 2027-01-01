@@ -6,7 +6,7 @@ loai: Mua khôn
 ngay: 02/01/2027
 anh: bia-vpbank
 anh_mo_ta: Hình vẽ ống heo tiết kiệm và thẻ ngân hàng
-doc_tiep: khuyen-mai-hdbank, lich-sale-2027
+doc_tiep: khuyen-mai-vib, khuyen-mai-hdbank, lich-sale-2027
 ---
 Khuyến mãi gấp nhất của VPBank lúc này là cộng thêm 2,5% lãi một năm cho tiền gửi trên app, chỉ tới ngày 05/01/2027. Ngoài ra còn có mã giảm khi mua online, đi trung tâm thương mại, đi xe và đặt đồ ăn.
 

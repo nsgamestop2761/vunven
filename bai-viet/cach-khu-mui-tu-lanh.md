@@ -1,12 +1,14 @@
 ---
 tieu_de: Cách khử mùi tủ lạnh khi bạn đã lau rồi mà vẫn hôi
+tieu_de_tim: Cách khử mùi tủ lạnh khi lau rồi mà vẫn hôi
 mo_ta: Tủ lạnh lau rồi vẫn hôi thường do ron cửa, lỗ thoát nước hoặc khay nước phía sau. Cách bạn tìm chỗ gây mùi và dùng baking soda, than, cà phê.
 loai: Dùng và giữ đồ
 anh: assets/img/bia/cach-khu-mui-tu-lanh.png
-doc_tiep: tu-lanh-mini-co-ton-dien-khong, thot-go-bi-moc
+anh_mo_ta: Tủ lạnh mở cửa có nhiều đồ ăn và hũ baking soda đặt bên cạnh
+doc_tiep: tu-lanh-mini-co-ton-dien-khong, hop-nhua-quay-lo-vi-song-duoc-khong, thot-go-bi-moc
 ngay: 23/12/2026
 ---
-Lau rồi mà tủ vẫn hôi thì thường là do mùi nằm ở chỗ mình chưa lau tới: khe ron cửa, lỗ thoát nước phía trong và khay hứng nước phía sau tủ. Bạn làm sạch ba chỗ đó trước, rồi mới đặt một chén baking soda hoặc túi than để hút phần mùi còn lại. Đặt mấy thứ khử mùi trong khi vẫn còn hộp đồ ăn hư thì không có tác dụng.
+Lau rồi mà tủ vẫn hôi thì thường là do mùi nằm ở chỗ mình chưa lau tới: khe ron cửa, lỗ thoát nước phía trong và [khay hứng nước phía sau tủ](blog/tu-lanh-mini-co-ton-dien-khong). Bạn làm sạch ba chỗ đó trước, rồi mới đặt một chén baking soda hoặc túi than để hút phần mùi còn lại. Đặt mấy thứ khử mùi trong khi vẫn còn hộp đồ ăn hư thì không có tác dụng.
 
 {{hinh:tu-lanh-hoi-tim-o-dau}}
 
@@ -53,7 +55,7 @@ Tủ không đủ lạnh thì đồ ăn hư nhanh và mùi sẽ quay lại hoài
 
 ## Làm sao để tủ không hôi trở lại?
 
-- Đồ ăn thừa cho vào hộp có nắp, ghi ngày lên miếng băng keo.
+- Đồ ăn thừa cho vào [hộp có nắp](blog/hop-nhua-quay-lo-vi-song-duoc-khong), ghi ngày lên miếng băng keo.
 - Thịt cá sống để trong hộp kín, ở tầng dưới cùng.
 - Sầu riêng, mít, mắm thì bọc hai lớp hoặc cho vào hộp kín.
 - Đổ gì ra tủ thì lau liền.

@@ -6,7 +6,7 @@ loai: Mua khôn
 ngay: 02/01/2027
 anh: bia-techcombank
 anh_mo_ta: Hình vẽ giỏ hàng và thẻ ngân hàng
-doc_tiep: khuyen-mai-hdbank, khuyen-mai-vpbank
+doc_tiep: khuyen-mai-vib, khuyen-mai-hdbank, khuyen-mai-vpbank
 ---
 Khuyến mãi mua online đáng chú ý nhất của Techcombank trong tháng 1/2027 là giảm 10%, tối đa 500.000₫, trên Lazada mỗi ngày và trên Shopee vào bốn ngày trong tháng. Ưu đãi này dành cho thẻ thanh toán Visa, tức là thẻ ghi nợ, nên không có thẻ tín dụng thì mình vẫn dùng được.
 

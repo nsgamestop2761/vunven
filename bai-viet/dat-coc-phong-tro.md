@@ -1,10 +1,12 @@
 ---
 tieu_de: Đặt cọc phòng trọ: bạn cần ghi gì để sau này lấy lại được?
+tieu_de_tim: Đặt cọc phòng trọ: giấy cọc cần ghi gì để lấy lại được?
 mo_ta: Nên cọc bao nhiêu, khi nào bạn mất cọc, và khi nào chủ nhà phải trả gấp đôi. Bài có mẫu giấy đặt cọc ngắn để bạn chép lại.
 loai: Ở trọ
 ngay: 23/12/2026
 anh: assets/img/bia/dat-coc-phong-tro.png
-doc_tiep: tien-dien-phong-tro-tinh-sao, o-tro-can-mua-nhung-gi
+anh_mo_ta: Tờ giấy đặt cọc đã ký tên và chiếc chìa khoá phòng
+doc_tiep: tien-dien-phong-tro-tinh-sao, dang-ky-tam-tru-tren-vneid, chuyen-tro-can-lam-gi
 ---
 Bạn có lấy lại được tiền cọc hay không phần lớn nằm ở tờ giấy ký lúc đưa tiền. Tờ giấy đó phải ghi rõ khi nào chủ nhà trả cọc và họ được trừ những khoản gì. Còn khi chưa tới xem phòng tận nơi thì mình đừng chuyển đồng nào, dù họ chỉ xin 500.000₫ để giữ chỗ.
 
@@ -17,7 +19,7 @@ Giấy này viết tay cũng được, luật không bắt phải công chứng,
 - Số tiền cọc, viết cả bằng chữ, kèm theo việc đưa tiền mặt hay chuyển khoản vào tài khoản tên ai.
 - Mục đích của tiền cọc: để giữ phòng tới ngày nào, hay để bảo đảm trong suốt thời gian thuê.
 - Tiền phòng mỗi tháng, giá điện, giá nước và các phí khác.
-- Số ngày mà người thuê phải báo trước khi dọn đi.
+- Số ngày mà người thuê [phải báo trước khi dọn đi](blog/chuyen-tro-can-lam-gi).
 - Số ngày mà chủ nhà phải trả lại cọc sau khi nhận lại phòng.
 - Những khoản chủ nhà được trừ, ví dụ như tiền phòng còn thiếu, tiền điện nước, đồ hư do người thuê làm. Bạn nhớ ghi thêm là hao mòn bình thường thì không trừ.
 - Danh sách đồ có sẵn trong phòng. Tới ngày nhận phòng thì chụp thêm ảnh.
@@ -46,7 +48,7 @@ Từ ngày 15/10/2026, toà án có thêm [hướng dẫn mới](https://baophap
 ## Trước khi đưa tiền, bạn nên kiểm tra những gì?
 
 1. Trước hết, bạn tới tận phòng rồi mở vòi nước, bật đèn và thử ổ khoá.
-2. Nhân tiện, hỏi một người đang ở đó xem tiền điện bao nhiêu một số, và chủ nhà có trả cọc đàng hoàng không.
+2. Nhân tiện, hỏi một người đang ở đó xem [tiền điện bao nhiêu một số](blog/tien-dien-phong-tro-tinh-sao), và chủ nhà có trả cọc đàng hoàng không.
 3. Trước khi nói tới tiền, bạn xin xem căn cước và giấy tờ nhà của người nhận cọc. Nếu họ thuê lại rồi cho thuê thì phải có hợp đồng gốc cho phép làm vậy.
 4. Khi chuyển khoản, bạn kiểm tra tên tài khoản có trùng với tên trên giấy tờ không. Nghe họ bảo chuyển cho “bạn của chủ nhà” thì đừng chuyển.
 

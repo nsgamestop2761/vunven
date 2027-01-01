@@ -1,9 +1,11 @@
 ---
 tieu_de: Bếp từ và bếp hồng ngoại, bạn nên mua cái nào?
+tieu_de_tim: Bếp từ và bếp hồng ngoại khác nhau gì, nên mua loại nào?
 mo_ta: Bếp từ và bếp hồng ngoại khác nhau thế nào, bếp nào hao điện hơn, bếp nào kén nồi, và cách bạn thử nồi ở nhà bằng một cục nam châm.
 loai: Chọn đồ
 anh: assets/img/bia/bep-tu-va-bep-hong-ngoai.png
-doc_tiep: inox-304-va-316, o-cam-dien-bi-nong
+anh_mo_ta: Hai chiếc nồi đang sôi trên bếp từ và bếp hồng ngoại
+doc_tiep: chao-chong-dinh-khi-nao-nen-bo, noi-com-dien-bao-nhieu-lit, o-cam-dien-bi-nong
 ngay: 23/12/2026
 ---
 Nếu nồi ở nhà hút được nam châm thì bạn chọn bếp từ, vì nấu nhanh, đỡ hao điện và mặt bếp ít nóng hơn. Còn nếu đang có nhiều nồi nhôm, nồi đất hoặc hay nướng trực tiếp trên mặt bếp thì bếp hồng ngoại hợp hơn, khỏi phải sắm nồi mới. Nhà có trẻ nhỏ thì mình nghiêng hẳn về bếp từ.
@@ -25,7 +27,7 @@ Theo [FPT Shop](https://fptshop.com.vn/tin-tuc/dien-may/bep-tu-va-bep-hong-ngoai
 
 ## Bếp nào hao điện hơn?
 
-Cùng một món thì bếp hồng ngoại hao hơn, vì phải nấu lâu hơn. Nhưng nhìn trên hoá đơn thì khoảng chênh không lớn như lời quảng cáo. Nhà nấu hai bữa một ngày, mỗi bữa khoảng 45 phút trên bếp 2.000W thì tốn khoảng 2 tới 3 số điện mỗi ngày, tiết kiệm được một phần năm thì cũng chỉ bớt khoảng nửa số.
+Cùng một món thì bếp hồng ngoại hao hơn, vì phải nấu lâu hơn. Nhưng nhìn trên hoá đơn thì khoảng chênh không lớn như lời quảng cáo. Nhà nấu hai bữa một ngày, mỗi bữa khoảng 45 phút trên bếp 2.000W thì tốn khoảng 2 tới 3 [số điện mỗi ngày](blog/tien-dien-phong-tro-tinh-sao), tiết kiệm được một phần năm thì cũng chỉ bớt khoảng nửa số.
 
 Vì vậy, nếu bạn đang có bếp hồng ngoại còn tốt thì mình không cần bỏ nó để đổi sang bếp từ chỉ vì tiền điện.
 
@@ -33,7 +35,7 @@ Vì vậy, nếu bạn đang có bếp hồng ngoại còn tốt thì mình khô
 
 Lấy một cục nam châm, loại dán tủ lạnh cũng được, đặt vào đáy nồi. Hút chặt là dùng được. Hút hờ hoặc không hút thì bếp sẽ báo lỗi, hoặc nóng rất yếu.
 
-- **Thường dùng được:** gang, sắt tráng men, inox 430, và nồi ghi có đáy từ.
+- **Thường dùng được:** gang, sắt tráng men, [inox 430](blog/inox-304-va-316), và nồi ghi có đáy từ.
 - **Thường không dùng được:** nhôm, đồng, thuỷ tinh, nồi đất, inox 304 loại đáy mỏng không có lớp từ.
 
 Đáy nồi cũng phải phẳng và to gần bằng vòng nấu. Ấm hay nồi bé quá thì có bếp không nhận ra.
@@ -44,7 +46,7 @@ Trên mạng có bán miếng đĩa kim loại để kê nồi thường lên b�
 
 Bếp hồng ngoại đỏ rực lúc nấu và còn nóng khá lâu sau khi tắt, nên trẻ con hoặc tay ướt chạm vào là phỏng. Bếp từ đỡ hơn, nhưng mặt kính vẫn nóng vì hơi nóng từ đáy nồi truyền ngược lại, đừng sờ tay ngay sau khi nhấc nồi.
 
-Cả hai đều ăn điện mạnh, thường từ 1.800W tới 2.200W. Bạn cắm thẳng vào ổ tường, không cắm chung ổ nối với nồi cơm hay ấm nước. Ở trọ thì mình nên hỏi chủ nhà xem dây điện phòng chịu được bao nhiêu.
+Cả hai đều ăn điện mạnh, thường từ 1.800W tới 2.200W. Bạn cắm thẳng vào ổ tường, không [cắm chung ổ nối](blog/o-cam-dien-bi-nong) với nồi cơm hay ấm nước. Ở trọ thì mình nên hỏi chủ nhà xem dây điện phòng chịu được bao nhiêu.
 
 Người đang đeo máy tạo nhịp tim nên hỏi bác sĩ trước khi dùng bếp từ, vì bếp tạo ra từ trường ở khoảng cách gần.
 

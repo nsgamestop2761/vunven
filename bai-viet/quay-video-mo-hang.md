@@ -1,9 +1,11 @@
 ---
 tieu_de: Cách quay video mở hàng để bạn còn đòi được tiền
+tieu_de_tim: Cách quay video mở hàng để khiếu nại được
 mo_ta: Nên quay video mở hàng từ lúc nào, cần quay rõ những gì, và giữ video bao lâu. Bài có thứ tự sáu cảnh để bạn tự quay một mình bằng điện thoại.
 loai: Mua online an toàn
 ngay: 23/12/2026
 anh: assets/img/bia/quay-video-mo-hang.png
+anh_mo_ta: Điện thoại trên chân máy đang quay cảnh mở thùng hàng
 doc_tiep: kiem-tra-hang-truoc-khi-nhan, cach-nhan-biet-shop-lua-dao
 ---
 Bạn hãy bấm quay từ lúc thùng hàng còn dán kín, và chỉ bấm dừng khi đã xem xong món đồ bên trong. Đoạn video này cần liền một mạch và không bị cắt, vì như vậy mới giúp được mình khi shop nói rằng lúc gửi đi món hàng vẫn còn nguyên.
@@ -64,7 +66,7 @@ Cần nói chuyện với shop thì bạn nên nhắn ngay trong app chứ đừ
 
 ## Bạn nên giữ video trong bao lâu?
 
-Bạn nên giữ video cho tới khi hết hạn trả hàng, tức là ít nhất 15 ngày. Nếu đang khiếu nại thì giữ cho tới lúc tiền về tài khoản, còn món đồ có bảo hành thì nên giữ đoạn quay số seri tới khi hết bảo hành.
+Bạn nên giữ video cho tới khi hết hạn trả hàng, tức là ít nhất 15 ngày. Nếu đang khiếu nại thì giữ cho tới lúc tiền về tài khoản, còn [món đồ có bảo hành](blog/bao-hanh-do-mua-online) thì nên giữ đoạn quay số seri tới khi hết bảo hành.
 
 Cũng đừng gửi video qua Zalo cho chính mình rồi xoá bản gốc, vì video gửi qua chat có thể bị nén nên hình sẽ mờ đi. Tốt nhất là bạn cứ để bản gốc nằm trong máy.
 

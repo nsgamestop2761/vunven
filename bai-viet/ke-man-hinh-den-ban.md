@@ -5,7 +5,8 @@ mo_ta: Chiều nào cũng mỏi cổ? Màn hình nên cách mắt bao nhiêu, ca
 loai: Dùng và giữ đồ
 ngay: 23/12/2026
 anh: assets/img/bia/ke-man-hinh-den-ban.png
-doc_tiep: o-cam-dien-bi-nong, o-tro-can-mua-nhung-gi
+anh_mo_ta: Màn hình máy tính có vạch đo chiều cao và đèn bàn đặt bên cạnh
+doc_tiep: gia-do-laptop-nen-mua-loai-nao, man-hinh-24-hay-27-inch, den-hoc-cho-be
 ---
 Bạn kê màn hình sao cho mép trên ngang tầm mắt hoặc thấp hơn một chút, và để cách mắt khoảng 50 tới 100cm. Đèn bàn thì đặt bên cạnh, đừng để nó chiếu thẳng vào mắt hay vào màn hình. Làm hết mấy việc này chỉ mất chừng 10 phút.
 

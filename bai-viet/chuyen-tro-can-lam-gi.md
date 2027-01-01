@@ -4,7 +4,8 @@ tieu_de_tim: Chuyển trọ cần làm gì? Danh sách việc từ 30 ngày trư
 mo_ta: Chuyển trọ cần làm gì để lấy lại cọc và không bỏ sót đồ: báo chủ nhà trước 30 ngày, chốt điện nước, dọn phòng, quay video lúc trả phòng.
 loai: Ở trọ
 anh: assets/img/bia/chuyen-tro-can-lam-gi.png
-doc_tiep: dat-coc-phong-tro, dang-ky-tam-tru-tren-vneid
+anh_mo_ta: Mấy thùng đồ, cây đèn, chìa khoá và danh sách việc cần làm khi chuyển trọ
+doc_tiep: dang-ky-tam-tru-tren-vneid, dat-coc-phong-tro, o-tro-can-mua-nhung-gi
 ngay: 23/12/2026
 ---
 Việc đầu tiên khi chuyển trọ là báo chủ nhà bằng tin nhắn và một tờ giấy có chữ ký, sớm ít nhất 30 ngày hoặc đúng số ngày ghi trong hợp đồng. Sau đó bạn mới tính tới chuyện dọn đồ. Còn ngày trả phòng thì có ba thứ quyết định tiền cọc: phòng sạch, hoá đơn đã trả đủ, và một đoạn video quay cả phòng.
@@ -26,7 +27,7 @@ Dọn đi khi hợp đồng còn hạn thì bạn đọc kỹ thêm phần cọc
 - Lọc đồ. Món nào cả năm không đụng tới thì bán hoặc cho, để đỡ tốn chỗ trên xe.
 - Hỏi giá ít nhất hai nơi chở đồ, và hỏi rõ giá đó đã gồm khiêng lên lầu chưa.
 - Xin thùng giấy ở tiệm tạp hoá hoặc siêu thị gần nhà.
-- Đo cửa và cầu thang phòng mới, nếu mình có tủ lạnh, nệm hoặc bàn lớn.
+- Đo cửa và cầu thang phòng mới, nếu mình có tủ lạnh, [nệm](blog/nem-cao-su-hay-nem-bong-ep) hoặc bàn lớn.
 
 **Khoảng 3 ngày trước**
 

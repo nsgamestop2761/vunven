@@ -1,9 +1,11 @@
 ---
 tieu_de: Hộp nhựa quay lò vi sóng được không, bạn nhìn ký hiệu nào?
+tieu_de_tim: Hộp nhựa nào quay được lò vi sóng? Cách nhìn ký hiệu
 mo_ta: Hộp nhựa số mấy bỏ lò vi sóng được, ký hiệu nào cho biết hộp an toàn, hộp đựng đồ ăn mang về có hâm được không, và bạn nên thay bằng gì.
 loai: Dùng cho đúng
 anh: assets/img/bia/hop-nhua-quay-lo-vi-song-duoc-khong.png
-doc_tiep: inox-304-va-316, noi-chien-khong-dau-bao-nhieu-lit
+anh_mo_ta: Hộp nhựa đang quay trong lò vi sóng, bên cạnh là dấu hỏi
+doc_tiep: inox-304-va-316, cach-khu-mui-tu-lanh, noi-chien-khong-dau-bao-nhieu-lit
 ngay: 23/12/2026
 ---
 Chỉ hộp nào ghi “microwave safe” hoặc có hình mấy đường lượn sóng thì bạn mới nên bỏ vào lò vi sóng. Số 5 trong hình tam giác, tức là nhựa PP, thường chịu nóng tốt, nhưng chỉ có số 5 thôi thì chưa đủ để chắc. Hộp xốp, chai nước suối và hộp đã trầy nhiều thì đừng hâm.
@@ -51,7 +53,7 @@ Ly giấy cà phê cũng nên cẩn thận, vì bên trong có lớp nhựa mỏ
 
 - **Thuỷ tinh chịu nhiệt:** hâm được, không bám mùi, không ngả màu. Nặng hơn và rơi là vỡ. Bạn đừng lấy từ ngăn đá ra rồi cho vào lò liền, vì nóng lạnh đột ngột làm nứt.
 - **Tô sứ không viền vàng, viền bạc:** nhà nào cũng có sẵn, tiện nhất.
-- **Hộp inox:** giữ cơm mang đi làm thì tốt, nhưng không bỏ vào lò vi sóng.
+- **[Hộp inox](blog/inox-304-va-316):** giữ cơm mang đi làm thì tốt, nhưng không bỏ vào lò vi sóng.
 
 Mang cơm đi làm mỗi ngày thì một, hai cái hộp thuỷ tinh có nắp nhựa là đủ dùng, tới nơi mở nắp ra rồi hâm.
 

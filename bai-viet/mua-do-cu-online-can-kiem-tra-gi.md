@@ -1,12 +1,14 @@
 ---
 tieu_de: Mua đồ cũ online, bạn cần kiểm tra gì trước khi trả tiền?
+tieu_de_tim: Mua đồ cũ online cần kiểm tra gì trước khi trả tiền?
 mo_ta: Món nào nên mua cũ, món nào không, năm câu hỏi người bán, cách bạn thử đồ điện và cách trả tiền để không mất trắng khi mua đồ cũ.
 loai: Mua online an toàn
 anh: assets/img/bia/mua-do-cu-online-can-kiem-tra-gi.png
-doc_tiep: mua-iphone-cu-can-kiem-tra-gi, cach-nhan-biet-shop-lua-dao
+anh_mo_ta: Ghế sofa cũ được soi dưới kính lúp và danh sách cần kiểm tra
+doc_tiep: mua-iphone-cu-can-kiem-tra-gi, bao-hanh-do-mua-online, cach-nhan-biet-shop-lua-dao
 ngay: 23/12/2026
 ---
-Bạn nên gặp trực tiếp, cắm điện thử tại chỗ rồi mới trả tiền. Nếu ở xa không gặp được thì chỉ mua qua nơi giữ tiền hộ hoặc cho kiểm hàng trước khi trả, và đừng chuyển tiền cọc cho người chưa quen. Bàn ghế, kệ, sách thì dễ mua cũ, còn nón bảo hiểm, ghế ngồi ô tô cho bé và nệm thì mình nên mua mới.
+Bạn nên gặp trực tiếp, cắm điện thử tại chỗ rồi mới trả tiền. Nếu ở xa không gặp được thì chỉ mua qua nơi giữ tiền hộ hoặc cho kiểm hàng trước khi trả, và [đừng chuyển tiền cọc](blog/bi-lua-chuyen-khoan-phai-lam-sao) cho người chưa quen. Bàn ghế, kệ, sách thì dễ mua cũ, còn nón bảo hiểm, ghế ngồi ô tô cho bé và nệm thì mình nên mua mới.
 
 {{hinh:do-cu-nen-hay-khong}}
 
@@ -26,7 +28,7 @@ Bạn nên gặp trực tiếp, cắm điện thử tại chỗ rồi mới tr�
 
 1. “Món này dùng bao lâu rồi, vì sao anh chị bán?”
 2. “Có hư chỗ nào, từng sửa chưa?”
-3. “Còn hoá đơn hay phiếu bảo hành không?”
+3. “Còn hoá đơn hay [phiếu bảo hành](blog/bao-hanh-do-mua-online) không?”
 4. “Gửi giúp em một đoạn video đang chạy, có quay luôn mặt đồng hồ hoặc tờ giấy ghi ngày hôm nay được không?”
 5. “Em tới xem và thử tại nhà được không?”
 

@@ -1,9 +1,11 @@
 ---
 tieu_de: Bạc 925 bị đen có phải bạc giả không, bạn làm sáng lại thế nào?
+tieu_de_tim: Bạc bị đen làm sao cho sáng lại? Có phải bạc giả không?
 mo_ta: Vì sao bạc thật vẫn bị đen, cách làm sáng bằng giấy bạc với baking soda, món nào bạn không nên ngâm, và cách cất trang sức cho lâu xỉn.
 loai: Dùng và giữ đồ
 anh: assets/img/bia/bac-bi-den-lam-sao-cho-sang.png
-doc_tiep: cach-do-size-nhan, qua-8-3-cho-me
+anh_mo_ta: Chiếc nhẫn bạc xỉn đen và chiếc nhẫn đã được làm sáng lại
+doc_tiep: deo-bong-tai-bi-ngua, cach-do-size-nhan, qua-8-3-cho-me
 ngay: 23/12/2026
 ---
 Bạc thật vẫn bị đen, nên thấy đen thì chưa thể nói là bạc giả. Bạc gặp lưu huỳnh trong không khí, mồ hôi và mỹ phẩm thì tạo ra một lớp màu sẫm ở ngoài mặt. Món bạc trơn thì bạn lót giấy bạc, thêm baking soda với nước nóng, ngâm vài phút là sáng lại. Món có ngọc trai hoặc đá thì chỉ nên lau, đừng ngâm.
@@ -59,9 +61,9 @@ Kem đánh răng có hạt mài nhỏ, chà lên bạc thì sáng ngay nhưng đ
 
 ## Làm sao bạn biết bạc có thật không?
 
-Nhìn dấu khắc 925 hoặc S925 ở mặt trong nhẫn, ở móc khoá dây chuyền. Dấu này làm giả được, nên mình xem thêm hoá đơn và shop có cho kiểm định không. Bạc thật không hút nam châm, nhưng đồng hay nhôm cũng không hút, thành ra cách này chỉ loại được một phần. Chắc nhất là mang ra tiệm vàng bạc nhờ đo.
+Nhìn dấu khắc 925 hoặc S925 ở [mặt trong nhẫn](blog/cach-do-size-nhan), ở móc khoá dây chuyền. Dấu này làm giả được, nên mình xem thêm hoá đơn và shop có cho kiểm định không. Bạc thật không hút nam châm, nhưng đồng hay nhôm cũng không hút, thành ra cách này chỉ loại được một phần. Chắc nhất là mang ra tiệm vàng bạc nhờ đo.
 
-Đeo mà da bị xanh thì thường là do đồng trong hợp kim, rửa là sạch. Còn nếu bạn bị ngứa, nổi mẩn thì tháo ra, vì có thể món đó có niken.
+Đeo mà da bị xanh thì thường là do đồng trong hợp kim, rửa là sạch. Còn nếu bạn bị ngứa, nổi mẩn thì tháo ra, vì có thể món đó [có niken](blog/deo-bong-tai-bi-ngua).
 
 ## Hỏi nhanh đáp gọn
 

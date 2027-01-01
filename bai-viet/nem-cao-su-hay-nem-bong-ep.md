@@ -4,6 +4,7 @@ tieu_de_tim: Nên mua nệm cao su hay nệm bông ép?
 mo_ta: So nệm cao su, bông ép và lò xo theo độ cứng, độ bền, cân nặng và giá, kèm cách nằm thử để bạn chọn được tấm nệm hợp với mình.
 loai: Chọn đồ
 anh: assets/img/bia/nem-cao-su-hay-nem-bong-ep.png
+anh_mo_ta: Nệm cao su có lỗ thoáng đặt cạnh nệm bông ép nhiều lớp
 doc_tiep: o-tro-can-mua-nhung-gi, nom-am-nen-lam-gi
 ngay: 23/12/2026
 ---
@@ -60,7 +61,7 @@ Cleveland Clinic gợi ý khoảng 10 năm. Thay sớm hơn khi thấy chỗ n�
 
 ## Hỏi nhanh đáp gọn
 
-**Nệm cao su có nóng không?** Loại có lỗ thoáng thì đỡ. Phòng không máy lạnh thì bông ép mặt phẳng, trải chiếu, sẽ mát hơn.
+**Nệm cao su có nóng không?** Loại có lỗ thoáng thì đỡ. [Phòng không máy lạnh](blog/phong-tro-nong) thì bông ép mặt phẳng, trải chiếu, sẽ mát hơn.
 
 **Có nên mua nệm cũ không?** Không nên. Bạn khó biết bên trong có rệp hay ẩm mốc không.
 

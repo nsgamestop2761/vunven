@@ -1,9 +1,11 @@
 ---
 tieu_de: Cách đo size giày tại nhà để bạn mua online không bị chật
+tieu_de_tim: Cách đo size giày tại nhà để mua online không bị chật
 mo_ta: Cách đo chiều dài bàn chân bằng tờ giấy, bảng quy đổi ra size cho nam và nữ, và lý do cùng một bàn chân mà mỗi hãng lại ra một size.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/cach-do-size-giay.png
-doc_tiep: bang-size-quan-ao-trung-quoc, cach-do-size-nhan
+anh_mo_ta: Chiếc giày đỏ đặt trên thước đo, bên cạnh là hộp giày
+doc_tiep: bang-size-quan-ao-trung-quoc, giat-giay-trang-bi-o-vang, cach-do-size-nhan
 ngay: 23/12/2026
 ---
 Bạn đặt chân lên tờ giấy, đánh dấu gót và đầu ngón dài nhất, đo khoảng cách giữa hai dấu, rồi tra số đó trong bảng size của đúng hãng mình định mua. Nên đo vào buổi chiều tối và đo cả hai chân, vì sáng sớm chân nhỏ hơn và hai chân thường lệch nhau một chút.

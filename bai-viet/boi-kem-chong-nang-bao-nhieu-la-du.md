@@ -1,10 +1,12 @@
 ---
 tieu_de: Bạn nên bôi kem chống nắng bao nhiêu là đủ cho mặt?
+tieu_de_tim: Bôi kem chống nắng bao nhiêu là đủ cho mặt?
 mo_ta: Cách đo lượng kem bằng hai ngón tay, nên bôi trước khi ra nắng bao nhiêu phút, bao lâu bôi lại một lần, và làm sao khi bạn đang trang điểm.
 loai: Chăm da
 ngay: 23/12/2026
 anh: assets/img/bia/boi-kem-chong-nang-bao-nhieu-la-du.png
-doc_tiep: hoan-tien-mua-sam-la-gi, kiem-tra-hang-truoc-khi-nhan
+anh_mo_ta: Tuýp kem chống nắng SPF 50, một ít kem trắng và mặt trời
+doc_tiep: kem-chong-nang-dang-gel-hay-sua, thu-tu-skincare-sang-toi, kinh-phan-cuc-la-gi
 ---
 Bạn hãy nặn hai vệt kem dài bằng ngón trỏ và ngón giữa của mình. Đó là lượng kem đủ cho cả khuôn mặt, và cũng là cách đo dễ nhớ nhất.
 
@@ -51,7 +53,7 @@ Dòng đầu tiên trong bảng là do mình suy ra từ lời khuyên “hai ti
 
 Không có cách nào vừa đủ lượng kem vừa giữ nguyên được lớp nền. Vì vậy, bạn chọn một trong hai cách sau:
 
-- Thấm dầu, dùng mút dặm kem chống nắng dạng sữa lên từng vùng da, rồi dặm lại phấn. Cách này mất của bạn chừng 5 phút.
+- Thấm dầu, dùng mút dặm kem chống nắng [dạng sữa](blog/kem-chong-nang-dang-gel-hay-sua) lên từng vùng da, rồi dặm lại phấn. Cách này mất của bạn chừng 5 phút.
 - Dùng kem chống nắng dạng xịt hoặc dạng thỏi. Cách này tiện hơn nhưng bạn dễ bôi thiếu. Với loại xịt, Học viện Da liễu Hoa Kỳ dặn hãy xịt ra tay rồi thoa lên mặt, đừng xịt thẳng vào mặt.
 
 Dù chọn cách nào, bạn cũng nên có thêm một cái nón rộng vành và khẩu trang, vì hai món đó không bị trôi theo mồ hôi.

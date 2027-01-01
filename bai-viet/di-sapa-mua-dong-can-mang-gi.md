@@ -1,8 +1,10 @@
 ---
 tieu_de: Đi Sapa mùa đông cần mang gì để bạn không bị lạnh?
+tieu_de_tim: Đi Sapa mùa đông cần mang gì để không bị lạnh?
 mo_ta: Sapa tháng 12 tới tháng 2 lạnh bao nhiêu độ, cách bạn mặc ba lớp, đồ cần mang cho 3 ngày, và những món nên có khi lên đỉnh Fansipan.
 loai: Du lịch
 anh: assets/img/bia/di-sapa-mua-dong-can-mang-gi.png
+anh_mo_ta: Vali, áo phao và mũ len trước dãy núi có tuyết
 doc_tiep: di-da-lat-can-mang-gi, cach-xep-vali-gon
 ngay: 23/12/2026
 ---
@@ -37,7 +39,7 @@ Mặc ba lớp mỏng thì ấm hơn một chiếc áo thật dày, vì đi bộ
 - Mũ len che được tai, khăn cổ, găng tay. Găng loại bấm được điện thoại thì tiện hơn.
 - Giày kín, đế có rãnh sâu. Đường bản nhiều bùn và dốc, giày đế phẳng rất dễ trượt.
 - Áo mưa mỏng, vài miếng dán giữ nhiệt.
-- Kem dưỡng ẩm, son dưỡng, kem chống nắng.
+- Kem dưỡng ẩm, son dưỡng, [kem chống nắng](blog/boi-kem-chong-nang-bao-nhieu-la-du).
 - Thuốc cảm, thuốc đau bụng, thuốc say xe, vì đường lên Sapa nhiều khúc cua.
 - Căn cước, tiền mặt, pin dự phòng. Trời lạnh thì pin điện thoại tụt nhanh.
 
@@ -54,7 +56,7 @@ Có thể, nhưng đừng đặt cả chuyến đi vào chuyện đó. Tuyết h
 ## Đi cùng em bé hoặc ông bà thì bạn chuẩn bị thêm gì?
 
 - Hỏi chỗ ở có máy sưởi hoặc chăn điện không, và có nước nóng đủ dùng không.
-- Mang bình giữ nhiệt.
+- Mang [bình giữ nhiệt](blog/binh-giu-nhiet-bi-hoi).
 - Bé thì mặc nhiều hơn người lớn một lớp mỏng, sờ gáy thấy ấm và khô là vừa.
 - Chọn chỗ ở gần trung tâm, ít bậc thang.
 
@@ -62,7 +64,7 @@ Phòng nào dùng than để sưởi thì bạn đừng ở. Đốt than trong p
 
 ## Hỏi nhanh đáp gọn
 
-**Tới Sapa rồi mới mua đồ ấm có được không?** Được, chợ và cửa hàng ở trung tâm có bán mũ, găng, áo phao. Nhưng xe thường tới lúc sáng sớm, nên bạn phải có sẵn một bộ ấm trong túi xách tay.
+**Tới Sapa rồi mới mua đồ ấm có được không?** Được, chợ và cửa hàng ở trung tâm có bán mũ, găng, áo phao. Nhưng xe thường tới lúc sáng sớm, nên bạn phải có sẵn một bộ ấm trong [túi xách tay](blog/vali-xach-tay-bao-nhieu-inch).
 
 **Có cần mang áo phao dày không?** Bạn chịu lạnh kém hoặc định lên Fansipan thì nên mang. Còn chỉ đi quanh thị trấn thì ba lớp như trên là đủ.
 

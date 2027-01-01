@@ -1,10 +1,12 @@
 ---
 tieu_de: Bạn ở trọ cần mua những gì? Mua theo thứ tự này cho đỡ tốn
+tieu_de_tim: Ở trọ cần mua những gì? Danh sách đồ theo thứ tự
 mo_ta: Đồ cần mua cho đêm đầu, tuần đầu và sau một tháng ở trọ. Bài chỉ món nào bạn xin được ở nhà, món nào khoan mua, và ba câu cần hỏi chủ trọ trước.
 loai: Ở trọ
 ngay: 23/12/2026
 anh: assets/img/bia/o-tro-can-mua-nhung-gi.png
-doc_tiep: dat-coc-phong-tro, tien-dien-phong-tro-tinh-sao
+anh_mo_ta: Phòng trọ có giường, đèn đứng và tủ nhỏ
+doc_tiep: nem-cao-su-hay-nem-bong-ep, dat-coc-phong-tro, phong-tro-nong
 ---
 Bạn đừng mua hết mọi thứ trong một ngày. Đêm đầu tiên chỉ cần ngủ được, tắm được và khoá được cửa. Còn những thứ khác thì cứ ở vài hôm rồi bạn sẽ biết mình thật sự thiếu gì.
 
@@ -31,7 +33,7 @@ Nhà bạn chắc cũng có dư mền gối, khăn, chén đũa và móc áo. Xi
 ## Tuần đầu tiên, bạn mua đồ để ăn, giặt và học
 
 - Để giặt giũ, bạn mua hai cái thau, một cái giặt đồ và một cái rửa rau, cùng với nước giặt và dây phơi.
-- Về chén đũa thì chỉ cần hai cái chén, hai đôi đũa, vài cái muỗng, một con dao và một cái thớt nhỏ. Mua nhiều hơn thì chén dơ sẽ dễ chất đống.
+- Về chén đũa thì chỉ cần hai cái chén, hai đôi đũa, vài cái muỗng, một con dao và một [cái thớt nhỏ](blog/thot-go-bi-moc). Mua nhiều hơn thì chén dơ sẽ dễ chất đống.
 - Nếu phòng cho nấu ăn thì bạn mua thêm một món để nấu.
 - Khi đèn trần tối quá, hoặc khi người ở cùng phòng hay ngủ sớm, bạn mới cần thêm đèn bàn.
 

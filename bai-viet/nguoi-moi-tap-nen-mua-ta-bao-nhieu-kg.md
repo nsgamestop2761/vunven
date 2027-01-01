@@ -4,7 +4,8 @@ tieu_de_tim: Người mới tập nên mua tạ bao nhiêu kg?
 mo_ta: Mức tạ cho người mới tập ở nhà theo nam, nữ và từng bài, cách bạn thử xem tạ có vừa sức không, và nên mua tạ rời hay tạ chỉnh ký.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/nguoi-moi-tap-nen-mua-ta-bao-nhieu-kg.png
-doc_tiep: tham-yoga-nen-mua-loai-nao, cach-bot-mua-sam-linh-tinh
+anh_mo_ta: Ba cặp tạ tay từ nhẹ tới nặng
+doc_tiep: tham-yoga-nen-mua-loai-nao, vong-deo-tay-hay-dong-ho-thong-minh
 ngay: 23/12/2026
 ---
 Nữ mới tập thường bắt đầu với tạ tay 2 tới 3kg mỗi bên, nam thì khoảng 4 tới 6kg. Với tạ ấm dùng hai tay thì nặng hơn, nữ từ 6 tới 8kg, nam từ 12kg. Bạn thử bằng cách làm 10 cái liên tục: hai, ba cái cuối thấy nặng mà lưng và tay vẫn giữ đúng tư thế thì đó là mức vừa.
@@ -51,7 +52,7 @@ Chưa có tạ thì bạn thử bằng chai nước. Chai 1,5 lít đầy nướ
 | Chỉnh được số ký | Một bộ thay cho nhiều cặp | Đổi mức mất thời gian, khớp có thể lỏng |
 | Tạ ấm bọc mềm | Rơi đỡ hỏng sàn, đỡ ồn | Thường chỉ tới 8 hoặc 10kg |
 
-Tập ở nhà trọ, có người ở tầng dưới, thì bạn ưu tiên loại bọc mềm và lót thêm một tấm thảm. Tập được ba tháng đều đặn và biết mình còn muốn nặng hơn thì lúc đó mua tạ chỉnh ký là hợp lý.
+Tập ở nhà trọ, có người ở tầng dưới, thì bạn ưu tiên loại bọc mềm và [lót thêm một tấm thảm](blog/tham-yoga-nen-mua-loai-nao). Tập được ba tháng đều đặn và biết mình còn muốn nặng hơn thì lúc đó mua tạ chỉnh ký là hợp lý.
 
 {{mon:ta-tay}} Muốn thử tạ ấm nhẹ thì bạn có thể xem {{mua:ta-tay|tạ ấm bọc mềm 2,5 tới 8kg}}, giá từ {{gia:ta-tay}} tuỳ mức ký. Mình chưa tập với tạ này. Lúc đặt, bạn nhìn kỹ là giá đang hiện cho mức mấy ký.
 

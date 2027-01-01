@@ -4,6 +4,7 @@ tieu_de_tim: Nên mua ấm siêu tốc hay bình thủy điện? So tiền đi�
 mo_ta: Ấm siêu tốc và bình thủy điện khác nhau ra sao về thời gian đun, giữ ấm và tiền điện, kèm phép tính để bạn chọn theo nhu cầu ở nhà.
 loai: Chọn đồ
 anh: assets/img/bia/am-sieu-toc-hay-binh-thuy-dien.png
+anh_mo_ta: Ấm siêu tốc đang bốc hơi đặt cạnh bình thủy điện màu vàng
 doc_tiep: am-sieu-toc-moi-mua, inox-304-va-316
 ngay: 23/12/2026
 ---
@@ -49,7 +50,7 @@ Còn một cách ở giữa mà nhiều người quên: đun bằng ấm siêu t
 
 ## Lúc mua thì bạn xem những gì?
 
-1. **Chỗ chạm vào nước.** Chọn lòng và nắp trong bằng inox 304, ít nhựa.
+1. **Chỗ chạm vào nước.** Chọn lòng và nắp trong bằng [inox 304](blog/inox-304-va-316), ít nhựa.
 2. **Tự ngắt khi sôi và khi cạn nước.** Món nào cũng phải có.
 3. **Dung tích vừa đủ.** Bình to mà ít người uống thì nước cứ bị hâm đi hâm lại.
 4. **Với bình thủy điện:** chọn loại chỉnh được nhiệt độ và có khoá nút rót, nhất là khi nhà có trẻ nhỏ.
@@ -63,7 +64,7 @@ Còn một cách ở giữa mà nhiều người quên: đun bằng ấm siêu t
 - Bình thủy điện thì hạ mức giữ ấm xuống 70 hoặc 80 độ nếu không cần nước sôi.
 - Đi ngủ hoặc ra khỏi nhà thì rút bình.
 - Cặn trắng bám đáy làm đun lâu hơn. Khoảng một tháng, bạn đun một lần với nước pha giấm rồi tráng kỹ.
-- Đừng cắm ấm siêu tốc chung ổ nối với bếp hay nồi cơm, vì ổ dễ quá tải và nóng lên.
+- Đừng cắm ấm siêu tốc [chung ổ nối](blog/o-cam-dien-bi-nong) với bếp hay nồi cơm, vì ổ dễ quá tải và nóng lên.
 
 ## Hỏi nhanh đáp gọn
 

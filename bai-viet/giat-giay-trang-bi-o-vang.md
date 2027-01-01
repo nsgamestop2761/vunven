@@ -1,9 +1,11 @@
 ---
 tieu_de: Giặt giày trắng bị ố vàng thì bạn làm sao cho trắng lại?
+tieu_de_tim: Giặt giày trắng bị ố vàng thế nào cho trắng lại?
 mo_ta: Vì sao giày trắng bị ố vàng sau khi giặt, cách tẩy bằng bột tẩy oxy, cách phơi bằng giấy trắng trong bóng râm và lỗi cần tránh.
 loai: Dùng và giữ đồ
 anh: assets/img/bia/giat-giay-trang-bi-o-vang.png
-doc_tiep: cach-do-size-giay, cach-ve-sinh-may-giat
+anh_mo_ta: Chiếc giày trắng bị ố vàng và cây bàn chải
+doc_tiep: ao-trang-bi-o-vang, cach-do-size-giay
 ngay: 23/12/2026
 ---
 Giày trắng ố vàng sau khi giặt thường là do xà phòng còn sót lại, nước quá nóng, hoặc phơi ngoài nắng gắt. Với giày vải, bạn bôi một lớp bột tẩy oxy pha sệt, để 2 tới 4 tiếng, chà nhẹ rồi xả thật kỹ, sau đó quấn giấy trắng và phơi trong bóng râm. Còn giày da hoặc da lộn thì đừng ngâm nước.
@@ -27,7 +29,7 @@ Dòng cuối thì khó cứu nhất. Bạn chà được lớp bẩn ở ngoài,
 ## Bạn tẩy giày vải ố vàng theo các bước nào?
 
 1. Tháo dây và lót ra giặt riêng. Dùng bàn chải khô chải hết đất cát ở đế, vì đất gặp nước sẽ ngấm vào vải.
-2. Pha bột tẩy oxy (oxygen bleach) với ít nước ấm cho sệt như kem đánh răng. Thử ở một góc khuất trước.
+2. Pha [bột tẩy oxy (oxygen bleach)](blog/ao-trang-bi-o-vang) với ít nước ấm cho sệt như kem đánh răng. Thử ở một góc khuất trước.
 3. Bôi lên chỗ ố, để 2 tới 4 tiếng. Lớp bột khô lại thì chấm thêm chút nước.
 4. Chà bằng bàn chải mềm theo vòng tròn nhỏ.
 5. Xả nước cho tới khi bóp mặt vải mà không còn bọt. Bước này nên làm lâu hơn bạn nghĩ, vì xà phòng sót chính là thứ làm giày vàng lại.

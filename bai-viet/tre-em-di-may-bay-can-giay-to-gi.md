@@ -1,9 +1,11 @@
 ---
 tieu_de: Trẻ em đi máy bay cần giấy tờ gì, bạn dùng VNeID được không?
+tieu_de_tim: Trẻ em đi máy bay cần giấy tờ gì? Dùng VNeID được không?
 mo_ta: Bé dưới 14 tuổi bay trong nước cần giấy khai sinh, bản sao hay VNeID, bé đi với ông bà thì thêm giấy gì, và bạn soạn hành lý cho bé ra sao.
 loai: Du lịch
 anh: assets/img/bia/tre-em-di-may-bay-can-giay-to-gi.png
-doc_tiep: chat-long-mang-len-may-bay, vali-xach-tay-bao-nhieu-inch
+anh_mo_ta: Giấy khai sinh, hộ chiếu, gấu bông và máy bay
+doc_tiep: chat-long-mang-len-may-bay, vali-xach-tay-bao-nhieu-inch, huong-dan-dat-trip-com
 ngay: 23/12/2026
 ---
 Bé dưới 14 tuổi bay trong nước thì cần giấy khai sinh, bản chính hoặc bản sao có chứng thực. Bản photo thường sẽ không được nhận. Thông tin của bé trong tài khoản VNeID mức 2 của ba mẹ cũng dùng được, nhưng bạn vẫn nên mang theo giấy, phòng khi app hay mạng bị lỗi ở sân bay.
@@ -45,7 +47,7 @@ Bạn mang thêm khai sinh, nhất là khi bé khác họ với người đi cù
 
 - Tã đủ cho cả chuyến, cộng thêm vài miếng phòng khi trễ giờ.
 - Một bộ đồ thay cho bé và một cái áo cho người bế.
-- Sữa, nước và đồ ăn dặm. Bay quốc tế thì phần của bé được miễn mức 100ml, khi có bé đi cùng.
+- Sữa, nước và đồ ăn dặm. Bay quốc tế thì phần của bé được miễn [mức 100ml](blog/chat-long-mang-len-may-bay), khi có bé đi cùng.
 - Khăn mỏng, vì trên máy bay khá lạnh.
 - Món đồ chơi nhỏ, không kêu.
 - Thuốc bé đang dùng, kèm toa.

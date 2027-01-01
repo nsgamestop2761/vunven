@@ -1,9 +1,11 @@
 ---
 tieu_de: Nồi cơm điện bao nhiêu lít thì vừa cho nhà bạn?
+tieu_de_tim: Nồi cơm điện bao nhiêu lít là vừa cho 2, 4, 6 người?
 mo_ta: Nồi cơm điện 1 lít, 1,2 lít hay 1,8 lít nấu được bao nhiêu gạo, hợp với nhà mấy người, và cách tự tính cỡ nồi từ số chén cơm nhà bạn ăn.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/noi-com-dien-bao-nhieu-lit.png
-doc_tiep: noi-chien-khong-dau-bao-nhieu-lit, o-tro-can-mua-nhung-gi
+anh_mo_ta: Nồi cơm điện lớn, nồi cơm điện nhỏ và chén cơm
+doc_tiep: noi-chien-khong-dau-bao-nhieu-lit, bep-tu-va-bep-hong-ngoai
 ngay: 23/12/2026
 ---
 Ở một mình hoặc hai người ăn ít thì nồi 1 lít trở xuống là vừa. Nhà 2 tới 4 người thì bạn chọn 1,2 tới 1,5 lít, còn nhà 4 tới 6 người thì chọn 1,8 lít. Mình chọn theo lượng gạo thật sự nấu mỗi bữa, không nhất thiết phải mua dư ra một cỡ.

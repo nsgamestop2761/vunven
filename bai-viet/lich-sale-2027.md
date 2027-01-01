@@ -4,8 +4,10 @@ tieu_de_tim: Lịch sale 2027 của Shopee, Lazada, TikTok Shop
 mo_ta: Các ngày sale lớn trong năm 2027 kèm thứ trong tuần, món nào nên chờ, món nào bạn mua luôn, và cách biết giá sale có rẻ thật hay không.
 loai: Mua khôn
 ngay: 23/12/2026
+cap_nhat: 02/01/2027
 anh: assets/img/bia/lich-sale-2027.png
-doc_tiep: cach-bot-mua-sam-linh-tinh, qua-tet-bieu-bo-me
+anh_mo_ta: Tờ lịch có một ngày được tô vàng và thẻ giảm giá
+doc_tiep: khong-dung-duoc-ma-giam-gia-shopee, combo-co-re-hon-khong, qua-tet-bieu-bo-me, li-xi-tet-bao-nhieu
 ---
 Các sàn đều có sale vào ngày đôi mỗi tháng, riêng Shopee còn có thêm đợt giữa tháng và đợt khoảng ngày 25. Hai đợt lớn thường là 11.11 và 12.12. Nếu món cần mua có giá vài triệu và nhà bạn chưa gấp thì chờ mấy đợt đó là hợp lý, còn món vài chục nghìn thì không cần chờ.
 
@@ -17,7 +19,7 @@ Mình ghép bảng này từ [lịch của Shopee Blog](https://shopee.vn/blog/u
 
 | Ngày chính | Đợt sale | Hợp để mua |
 | --- | --- | --- |
-| 01/01, thứ Sáu | Shopee, 1.1 đầu năm | Quần áo Tết, đồ trang trí |
+| 01/01, thứ Sáu | Shopee, 1.1 đầu năm (đã qua) | Quần áo Tết, đồ trang trí |
 | 15/01, thứ Sáu | Shopee, 15.1 (chạy từ 26/12 tới 17/01) | Quà biếu gửi đi xa |
 | 25/01, thứ Hai | Shopee, 25.1 (chạy từ 18/01) | Đồ khô, bánh kẹo |
 | 03/03, thứ Tư | Các sàn, 3.3 | Quà 8/3 |
@@ -32,7 +34,7 @@ Cột cuối là gợi ý của mình về món nên mua vào dịp đó, không
 
 ## Bạn muốn hàng tới trước Tết thì đặt lúc nào?
 
-Mùng 1 Tết năm 2027 là ngày 06/02. Lúc mình viết bài thì chưa thấy bên giao hàng nào công bố lịch nghỉ Tết 2027. Hai trang [Viettel Store](https://viettelstore.vn/tin-tuc/shipper-ngay-may-nghi-tet-2027) và [Khuyến Mãi Đặc Biệt](https://khuyenmaidacbiet.com/landing-page/lich-sale-shopee-thang-1-2027) dự đoán theo lịch năm trước, và đều khuyên nên đặt xong trước khoảng 27 hoặc 28/01. Nếu gửi quà về tỉnh xa thì bạn chừa ra thêm vài ngày nữa cho chắc.
+Mùng 1 Tết năm 2027 là ngày 06/02. Tới [cuối tháng 12/2026](https://supership.vn/tin-tuc/lich-nghi-tet-2027-don-vi-van-chuyen.html) thì các bên giao hàng lớn vẫn chưa công bố lịch nghỉ Tết. Hai trang [Viettel Store](https://viettelstore.vn/tin-tuc/shipper-ngay-may-nghi-tet-2027) và [Khuyến Mãi Đặc Biệt](https://khuyenmaidacbiet.com/landing-page/lich-sale-shopee-thang-1-2027) dự đoán theo lịch năm trước, và đều khuyên nên đặt xong trước khoảng 27 hoặc 28/01. Nếu [gửi quà về tỉnh xa](blog/qua-tet-bieu-bo-me) thì bạn chừa ra thêm vài ngày nữa cho chắc.
 
 Shopee vẫn mở bán trong mấy ngày Tết, từ 04/02 tới 10/02. Tuy vậy, đơn đặt lúc đó nhiều khả năng phải chờ tới sau mùng 5 mới được giao, vì các bên vận chuyển thường nghỉ tới lúc ấy.
 
@@ -43,11 +45,11 @@ Mấy món này không đi theo ngày đôi nhiều như quần áo. Nhìn lại
 - **Trước Tết.** Giữa tháng 2/2026, [Vietstock](https://vietstock.vn/2026/02/dien-may-cuoi-nam-xa-hang-giam-gia-toi-60-van-vang-khach-4265-1402657.htm) ghi nhận một chiếc máy lạnh 1 HP ở Điện Máy Xanh từ hơn 8,5 triệu xuống còn khoảng 4,99 triệu.
 - **Giữa năm.** Cuối [tháng 7/2026](https://vietstock.vn/2026/07/dien-may-xa-kho-giua-nam-tu-lanh-chi-hon-35-trieu-dong-tivi-giam-gia-50-4265-1471270.htm), tivi, tủ lạnh và máy lạnh được xả kho, có chiếc tivi 50 inch giảm gần một nửa.
 
-Vậy nên nếu nhà đang tính mua máy lạnh cho mùa nóng thì bạn hỏi giá từ trước Tết, đừng để tới tháng 4 mới mua. Năm sau chưa chắc giảm y như vậy, nên cứ coi đây là lúc nên bắt đầu dò giá. Gặp hàng xả kho thì bạn nhớ hỏi thêm ba điều: đây có phải hàng trưng bày không, còn bảo hành mấy năm, và giá đã gồm công lắp đặt chưa.
+Vậy nên nếu nhà đang tính [mua máy lạnh](blog/may-lanh-1hp-cho-phong-bao-nhieu-m2) cho mùa nóng thì bạn hỏi giá từ trước Tết, đừng để tới tháng 4 mới mua. Năm sau chưa chắc giảm y như vậy, nên cứ coi đây là lúc nên bắt đầu dò giá. Gặp hàng xả kho thì bạn nhớ hỏi thêm ba điều: đây có phải hàng trưng bày không, còn bảo hành mấy năm, và giá đã gồm công lắp đặt chưa.
 
 ## Làm sao bạn biết giá sale là rẻ thật?
 
-1. Ngay hôm nay, bạn chụp lại giá của món đang muốn mua, nhớ chụp cả giá sau khi áp mã.
+1. Ngay hôm nay, bạn chụp lại giá của món đang muốn mua, nhớ chụp cả giá sau khi [áp mã](blog/khong-dung-duoc-ma-giam-gia-shopee).
 2. Trước đợt sale một hai tuần, chụp thêm lần nữa.
 3. Tới ngày sale, so số tiền cuối cùng phải trả, tính luôn phí giao hàng.
 4. Nếu chỉ rẻ hơn vài nghìn đồng thì bạn không cần thức tới nửa đêm.
@@ -64,6 +66,6 @@ Bạn đừng so với giá gạch ngang, vì giá đó là do shop tự ghi. Co
 
 **Đợt nào rẻ nhất trong năm?** Giao Hàng Nhanh gọi 11.11 là đợt lớn nhất của Shopee. Nhưng đợt lớn nhất chưa chắc là lúc món của bạn rẻ nhất, vì mỗi shop giảm một kiểu.
 
-**Sale 1.1 có đáng để bạn chờ không?** Đáng, nếu đang cần đồ Tết, vì đặt lúc đó thì hàng còn kịp tới và còn kịp đổi. Còn món không gấp thì bạn đợi 3.3 hay 6.6 cũng được.
+**Lỡ đợt 1.1 rồi thì bạn mua đồ Tết lúc nào?** Shopee còn đợt 15.1 chạy tới 17/01 và đợt 25.1 chạy từ 18/01. Cần gửi đi xa thì bạn đặt ở đợt 15.1, vì hàng còn kịp tới và còn kịp đổi. Món không gấp thì mình đợi 3.3 hay 6.6 cũng được.
 
 **Bạn săn mã lúc mấy giờ?** Với Shopee, Giao Hàng Nhanh ghi các khung hay có giá tốt là 0 giờ, 9 giờ, 12 giờ, 18 giờ và 21 giờ. Mỗi đợt có thể đổi giờ, nên bạn xem lại trong app và bỏ sẵn món vào giỏ từ hôm trước.

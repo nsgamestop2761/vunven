@@ -4,9 +4,10 @@ mo_ta: Vì sao Shopee cần số CCCD của bạn, đơn dưới 1 triệu có m
 loai: Mua online an toàn
 ngay: 23/12/2026
 anh: assets/img/bia/mua-hang-quoc-te-shopee.png
-doc_tiep: quay-video-mo-hang, cach-nhan-biet-shop-lua-dao
+anh_mo_ta: Máy bay chở hàng bay quanh quả địa cầu tới thùng hàng
+doc_tiep: bang-size-quan-ao-trung-quoc, shopee-giao-hang-cham, quay-video-mo-hang
 ---
-Khi mua hàng quốc tế trên Shopee, bạn phải nhập số CCCD một lần, chờ hàng khoảng 7 tới 15 ngày, và vẫn có 15 ngày để yêu cầu trả hàng giống như đơn trong nước. Với đơn dưới 1 triệu, hiện nay người mua vẫn phải chịu thuế giá trị gia tăng.
+Khi mua hàng quốc tế trên Shopee, bạn phải nhập số CCCD một lần, chờ hàng khoảng 7 tới 15 ngày, và vẫn có 15 ngày để [yêu cầu trả hàng](blog/cach-tra-hang-hoan-tien-shopee) giống như đơn trong nước. Với đơn dưới 1 triệu, hiện nay người mua vẫn phải chịu thuế giá trị gia tăng.
 
 {{hinh:hang-quoc-te-duong-di}}
 
@@ -60,8 +61,8 @@ Cũng vì vậy mà với đơn quốc tế, bạn càng nên quay video lúc m�
 
 ## Những món nào bạn nên mua trong nước?
 
-- Đồ điện cần bảo hành thì nên mua trong nước, vả lại còn phải xem phích cắm có hợp với ổ điện nhà mình không.
-- Giày và quần áo ôm người thì dễ chọn sai cỡ, mà việc đổi cỡ với shop nước ngoài lại mất rất nhiều thời gian.
+- Đồ điện [cần bảo hành](blog/bao-hanh-do-mua-online) thì nên mua trong nước, vả lại còn phải xem phích cắm có hợp với ổ điện nhà mình không.
+- Giày và quần áo ôm người thì [dễ chọn sai cỡ](blog/bang-size-quan-ao-trung-quoc), mà việc đổi cỡ với shop nước ngoài lại mất rất nhiều thời gian.
 - Mỹ phẩm, đồ ăn và đồ cho em bé mà gửi từ xa thì khó biết rõ nguồn gốc.
 - Món nào cần trong vòng hai tuần tới thì bạn cũng đừng chọn hàng quốc tế.
 

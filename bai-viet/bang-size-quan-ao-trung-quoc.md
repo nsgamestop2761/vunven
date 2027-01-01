@@ -4,6 +4,7 @@ tieu_de_tim: Bảng size quần áo Trung Quốc: đọc số 160/84A thế nào
 mo_ta: Size quần áo Trung Quốc nhỏ hơn size Việt Nam ra sao, 160/84A nghĩa là gì, đổi cân Trung Quốc sang kg, và cách bạn chọn size cho khỏi phải đổi.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/bang-size-quan-ao-trung-quoc.png
+anh_mo_ta: Áo thun đỏ cỡ XL, bảng size S M L XL và cây thước dây
 doc_tiep: mua-hang-quoc-te-shopee, cach-nhan-biet-danh-gia-ao-tren-shopee
 ngay: 23/12/2026
 ---

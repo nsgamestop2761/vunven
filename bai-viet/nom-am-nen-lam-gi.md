@@ -1,9 +1,11 @@
 ---
 tieu_de: Nhà bị nồm ẩm, bạn bật điều hoà chế độ nào và nên tránh gì?
+tieu_de_tim: Nhà bị nồm ẩm nên làm gì, bật điều hoà chế độ nào?
 mo_ta: Trời nồm thì bạn đóng kín cửa, bật chế độ Dry và lau bằng khăn khô. Vì sao không nên mở cửa hay bật quạt, nồm kéo dài tới tháng mấy, giữ đồ sao khỏi mốc.
 loai: Dùng và giữ đồ
 anh: assets/img/bia/nom-am-nen-lam-gi.png
-doc_tiep: may-lanh-1hp-cho-phong-bao-nhieu-m2, binh-giu-nhiet-bi-hoi
+anh_mo_ta: Cửa sổ đọng nước trong ngày nồm, ẩm kế và máy hút ẩm
+doc_tiep: may-loc-khong-khi-co-can-khong, thot-go-bi-moc, may-lanh-1hp-cho-phong-bao-nhieu-m2
 ngay: 23/12/2026
 ---
 Khi trời nồm, bạn đóng kín cửa rồi bật điều hoà ở chế độ Dry, là chế độ có hình giọt nước trên điều khiển. Sàn đã ướt thì lau bằng khăn khô. Hai việc nên tránh là mở cửa cho thoáng và bật quạt cho mau khô, vì cả hai đều đưa thêm hơi ẩm tới mặt sàn đang lạnh.

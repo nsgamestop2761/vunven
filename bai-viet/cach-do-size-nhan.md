@@ -1,9 +1,11 @@
 ---
 tieu_de: Cách đo size nhẫn tại nhà khi bạn không ra tiệm được
+tieu_de_tim: Cách đo size nhẫn tại nhà bằng giấy và thước
 mo_ta: Đo size nhẫn bằng giấy, bằng thước hoặc bằng nhẫn có sẵn, đổi chu vi ra đường kính, và cách bạn đo lén size nhẫn của người yêu mà không bị lộ.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/cach-do-size-nhan.png
-doc_tiep: qua-8-3-cho-me, cach-nhan-biet-shop-lua-dao
+anh_mo_ta: Chiếc nhẫn có mũi tên chỉ đường kính trong, dải giấy và cây thước
+doc_tiep: bac-bi-den-lam-sao-cho-sang, cach-do-size-giay, qua-8-3-cho-me
 ngay: 23/12/2026
 ---
 Bạn quấn một dải giấy quanh gốc ngón tay, đánh dấu chỗ hai đầu gặp nhau, đo chiều dài rồi chia cho 3,14 là ra đường kính nhẫn. Có sẵn một chiếc nhẫn đeo vừa thì còn dễ hơn, chỉ cần đo bề ngang bên trong của nó. Khi đặt hàng, mình đưa cho shop số milimét chứ đừng chỉ đưa số size, vì mỗi nơi đánh số một kiểu.
@@ -34,7 +36,7 @@ Chia chu vi cho 3,14. Mình tính sẵn vài mức hay gặp:
 | 60mm | 19,1mm |
 | 63mm | 20,1mm |
 
-Mình không ghi kèm số size Việt Nam, vì bảng của các tiệm lệch nhau. Cùng một đường kính mà shop này ghi số này, shop kia ghi số khác, còn hàng nước ngoài thì hay dùng size Mỹ hoặc Hồng Kông. Bạn mở đúng bảng của shop đang định mua rồi dò theo đường kính, vậy là khỏi nhầm.
+Mình không ghi kèm số size Việt Nam, vì bảng của các tiệm lệch nhau. Cùng một đường kính mà shop này ghi số này, shop kia ghi số khác, còn [hàng nước ngoài](blog/mua-hang-quoc-te-shopee) thì hay dùng size Mỹ hoặc Hồng Kông. Bạn mở đúng bảng của shop đang định mua rồi dò theo đường kính, vậy là khỏi nhầm.
 
 ## Có nhẫn cũ thì bạn đo cách nào cho nhanh?
 
@@ -67,4 +69,4 @@ Mình không khuyên đoán size theo chiều cao, cân nặng. Hai người cù
 
 **Nằm giữa hai size thì lấy cỡ nào?** Lấy cỡ lớn hơn nếu khớp ngón to hoặc nhẫn bản rộng. Còn ngón thuôn thì bạn lấy cỡ nhỏ hơn cho khỏi tuột.
 
-**Mua về bị chật hoặc rộng thì có sửa được không?** Nhẫn trơn bằng bạc, bằng vàng thì tiệm thường nới hoặc thu được một chút. Nhẫn đính đá quanh vòng, nhẫn thép hoặc titan thì rất khó sửa, nên mình hỏi chuyện đổi size trước khi mua.
+**Mua về bị chật hoặc rộng thì có sửa được không?** Nhẫn trơn [bằng bạc](blog/bac-bi-den-lam-sao-cho-sang), bằng vàng thì tiệm thường nới hoặc thu được một chút. Nhẫn đính đá quanh vòng, nhẫn thép hoặc titan thì rất khó sửa, nên mình hỏi chuyện đổi size trước khi mua.

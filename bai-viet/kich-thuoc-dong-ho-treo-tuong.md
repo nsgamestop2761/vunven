@@ -1,11 +1,12 @@
 ---
 tieu_de: Bạn nên chọn kích thước đồng hồ treo tường bao nhiêu cho phòng khách?
-tieu_de_tim: Kích thước đồng hồ treo tường bao nhiêu cho phòng khách?
+tieu_de_tim: Kích thước đồng hồ treo tường bao nhiêu thì hợp phòng khách?
 mo_ta: Đồng hồ treo tường 20cm có nhỏ quá không, bạn ngồi cách tường 3m thì cần cỡ nào, và treo cao bao nhiêu cho dễ nhìn. Có bảng chọn theo khoảng cách.
 loai: Chọn cỡ, chọn loại
 ngay: 23/12/2026
 anh: assets/img/bia/kich-thuoc-dong-ho-treo-tuong.png
-doc_tiep: o-tro-can-mua-nhung-gi, qua-tet-bieu-bo-me
+anh_mo_ta: Đồng hồ treo tường 40cm phía trên ghế sofa
+doc_tiep: qua-tet-bieu-bo-me, o-tro-can-mua-nhung-gi
 ---
 Bình thường thì phòng khách hợp với đồng hồ từ khoảng 30cm trở lên, nếu ngồi gần và mảng tường nhỏ thì 25cm vẫn vừa. Còn đồng hồ 20cm sẽ hợp hơn với phòng ngủ, bếp, hành lang hoặc góc làm việc, vì ở những chỗ đó bạn đứng gần và mảng tường cũng nhỏ.
 

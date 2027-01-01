@@ -4,10 +4,11 @@ tieu_de_tim: Mang đồ ăn lên máy bay được không? Nước mắm, sầu 
 mo_ta: Đồ ăn nào được xách tay, món nào phải ký gửi, nước mắm và sầu riêng được bao nhiêu, đóng gói ra sao để không bị giữ lại ở sân bay.
 loai: Du lịch
 anh: assets/img/bia/mang-do-an-len-may-bay.png
+anh_mo_ta: Hộp đồ ăn được phép mang và chai nước mắm bị đánh dấu X, phía trên có máy bay
 doc_tiep: chat-long-mang-len-may-bay, banh-chung-de-duoc-bao-lau, vali-xach-tay-bao-nhieu-inch
 ngay: 23/12/2026
 ---
-Bay trong nước thì bạn mang được phần lớn đồ ăn, nhất là đồ khô, bánh kẹo và đồ gói kín không mùi. Nước mắm, mắm và sầu riêng thì nên ký gửi, có giới hạn số lượng và phải gói rất kỹ. Bay ra nước ngoài thì khó hơn nhiều, vì mỗi nước có danh sách cấm riêng, và thịt với trái cây tươi là hai thứ hay bị giữ nhất.
+Bay trong nước thì bạn mang được phần lớn đồ ăn, nhất là đồ khô, bánh kẹo và đồ gói kín không mùi. Nước mắm, mắm và sầu riêng thì nên [ký gửi](blog/vali-xach-tay-bao-nhieu-inch), có giới hạn số lượng và phải gói rất kỹ. Bay ra nước ngoài thì khó hơn nhiều, vì mỗi nước có danh sách cấm riêng, và thịt với trái cây tươi là hai thứ hay bị giữ nhất.
 
 {{hinh:do-an-xach-hay-gui}}
 
@@ -24,13 +25,13 @@ Bảng này theo hướng dẫn của [Vietnam Airlines](https://www.vietnamairl
 | Thịt tươi, hải sản, rau quả tươi | Hỏi hãng trước, không nên xách tay |
 | Rượu trên 70 độ | Không được mang |
 
-Bánh chưng, bánh tét không được nhắc tên. Trang quy định của hãng viết là không giới hạn loại thực phẩm, trừ món có mùi, nên mình hiểu là được mang khi bay trong nước. Bánh khá nặng, một cặp có thể hơn 2kg, bạn nhớ tính vào số ký xách tay.
+[Bánh chưng, bánh tét](blog/banh-chung-de-duoc-bao-lau) không được nhắc tên. Trang quy định của hãng viết là không giới hạn loại thực phẩm, trừ món có mùi, nên mình hiểu là được mang khi bay trong nước. Bánh khá nặng, một cặp có thể hơn 2kg, bạn nhớ tính vào số ký xách tay.
 
 ## Nước mắm và sầu riêng thì bạn mang được bao nhiêu?
 
 [Quy định hành lý có mùi](https://www.vietnamairlines.com/hk/vi/travel-information/baggage/restricted-baggage/ordor-baggage) của Vietnam Airlines ghi mỗi khách được:
 
-- Tối đa 3 lít hoặc 3kg nước mắm, mắm và chất lỏng có mùi khác.
+- Tối đa 3 lít hoặc 3kg nước mắm, mắm và [chất lỏng](blog/chat-long-mang-len-may-bay) có mùi khác.
 - Tối đa 5kg sầu riêng hoặc món có mùi khác.
 - Không nhận trên máy bay ATR72, là loại máy bay cánh quạt nhỏ hay bay tới vài sân bay ngắn.
 

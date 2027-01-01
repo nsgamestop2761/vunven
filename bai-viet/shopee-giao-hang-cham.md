@@ -4,7 +4,8 @@ tieu_de_tim: Shopee giao hàng chậm thì phải làm sao?
 mo_ta: Đơn Shopee bao lâu thì tới, đơn kẹt ở từng bước thì làm gì, cách hối giao, nhận voucher giao trễ và lấy lại tiền khi hàng không tới.
 loai: Mua online an toàn
 anh: assets/img/bia/shopee-giao-hang-cham.png
-doc_tiep: cach-tra-hang-hoan-tien-shopee, gia-shipper-goi-dien, kiem-tra-hang-truoc-khi-nhan
+anh_mo_ta: Xe giao hàng đang chạy và chiếc đồng hồ
+doc_tiep: khong-dat-hang-nhung-van-giao, cach-tra-hang-hoan-tien-shopee, gia-shipper-goi-dien
 ngay: 23/12/2026
 ---
 Trước hết bạn mở đơn ra xem ngày nhận hàng dự kiến, chưa tới ngày đó thì cứ chờ. Đã quá ngày thì xem đơn đang kẹt ở shop, ở kho hay ở shipper, vì mỗi chỗ có một cách xử lý. Tiền vẫn an toàn: hàng không tới thì mình gửi yêu cầu hoàn tiền với lý do “Chưa nhận được hàng”.
@@ -22,7 +23,7 @@ Trước hết bạn mở đơn ra xem ngày nhận hàng dự kiến, chưa t�
 | Nhanh | 1 tới 4 ngày |
 | Hàng cồng kềnh | 2 tới 5 ngày |
 
-Hàng từ nước ngoài thì lâu hơn hẳn và không tính theo bảng này. Dịp sale 12.12 hoặc gần Tết thì mình nên cộng thêm vài ngày, nhất là khi gửi liên tỉnh.
+[Hàng từ nước ngoài](blog/mua-hang-quoc-te-shopee) thì lâu hơn hẳn và không tính theo bảng này. [Dịp sale 12.12](blog/lich-sale-2027) hoặc gần Tết thì mình nên cộng thêm vài ngày, nhất là khi gửi liên tỉnh.
 
 ## Đơn của bạn đang kẹt ở bước nào?
 

@@ -4,7 +4,8 @@ tieu_de_tim: Mua combo có rẻ hơn không? Cách tính giá từng món
 mo_ta: Cách chia giá combo ra từng món, tính giá theo gram hoặc mililit, và ba kiểu combo nhìn rẻ mà bạn lại trả nhiều tiền hơn.
 loai: Mua khôn
 anh: assets/img/bia/combo-co-re-hon-khong.png
-doc_tiep: cach-bot-mua-sam-linh-tinh, lich-sale-2027
+anh_mo_ta: Ba hộp buộc chung thành combo so với một hộp mua lẻ
+doc_tiep: lich-sale-2027, khong-dung-duoc-ma-giam-gia-shopee, cach-bot-mua-sam-linh-tinh
 ngay: 23/12/2026
 ---
 Combo thường chỉ rẻ hơn khi bạn dùng gần hết những món trong đó. Cách tính nhanh là lấy giá combo chia cho số món mình thật sự cần, rồi so với giá mua lẻ. Ví dụ combo 3 chai giá 240.000₫ mà chỉ dùng kịp 2 chai thì mỗi chai là 120.000₫, chứ không phải 80.000₫ như trên quảng cáo. Mua lẻ dưới 120.000₫ một chai thì mua lẻ vẫn lợi hơn.
@@ -22,7 +23,7 @@ Mốc 10% là mình tự đặt cho dễ quyết, bạn có thể chọn số kh
 
 ## Ví dụ cụ thể thì tính ra sao?
 
-Một combo chăm da giá 450.000₫ gồm sữa rửa mặt, toner, serum và mặt nạ. Các con số này mình đặt ra để làm mẫu:
+Một combo chăm da giá 450.000₫ gồm [sữa rửa mặt, toner, serum](blog/thu-tu-skincare-sang-toi) và mặt nạ. Các con số này mình đặt ra để làm mẫu:
 
 | Món | Giá lẻ | Bạn có cần không? |
 | --- | --- | --- |

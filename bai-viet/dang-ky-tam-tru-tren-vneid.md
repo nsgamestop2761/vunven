@@ -1,12 +1,15 @@
 ---
 tieu_de: Đăng ký tạm trú trên VNeID khi ở trọ, bạn cần giấy tờ gì?
-mo_ta: Ở trọ bao lâu thì phải đăng ký tạm trú, các bước làm trên VNeID, giấy tờ, tiền phải trả, mấy ngày có kết quả, và chủ trọ không hợp tác thì bạn làm sao.
+tieu_de_tim: Đăng ký tạm trú trên VNeID: giấy tờ, lệ phí năm 2027
+mo_ta: Ở trọ bao lâu thì phải đăng ký tạm trú, các bước trên VNeID, giấy tờ cần có, lệ phí từ tháng 1/2027, và chủ trọ không chịu xác nhận thì bạn làm sao.
 loai: Ở trọ
 anh: assets/img/bia/dang-ky-tam-tru-tren-vneid.png
-doc_tiep: dat-coc-phong-tro, o-tro-can-mua-nhung-gi
+anh_mo_ta: Ngôi nhà và điện thoại đang mở hồ sơ đăng ký tạm trú
+doc_tiep: dat-coc-phong-tro, chuyen-tro-can-lam-gi, tien-dien-phong-tro-tinh-sao
 ngay: 23/12/2026
+cap_nhat: 02/01/2027
 ---
-Bạn ở trọ từ 30 ngày trở lên, ngoài xã hoặc phường mình đăng ký thường trú, thì phải đăng ký tạm trú. Làm trên VNeID cần tài khoản mức 2, hợp đồng thuê phòng và số căn cước của chủ nhà để họ xác nhận. Nộp qua app này thì bạn có thể được miễn lệ phí tới hết ngày 28/02/2027, còn không thuộc diện miễn thì trả 7.000₫. Theo quy định thì có kết quả trong 3 ngày làm việc kể từ khi hồ sơ hợp lệ.
+Bạn ở trọ từ 30 ngày trở lên, ngoài xã hoặc phường mình đăng ký thường trú, thì phải đăng ký tạm trú. Làm trên VNeID cần tài khoản mức 2, hợp đồng thuê phòng và số căn cước của chủ nhà để họ xác nhận. Từ nay tới hết ngày 28/02/2027, người có tài khoản mức 2 và đủ điều kiện thì được miễn lệ phí, còn không thuộc diện miễn thì trả 7.000₫. Theo quy định thì có kết quả trong 3 ngày làm việc kể từ khi hồ sơ hợp lệ.
 
 {{hinh:tam-tru-bon-buoc}}
 
@@ -43,7 +46,7 @@ Tên nút có thể đổi khi app cập nhật. Không quen dùng điện tho�
 | Nộp online, khi không thuộc diện miễn | 7.000₫ |
 | Tại công an phường, xã | 15.000₫ |
 
-Chuyện miễn lệ phí có hai giai đoạn. Tới hết ngày 31/12/2026, hồ sơ nộp trên VNeID được miễn theo [Thông tư 29/2026/TT-BTC](https://lsvn.vn/mien-le-phi-dang-ky-cu-tru-khi-thuc-hien-qua-vneid-tu-01-4-2026-a171048.html). Từ ngày 01/01/2027 tới hết ngày 28/02/2027, người có tài khoản mức 2 và đủ điều kiện về giấy tờ trên VNeID vẫn được miễn, theo [Thông tư 117/2026/TT-BTC](https://lsvn.vn/nguoi-dan-co-tai-khoan-vneid-cap-do-2-duoc-huong-nhieu-quyen-loi-a183270.html). Từ ngày 01/03/2027 thì trở lại mức thu bình thường, trừ khi có quy định mới.
+Đợt miễn lệ phí chung cho hồ sơ nộp trên VNeID đã [hết vào ngày 31/12/2026](https://lsvn.vn/mien-le-phi-dang-ky-cu-tru-khi-thuc-hien-qua-vneid-tu-01-4-2026-a171048.html). Bây giờ còn áp dụng [Thông tư 117/2026/TT-BTC](https://lsvn.vn/nguoi-dan-co-tai-khoan-vneid-cap-do-2-duoc-huong-nhieu-quyen-loi-a183270.html), miễn cho công dân Việt Nam có tài khoản mức 2 và đủ điều kiện theo quy định, tới hết ngày 28/02/2027. Từ ngày 01/03/2027 thì trở lại mức thu bình thường, trừ khi có quy định mới.
 
 Cách nào thì cũng 3 ngày làm việc, và mỗi lần đăng ký được ở tối đa 2 năm, hết thì gia hạn.
 
@@ -55,7 +58,7 @@ Ba ngày là tính từ lúc hồ sơ hợp lệ. Hồ sơ hay bị trả lại 
 
 Nhiều người ngại vì sợ liên quan tới thuế, hoặc vì phòng chưa khai báo. Bạn nói với họ là việc này mình tự làm hết trên điện thoại, họ chỉ cần bấm xác nhận.
 
-Nếu họ vẫn từ chối, bạn mang hợp đồng thuê ra công an phường, xã nơi đang ở để hỏi. Trước khi đặt cọc một phòng mới thì mình nên hỏi câu này luôn: “Anh chị có xác nhận tạm trú cho em không?”. Có thì nhờ ghi vào hợp đồng.
+Nếu họ vẫn từ chối, bạn mang hợp đồng thuê ra công an phường, xã nơi đang ở để hỏi. Trước khi [đặt cọc một phòng mới](blog/dat-coc-phong-tro) thì mình nên hỏi câu này luôn: “Anh chị có xác nhận tạm trú cho em không?”. Có thì nhờ ghi vào hợp đồng.
 
 Công an và ngân hàng không gọi điện để “kích hoạt tạm trú” hay bắt cài app lạ. Ai gửi link kêu bạn làm qua đó thì đừng bấm, chỉ dùng app VNeID tải từ App Store hoặc Google Play.
 

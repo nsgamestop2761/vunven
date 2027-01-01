@@ -1,9 +1,11 @@
 ---
 tieu_de: Chảo chống dính bị tróc có độc không, khi nào bạn nên bỏ?
+tieu_de_tim: Chảo chống dính bị tróc có độc không, khi nào nên bỏ?
 mo_ta: Chảo chống dính bị trầy, bị tróc thì còn dùng được không, lỡ nuốt phải mảnh tróc có sao không, và cách bạn dùng chảo cho bền hơn 2 năm.
 loai: Dùng và giữ đồ
 anh: assets/img/bia/chao-chong-dinh-khi-nao-nen-bo.png
-doc_tiep: inox-304-va-316, noi-chien-khong-dau-bao-nhieu-lit
+anh_mo_ta: Chảo chống dính bị trầy và tróc lớp phủ, có dấu cảnh báo
+doc_tiep: bep-tu-va-bep-hong-ngoai, inox-304-va-316, noi-chien-khong-dau-bao-nhieu-lit
 ngay: 23/12/2026
 ---
 Chảo chống dính đã bong tróc thì bạn nên thay. Lỡ nuốt phải vài mảnh nhỏ thì chưa cần hoảng, vì chúng gần như đi thẳng qua đường tiêu hoá. Chuyện đáng ngại hơn là để chảo không trên lửa lớn, vì lớp phủ bị nóng quá mức sẽ toả ra khói có hại.
@@ -51,7 +53,7 @@ Chảo mới mua thì mình rửa sạch, lau khô rồi thoa một lớp dầu 
 | Inox | Áp chảo, nấu nước xốt | Phải làm nóng đúng cách mới không dính |
 | Gang | Bít tết, món cần lửa lớn | Nặng, phải lau khô và thoa dầu |
 
-Nhà nấu ăn đơn giản thì một chảo chống dính 24 tới 26cm cho trứng, cá và một chảo inox hoặc gang cho món lửa lớn là đủ. Bạn không cần mua cả bộ.
+Nhà nấu ăn đơn giản thì một chảo chống dính 24 tới 26cm cho trứng, cá và một [chảo inox](blog/inox-304-va-316) hoặc gang cho món lửa lớn là đủ. Bạn không cần mua cả bộ.
 
 ## Hỏi nhanh đáp gọn
 

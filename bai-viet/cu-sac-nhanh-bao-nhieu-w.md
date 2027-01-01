@@ -1,9 +1,11 @@
 ---
 tieu_de: Củ sạc nhanh bao nhiêu W là đủ cho điện thoại và laptop của bạn?
+tieu_de_tim: Củ sạc nhanh bao nhiêu W là đủ cho điện thoại, laptop?
 mo_ta: Điện thoại cần củ sạc 20W, 30W hay 45W, laptop cần bao nhiêu W, sạc củ lớn có hại pin không, và cách bạn đọc chữ PD, PPS trên củ sạc.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/cu-sac-nhanh-bao-nhieu-w.png
-doc_tiep: sac-du-phong-di-may-bay, o-cam-dien-bi-nong
+anh_mo_ta: Củ sạc nhanh đang cắm dây vào điện thoại
+doc_tiep: sac-du-phong-di-may-bay, o-cam-dien-bi-nong, tai-nghe-chong-on-co-dang-mua-khong
 ngay: 23/12/2026
 ---
 Chỉ sạc điện thoại thì củ 20 tới 30W là đủ cho đa số máy. Muốn dùng một củ cho cả điện thoại lẫn laptop văn phòng thì bạn chọn loại 65W có chữ PD. Củ sạc to hơn mức máy cần không làm hại pin, vì chính cái máy quyết định nó lấy bao nhiêu điện.
@@ -47,7 +49,7 @@ Có, nhiều khi sạc chậm là do dây chứ không phải do củ. Dây USB-
 1. **Không có tên hãng, không ghi thông số Output.** Củ quá nhẹ so với kích thước cũng đáng ngại.
 2. **Ghi 100W mà giá chỉ vài chục nghìn.**
 3. **Củ nóng tới mức không cầm được khi đang sạc.** Ấm thì bình thường, nóng rát tay thì rút ra và ngưng dùng.
-4. **Chân cắm lỏng.** Cắm vào mà lúc lắc thì dễ xẹt điện, nhất là ổ điện cũ ở phòng trọ.
+4. **Chân cắm lỏng.** Cắm vào mà lúc lắc thì dễ xẹt điện, nhất là [ổ điện cũ ở phòng trọ](blog/o-cam-dien-bi-nong).
 
 Đi nước ngoài thì mình xem thêm dòng “Input”. Ghi 100-240V là dùng được ở hầu hết các nước, chỉ cần thêm đầu chuyển.
 

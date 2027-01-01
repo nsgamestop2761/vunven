@@ -1,14 +1,16 @@
 ---
 tieu_de: Quà 8/3 cho mẹ, cho vợ, cho người yêu: bạn chọn sao?
+tieu_de_tim: Quà 8/3 cho mẹ, vợ, người yêu: chọn sao cho đúng ý?
 mo_ta: Chọn quà 8/3 theo điều người ta hay nói, từ mức không tốn tiền tới vài trăm nghìn. Bài có lịch đặt online để quà của bạn tới kịp ngày.
 loai: Chọn đồ
 ngay: 23/12/2026
 anh: assets/img/bia/qua-8-3-cho-me.png
-doc_tiep: qua-tet-bieu-bo-me, quay-video-mo-hang
+anh_mo_ta: Bó hoa tulip và hộp quà nhỏ cho ngày 8/3
+doc_tiep: cach-do-size-nhan, qua-tet-bieu-bo-me, kich-thuoc-dong-ho-treo-tuong
 ---
 Bạn hãy thử nhớ lại xem trong tháng này người đó đã than câu gì, chẳng hạn như “đồng hồ của mẹ hết pin rồi” hay “đứng bếp hoài mỏi cổ quá”. Mua đúng món liên quan tới câu đó thì gần như không chọn sai.
 
-Mình có đọc được hai câu chuyện mà mình rất thích. Trong chuyện thứ nhất, một người chồng [mua quà từ trước đó vài ngày](https://tuoitre.vn/khi-tang-hoa-qua-trong-ngay-8-3-la-nghia-vu-20240307092417274.htm), và anh biết đồng hồ của vợ đã hết pin, biết cả cỡ giày của vợ. Trong chuyện thứ hai, một người mẹ [đứng sờ tấm vải may áo dài ở ngoài chợ](https://hatinh.gov.vn/vi/bai-viet/dung-doi-den-ngay-le-moi-hoi-me-thich-gi), hỏi giá, rồi đặt xuống vì sợ phí tiền. Những gợi ý như vậy nằm sẵn trong chuyện hằng ngày, chỉ cần để ý một chút là thấy.
+Mình có đọc được hai câu chuyện mà mình rất thích. Trong chuyện thứ nhất, một người chồng [mua quà từ trước đó vài ngày](https://tuoitre.vn/khi-tang-hoa-qua-trong-ngay-8-3-la-nghia-vu-20240307092417274.htm), và anh biết đồng hồ của vợ đã hết pin, [biết cả cỡ giày](blog/cach-do-size-giay) của vợ. Trong chuyện thứ hai, một người mẹ [đứng sờ tấm vải may áo dài ở ngoài chợ](https://hatinh.gov.vn/vi/bai-viet/dung-doi-den-ngay-le-moi-hoi-me-thich-gi), hỏi giá, rồi đặt xuống vì sợ phí tiền. Những gợi ý như vậy nằm sẵn trong chuyện hằng ngày, chỉ cần để ý một chút là thấy.
 
 {{hinh:qua-8-3-nghe-gi}}
 
@@ -59,7 +61,7 @@ Ngày 8/3/2027 rơi vào thứ Hai, và mình tính lịch dưới đây cho hà
 | 27/02 tới 02/03 | Bạn đặt món có sẵn, và nếu hàng lỗi thì vẫn kịp đổi |
 | Từ 03/03 trở đi | Bạn ra tiệm mua, hoặc đặt giao trong ngày |
 
-Mua hàng từ nước ngoài thì phải chờ lâu hơn nhiều, thường là 7 tới 15 ngày, nên bạn hãy đặt trước ngày 10/02. Khi hàng về, bạn hãy mở ra xem trước rồi mới gói quà, để lỡ món đồ có bị bể thì còn kịp đổi.
+[Mua hàng từ nước ngoài](blog/mua-hang-quoc-te-shopee) thì phải chờ lâu hơn nhiều, thường là 7 tới 15 ngày, nên bạn hãy đặt trước ngày 10/02. Khi hàng về, bạn hãy mở ra xem trước rồi mới gói quà, để lỡ món đồ có bị bể thì còn kịp đổi.
 
 ## Sáng 8/3 bạn mới nhớ ra thì sao?
 
@@ -71,4 +73,4 @@ Mua hàng từ nước ngoài thì phải chờ lâu hơn nhiều, thường là
 
 **Người ta nói khỏi cần quà thì bạn có nên nghe theo không?** Không mua quà cũng được, nhưng bạn đừng để ngày đó trôi qua như ngày thường. Nấu một bữa ăn hoặc viết tay vài dòng cho người đó là đủ vui rồi.
 
-**Bạn có nên nhờ shop gửi quà thẳng tới nhà người nhận không?** Hai người ở xa nhau thì làm vậy được. Bạn dặn shop đừng bỏ hoá đơn vào hộp, và nhớ nhắn trước cho người nhận, kẻo họ tưởng đó là đơn lạ rồi từ chối nhận.
+**Bạn có nên nhờ shop gửi quà thẳng tới nhà người nhận không?** Hai người ở xa nhau thì làm vậy được. Bạn dặn shop đừng bỏ hoá đơn vào hộp, và nhớ nhắn trước cho người nhận, kẻo họ tưởng đó là [đơn lạ](blog/khong-dat-hang-nhung-van-giao) rồi từ chối nhận.

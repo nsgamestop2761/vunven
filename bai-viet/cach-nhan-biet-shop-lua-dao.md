@@ -1,14 +1,16 @@
 ---
 tieu_de: Cách nhận biết shop lừa đảo trước khi bạn bấm đặt hàng
+tieu_de_tim: Cách nhận biết shop lừa đảo trước khi đặt hàng
 mo_ta: Trong năm phút, bạn có thể kiểm tra một shop lạ qua giá, đánh giá và cách họ đòi tiền. Bài cũng chỉ việc cần làm nếu đã lỡ chuyển khoản.
 loai: Mua online an toàn
 ngay: 23/12/2026
 anh: assets/img/bia/cach-nhan-biet-shop-lua-dao.png
-doc_tiep: quay-video-mo-hang, gia-shipper-goi-dien
+anh_mo_ta: Một gian hàng bị soi dưới kính lúp có dấu chấm than
+doc_tiep: bi-lua-chuyen-khoan-phai-lam-sao, mua-hang-livestream, kiem-tra-hang-chinh-hang
 ---
 Nếu chỉ kịp nhớ một điều trong bài này thì đó là điều này: khi shop đòi chuyển khoản riêng ở ngoài app, bạn nên dừng lại ngay. Những dấu hiệu khác thì đôi khi còn nghi oan cho shop, chứ dấu hiệu này thì gần như không sai.
 
-Lý do nằm ở chỗ ai đang giữ tiền. Khi trả tiền qua Shopee, bạn vẫn còn nút trả hàng và hoàn tiền để dùng. Còn khi chuyển thẳng cho shop thì [Shopee không quản lý khoản đó](https://cellphones.com.vn/sforum/cach-lay-lai-tien-khi-bi-lua-dao-tren-shopee), và ngân hàng cũng không chắc sẽ đòi lại được.
+Lý do nằm ở chỗ ai đang giữ tiền. Khi trả tiền qua Shopee, bạn vẫn còn [nút trả hàng và hoàn tiền](blog/cach-tra-hang-hoan-tien-shopee) để dùng. Còn khi chuyển thẳng cho shop thì [Shopee không quản lý khoản đó](https://cellphones.com.vn/sforum/cach-lay-lai-tien-khi-bi-lua-dao-tren-shopee), và ngân hàng cũng không chắc sẽ đòi lại được.
 
 {{hinh:shop-la-bon-dau-hieu}}
 
@@ -18,13 +20,13 @@ Bạn mở trang của shop rồi xem lần lượt năm chỗ dưới đây, t�
 
 1. **Giá bán.** Hãy so giá với hai ba shop khác đang bán cùng món. Công an Ninh Bình [có nhắc](https://vtv.vn/canh-giac-chieu-tro-lua-dao-shop-ao-shop-ma-tren-mang-xa-hoi-100260512230141005.htm) rằng những shop lừa đảo hay để giá chỉ bằng một phần ba hoặc một phần tư giá ngoài thị trường. Còn nếu shop chỉ rẻ hơn vài chục nghìn thì chuyện đó bình thường.
 2. **Số đã bán so với số đánh giá.** Shop ghi là đã bán mấy nghìn món mà chỉ có vài đánh giá thì bạn nên thấy lạ.
-3. **Đánh giá có ảnh.** Bạn lọc riêng những đánh giá có ảnh hoặc video, rồi xem món đồ trong đó có giống ảnh mà shop đăng không.
+3. **Đánh giá có ảnh.** Bạn lọc riêng những [đánh giá có ảnh](blog/cach-nhan-biet-danh-gia-ao-tren-shopee) hoặc video, rồi xem món đồ trong đó có giống ảnh mà shop đăng không.
 4. **Đánh giá 1 sao và 2 sao.** Đây là phần có ích nhất, vì khi có nhiều người cùng than là shop giao sai món thì bạn nên tin họ.
 5. **Ngày tham gia và tỉ lệ trả lời chat.** Hai con số này nằm ngay trên trang của shop, liếc qua là thấy.
 
 Gặp cả loạt đánh giá kiểu “sản phẩm tốt, giao nhanh” được đăng dồn trong vài ngày thì bạn cứ coi như shop chưa có đánh giá nào. [GHN](https://ghn.vn/blogs/tip-ban-hang/shopee-mall-co-lua-dao-khong) cũng liệt kê dấu hiệu này trong bài viết về các shop trên Shopee.
 
-Tuy vậy, một shop mới mở chưa chắc là shop lừa đảo, vì shop nào cũng từng có đơn hàng đầu tiên. Nếu gặp shop mới mà vẫn thích món đồ đó, bạn có thể đặt một đơn nhỏ, chọn trả tiền khi nhận hàng, rồi quay video lúc mở gói.
+Tuy vậy, một shop mới mở chưa chắc là shop lừa đảo, vì shop nào cũng từng có đơn hàng đầu tiên. Nếu gặp shop mới mà vẫn thích món đồ đó, bạn có thể đặt một đơn nhỏ, chọn trả tiền khi nhận hàng, rồi [quay video lúc mở gói](blog/quay-video-mo-hang).
 
 ## Bạn mua trên Facebook hay Zalo thì khác ở chỗ nào?
 

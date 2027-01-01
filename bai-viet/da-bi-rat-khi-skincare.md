@@ -1,12 +1,14 @@
 ---
 tieu_de: Da bị rát khi skincare, bạn nên ngưng món nào trước?
+tieu_de_tim: Da bị rát khi skincare: nên ngưng món nào trước?
 mo_ta: Da châm chích bao lâu thì vẫn bình thường, khi nào bạn phải rửa ra, nên giữ lại món gì, và thử kem mới thế nào để không bị rát lần nữa.
 loai: Chăm da
 ngay: 23/12/2026
 anh: assets/img/bia/da-bi-rat-khi-skincare.png
-doc_tiep: thu-tu-skincare-sang-toi, han-su-dung-my-pham
+anh_mo_ta: Hũ kem dưỡng bốc hơi nóng đỏ và dấu cảnh báo da bị rát
+doc_tiep: thu-tu-skincare-sang-toi, retinol-cho-nguoi-moi, niacinamide-va-vitamin-c
 ---
-Nếu thấy rát hơn một hai phút thì bạn hãy rửa mặt bằng nước mát, rồi ngưng retinol, tẩy da chết và những món mới mua gần đây. Trong lúc đó chỉ giữ lại sữa rửa mặt loại dịu, kem dưỡng và chống nắng.
+Nếu thấy rát hơn một hai phút thì bạn hãy rửa mặt bằng nước mát, rồi [ngưng retinol](blog/retinol-cho-nguoi-moi), tẩy da chết và những món mới mua gần đây. Trong lúc đó chỉ giữ lại sữa rửa mặt loại dịu, kem dưỡng và chống nắng.
 
 Còn nếu bị sưng mặt, sưng môi, khó thở hoặc nổi mề đay khắp người thì bạn hãy đi cấp cứu ngay, đừng ngồi đọc tiếp.
 
@@ -14,7 +16,7 @@ Còn nếu bị sưng mặt, sưng môi, khó thở hoặc nổi mề đay khắ
 
 ## Bạn thấy châm chích tới mức nào thì vẫn bình thường?
 
-Bác sĩ da liễu Jenna Queller [nói với tạp chí Cosmopolitan](https://www.aol.com/articles/fyi-face-shouldn-t-burn-175300203.html) rằng khi mới bắt đầu dùng retinol, AHA, BHA, vitamin C hoặc azelaic acid mà thấy râm ran nhẹ trong khoảng 10 tới 30 giây thì chuyện đó chấp nhận được. Nhưng nếu cảm giác đó kéo dài quá một hai phút, hoặc lần nào bôi bạn cũng bị rát, thì đó không còn là bình thường nữa.
+Bác sĩ da liễu Jenna Queller [nói với tạp chí Cosmopolitan](https://www.cosmopolitan.com/style-beauty/beauty/a70195869/skincare-burning-skin-barrier/) rằng khi mới bắt đầu dùng retinol, AHA, BHA, vitamin C hoặc azelaic acid mà thấy râm ran nhẹ trong khoảng 10 tới 30 giây thì chuyện đó chấp nhận được. Nhưng nếu cảm giác đó kéo dài quá một phút, hoặc lần nào bôi bạn cũng bị rát, thì đó không còn là bình thường nữa.
 
 Riêng sữa rửa mặt, kem dưỡng và chống nắng thì không nên gây rát chút nào. Khi những món hiền như vậy mà cũng làm bạn rát thì nhiều khả năng là da đang có vấn đề, chứ chưa hẳn là do hũ kem.
 

@@ -1,8 +1,10 @@
 ---
 tieu_de: Đo size phễu hút sữa thế nào để bạn hút không đau?
+tieu_de_tim: Cách đo size phễu hút sữa để hút không đau
 mo_ta: Cách đo size phễu hút sữa bằng thước, cộng thêm mấy milimét, dấu hiệu phễu quá chật hay quá rộng, và khi nào thì bạn nên đo lại.
 loai: Chọn cỡ, chọn loại
 anh: assets/img/bia/do-size-pheu-hut-sua.png
+anh_mo_ta: Phễu hút sữa gắn vào bình, cây thước đo cỡ phễu
 doc_tiep: ve-sinh-may-hut-sua, sua-me-de-duoc-bao-lau
 ngay: 23/12/2026
 ---
@@ -34,7 +36,7 @@ Mỗi nơi hướng dẫn hơi khác nhau. [Vinmec](https://www.vinmec.com/vie/b
 
 Con số này chỉ là chỗ bắt đầu. Phễu có vừa hay không thì phải nhìn lúc máy đang chạy mới biết.
 
-Nhiều máy bán kèm sẵn phễu 24mm. Nếu bạn đo ra nhỏ hơn thì chưa cần mua phễu khác ngay, vì có loại đệm silicon lắp vào trong để thu nhỏ lại. Khi mua đệm thì mình xem kỹ nó dùng được cho phễu của máy nào.
+[Nhiều máy bán kèm](blog/may-hut-sua-don-hay-doi) sẵn phễu 24mm. Nếu bạn đo ra nhỏ hơn thì chưa cần mua phễu khác ngay, vì có loại đệm silicon lắp vào trong để thu nhỏ lại. Khi mua đệm thì mình xem kỹ nó dùng được cho phễu của máy nào.
 
 ## Nhìn vào đâu để bạn biết phễu chật hay rộng?
 

@@ -1,11 +1,12 @@
 ---
 tieu_de: Cách không mua sắm linh tinh: bạn để giỏ hàng hai ngày rồi hãy mua
-tieu_de_tim: Cách không mua sắm linh tinh: để giỏ hàng hai ngày
+tieu_de_tim: Cách bớt mua sắm linh tinh: để giỏ hàng hai ngày
 mo_ta: Bạn hay mua xong rồi tiếc? Cách để giỏ hàng 48 giờ, ba câu nên tự hỏi trước khi trả tiền, và những lúc nào thì mua luôn chứ không cần chờ.
 loai: Mua khôn
 ngay: 23/12/2026
 anh: assets/img/bia/cach-bot-mua-sam-linh-tinh.png
-doc_tiep: lich-sale-2027, cach-nhan-biet-danh-gia-ao-tren-shopee
+anh_mo_ta: Xe đẩy đầy hàng bên cạnh đồng hồ ghi 48 giờ
+doc_tiep: combo-co-re-hon-khong, mua-truoc-tra-sau-la-gi, lich-sale-2027
 ---
 Khi thấy thích một món, bạn cứ bỏ nó vào giỏ rồi đóng app lại, hai ngày sau hãy mở ra xem. Lúc đó mà vẫn muốn mua thì mua, còn nếu đã quên mất nó thì coi như giữ lại được một khoản tiền mà chẳng phải nhịn gì cả.
 
