@@ -14,7 +14,7 @@ Trong gói trà này có đường nâu, nụ hồng, táo đỏ, gừng, kỳ t
 
 ## Trong một gói trà có những gì?
 
-Mình lấy danh sách này từ [trang của Tiệm Trà An Nhiên](https://www.tiemtraannhien.vn/san-pham/tra-thao-moc/tra-thao-moc-duong-nau/). Trang đó ghi sáu thành phần, nhưng không cho biết món nào nhiều hơn món nào, một gói nặng bao nhiêu gam và có bao nhiêu gam đường. Mình chưa cầm hộp trà này trên tay nên cũng chưa đọc được bảng dinh dưỡng in trên vỏ.
+Mình lấy danh sách này từ trang của Tiệm Trà An Nhiên. Trang đó ghi sáu thành phần, nhưng không cho biết món nào nhiều hơn món nào, một gói nặng bao nhiêu gam và có bao nhiêu gam đường. Mình chưa cầm hộp trà này trên tay nên cũng chưa đọc được bảng dinh dưỡng in trên vỏ.
 
 Khi nhận hàng, bạn hãy lật mặt sau của hộp và tìm hai chỗ:
 

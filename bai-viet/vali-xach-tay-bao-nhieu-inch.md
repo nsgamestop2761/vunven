@@ -12,7 +12,7 @@ Bình thường thì các hãng hàng không sẽ cho xách tay vali từ 20 inc
 
 Các hãng bay trong nước đang dùng chung một cỡ là **56 × 36 × 23cm**, tính cả bánh xe với tay cầm, và ba chiều cộng lại không quá 115cm. Trong khi đó, số inch mà shop ghi thường chỉ tính phần thân, nên có khi bạn mua đúng chiếc ghi 20 inch mà đem ra sân bay vẫn bị lố.
 
-{{hinh:vali-do-ca-banh}} Số đo trong hình được lấy từ [trang thông số vali Xiaomi 20 inch](https://www.mi.com/vn/product/xiaomi-luggage-classic-pro/specs/).
+{{hinh:vali-do-ca-banh}} Số đo trong hình được lấy từ trang thông số vali Xiaomi Luggage Classic Pro 20 inch.
 
 Chiếc vali trong hình có phần thân cao 51,5cm, cộng thêm bánh xe thì đúng 56cm. Bề ngang của nó là 37cm, tức là lố 1cm so với mức cho phép. Có bị giữ lại vì 1cm đó hay không thì còn tuỳ người đứng ở cửa hôm ấy, nên nếu đang [chọn mua vali mới](blog/vali-khoa-sap-hay-khoa-keo) thì bạn lấy chiếc nhỏ hơn một chút cho khỏi hồi hộp.
 

@@ -13,7 +13,7 @@ Nếu hay đi máy bay với vé 7kg thì bạn nên chọn khoá kéo, vì vali
 
 ## Hai loại nặng hơn nhau bao nhiêu?
 
-Để so cho công bằng, mình lấy hai mẫu của cùng một hãng là Xiaomi, số nào cũng lấy trên trang của hãng. Cả hai đều có vỏ nhựa, chỉ khác ở khung và khoá: một bên là [mẫu khung nhôm](https://www.mi.com/vn/product/xiaomi-aluminum-frame-luggage/specs/), một bên là [mẫu khoá kéo Classic Pro](https://www.mi.com/vn/product/xiaomi-luggage-classic-pro/specs/).
+Để so cho công bằng, mình lấy hai mẫu của cùng một hãng là Xiaomi, số nào cũng lấy trên trang của hãng. Cả hai đều có vỏ nhựa, chỉ khác ở khung và khoá: một bên là mẫu khung nhôm Aluminum Frame Luggage, một bên là mẫu khoá kéo Luggage Classic Pro.
 
 | Cỡ | Khung nhôm | Khoá kéo |
 | --- | --- | --- |

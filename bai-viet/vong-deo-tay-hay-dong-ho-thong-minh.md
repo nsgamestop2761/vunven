@@ -52,7 +52,7 @@ Muốn số đỡ lệch thì đeo ôm vừa tay, cao hơn xương cổ tay kho�
 5. App có tiếng Việt không, dây thay có dễ mua không.
 6. Bản quốc tế hay [bản nội địa Trung Quốc](blog/mua-hang-quoc-te-shopee). Bản nội địa rẻ hơn nhưng có thể thiếu tiếng Việt.
 
-{{mon:dong-ho}} Nếu chọn vòng thì bạn có thể xem {{mua:dong-ho|Xiaomi Smart Band 11}}, giá từ {{gia:dong-ho}} tuỳ mẫu. [Trang của Xiaomi](https://www.mi.com/vn/product/xiaomi-smart-band-11/specs/) ghi màn hình 1,72 inch, nặng khoảng 16g chưa tính dây, chống nước 5ATM, và không thấy nhắc tới GPS riêng hay loa. Mình chưa đeo thử nên không nói được pin thực tế.
+{{mon:dong-ho}} Nếu chọn vòng thì bạn có thể xem {{mua:dong-ho|Xiaomi Smart Band 11}}, giá từ {{gia:dong-ho}} tuỳ mẫu. Trang của Xiaomi ghi màn hình 1,72 inch, nặng khoảng 16g chưa tính dây, chống nước 5ATM, và không thấy nhắc tới GPS riêng hay loa. Mình chưa đeo thử nên không nói được pin thực tế.
 
 ## Mua cho ba mẹ thì bạn chọn loại nào?
 

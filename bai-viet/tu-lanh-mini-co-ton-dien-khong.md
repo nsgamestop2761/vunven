@@ -14,7 +14,7 @@ Tủ lạnh mini không hao điện nhiều. Loại 50 lít tốn khoảng [15 s
 
 ## Con số này tính ra sao?
 
-Mình lấy mức tiêu thụ mà cửa hàng ghi cho hai mẫu Aqua đang bán, [loại 50 lít](https://meta.vn/tu-lanh-mini-aqua-50-lit-aqr-d59fa-bs-p67828) và [loại 90 lít](https://meta.vn/tu-lanh-aqua-aqr-d99fa-bs-90-lit-p67424), rồi nhân lên 30 ngày:
+Mình lấy mức tiêu thụ mà cửa hàng META ghi cho hai mẫu Aqua đang bán, loại 50 lít (AQR-D59FA) và loại 90 lít (AQR-D99FA), rồi nhân lên 30 ngày:
 
 | | 50 lít | 90 lít |
 | --- | --- | --- |
