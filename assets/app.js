@@ -148,7 +148,7 @@ function homeChrome() {
   /* [link, tên, biểu tượng], dùng chung cho menu trên và menu dưới */
   const MENU = [
     [CASHBACK, "Hoàn tiền", "back"],
-    [showJobs() ? "viec-lam" : "./#nguon-thu", "Nguồn thu", "thu"],
+    ...(showJobs() ? [["viec-lam", "Nguồn thu", "thu"]] : []),
     ["./#tiet-kiem", "Tiết kiệm", "kiem"],
     ["blog", "Blog", "blog"]
   ];
@@ -305,7 +305,10 @@ function jobDetail(j) {
     ${j.mau ? '<p class="hint warn">Tin mẫu để bạn xem cách trình bày, không có việc này.</p>' : j.link ? `<a class="btn gold" href="${esc(j.link)}"${outLink(j.link)}>Ứng tuyển</a>` : ""}
     ${j.desc ? `<h3>Giới thiệu</h3><p>${esc(j.desc)}</p>` : ""}${part("Việc cần làm", j.viec)}${part("Yêu cầu", j.can)}${part("Bạn được gì", j.duoc)}</div>`;
 }
+/* chưa có tin thật thì đưa khách về trang chủ; muốn xem tin mẫu thì mở thêm ?mau=1 */
+const onlySample = has => !has && new URLSearchParams(location.search).get("mau") !== "1" && (location.replace("./"), true);
 function initJobs() {
+  if (onlySample(showJobs())) return;
   renderChrome();
   const box = document.getElementById("jobs"), jobs = jobList();
   if (!jobs.length) { box.innerHTML = emptyBox("Chưa có tin tuyển dụng."); return; }
@@ -392,6 +395,7 @@ function drawDistrict(box, name, all) {
 }
 
 function initHomes() {
+  if (onlySample(showHomes())) return;
   renderChrome();
   const box = document.getElementById("homes"), check = document.getElementById("checkSec");
   drawChecklist();
@@ -458,9 +462,8 @@ function drawBlog() {
 function initHome() {
   renderChrome();
   drawBlog();
-  /* có tin việc, tin nhà thật thì tự đổi "Sắp có" thành link */
-  document.querySelectorAll("[data-khi]").forEach(el => { el.hidden = (el.dataset.khi === "jobs") !== showJobs(); });
-  if (showHomes()) { const o = document.querySelector("[data-nha]"), l = document.createElement("a"); l.className = o.className; l.href = "nha"; l.append(...o.childNodes); l.querySelector("p").textContent = "Thuê, mua hoặc bán"; o.replaceWith(l); }
+  /* khối việc, khối nhà nằm trong <template>, có tin thật thì mới đưa ra trang */
+  document.querySelectorAll("template[data-khi]").forEach(t => { if (t.dataset.khi === "jobs" ? showJobs() : showHomes()) t.replaceWith(t.content); });
   /* mang link vừa dán sang trang hoàn tiền; để sau dấu # nên không gửi lên máy chủ */
   document.getElementById("nhanh").addEventListener("submit", e => { e.preventDefault(); const v = document.getElementById("lk0").value.trim(); location.href = CASHBACK + (v ? "/#link=" + encodeURIComponent(v) : ""); });
   /* nút hút nhẹ theo chuột, chỉ khi dùng chuột và không bật giảm chuyển động */
@@ -470,7 +473,7 @@ function initHome() {
     vung.addEventListener("pointerleave", () => { nutHut.style.translate = "0 0"; });
   }
   /* cuộn tới mục nào thì sáng mục đó ở menu */
-  const links = document.querySelectorAll(".dau nav a, .duoi a"), ids = ["nguon-thu", "tiet-kiem", "blog"];
+  const links = document.querySelectorAll(".dau nav a, .duoi a"), ids = ["nguon-thu", "tiet-kiem", "blog"].filter(id => document.getElementById(id));
   let wait = 0;
   const mark = () => {
     wait = 0; let on = "";
