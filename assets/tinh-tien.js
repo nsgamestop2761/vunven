@@ -9,7 +9,7 @@ const LUAT = {
   tnld: d => d < new Date(2027, 1, 1) ? .005 : .003,      // quỹ tai nạn lao động: 0,5%, từ 01/02/2027 còn 0,3%
   tranXH: 20 * 2.53e6,                                     // Nghị định 161/2026
   vung: { 1: 5.7e6, 2: 5.08e6, 3: 4.45e6, 4: 4.04e6 },     // Nghị định 399/2026
-  noi: { hn: [12, 14e6], hcm: [10, 14e6], hp: [12, 14e4], qn: [12, 14e4], ls: [12, 14e4], tq: [11, 14e4], khac: [10, 14e4] },
+  noi: { hn: [12, 14e6], hcm: [10, 14e6], hp: [12, 14e4], qn: [12, 14e4], ls: [12, 14e4], tq: [11, 14e4], ct: [12, 14e4, 1], lc: [12, 14e4, 1], cb: [12, 14e4, 1], sl: [12, 14e4, 1], hti: [11, 14e4, 1], khac: [10, 14e4] },
   duongBo: 1.56e6, dangKiem: 46000 * 1.1 + 40000, tnds: { 5: 437000 * 1.1, 7: 794000 * 1.1 },
   truocBaNha: .005
 };
@@ -81,7 +81,7 @@ const TRANG = {
     const P = gia * kep(so("vay"), 0, 100) / 100, n = Math.round(kep(so("nam"), 1, 10) * 12), n1 = Math.min(n, Math.round(so("n1"))), V = vay(P, n, so("r1"), n1, so("r2"), chu("kieu"));
     const deu = chu("kieu") === "deu";
     return `<div class="to"><span>Tổng tiền để xe ra đường</span><strong>${d(L.tong)}</strong><p>${P ? `Bạn cần có sẵn <b>${d(L.tong - P)}</b>, phần còn lại vay ngân hàng.` : "Bạn trả hết một lần, không vay."}</p></div><div class="chi"><h3>Tiền lăn bánh</h3><dl>`
-      + dong("Giá xe", d(gia)) + dong(`Lệ phí trước bạ ${pt(so("tb"))}`, d(L.truocBa)) + dong("Biển số", d(L.bien)) + dong("Bảo hiểm bắt buộc 1 năm", d(L.tnds)) + dong("Phí đường bộ 1 năm", d(L.duongBo)) + dong("Hồ sơ, giấy đăng kiểm xe mới", d(L.dangKiem)) + (L.khac ? dong("Bảo hiểm thân vỏ, khoản khác", d(L.khac)) : "") + dong("Cộng thêm ngoài giá xe", d(L.phi), 1) + `</dl>`
+      + dong("Giá xe", d(gia)) + dong(`Lệ phí trước bạ ${pt(so("tb"))}`, d(L.truocBa)) + dong("Biển số", d(L.bien)) + dong("Bảo hiểm bắt buộc 1 năm", d(L.tnds)) + dong("Phí đường bộ 1 năm", d(L.duongBo)) + dong("Hồ sơ, giấy đăng kiểm xe mới", d(L.dangKiem)) + (L.khac ? dong("Bảo hiểm thân vỏ, khoản khác", d(L.khac)) : "") + dong("Cộng thêm ngoài giá xe", d(L.phi), 1) + `</dl>` + (LUAT.noi[chu("noi")][2] && chu("may") !== "dien" ? `<p class="bao">Lệ phí trước bạ của nơi này mình lấy theo trang mua bán xe, chưa đối chiếu được với văn bản của tỉnh. Bạn hỏi cơ quan thuế rồi sửa ở phần Chỉnh thêm nếu khác.</p>` : "")
       + (P ? `<h3>Tiền trả ngân hàng</h3><dl>` + dong("Số tiền vay", d(P)) + dong(deu ? "Mỗi tháng lúc ưu đãi" : "Tháng đầu tiên", d(V.dau)) + (n1 < n ? dong(deu ? "Mỗi tháng khi hết ưu đãi" : "Tháng đầu sau ưu đãi", d(V.sau), 1) : "") + dong(`Tổng tiền lãi ${thoi(n)}`, d(V.lai)) + `</dl><p class="bao">Lấy <b>${d(V.cao)}</b> mỗi tháng làm mốc để xem có kham nổi không. Đây là tháng phải trả nhiều nhất, chưa tính xăng, chỗ đậu và bảo dưỡng.</p>` : "") + `</div>`;
   },
   luong() {
