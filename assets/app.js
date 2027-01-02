@@ -212,6 +212,7 @@ function renderChrome() {
       <div class="fcols">
         <div><a href="./" class="logo"><img src="assets/logo.svg?v=20261223" alt="Vun Vén" width="266" height="64"></a><p class="about">Hoàn tiền và deal giá tốt, gọn một chỗ.</p></div>
         <div><h4>Mua sắm</h4><ul><li><a href="${CASHBACK}">Hoàn tiền</a></li><li><a href="${CASHBACK}/#deal">Mã giảm giá</a></li><li><a href="the-tin-dung">Vun vén thẻ</a></li></ul></div>
+        <div><h4>Tính tiền</h4><ul><li><a href="tinh-tien-mua-xe">Tiền mua xe</a></li><li><a href="luong-gross-net">Lương gross và net</a></li><li><a href="khi-nao-mua-duoc-nha">Khi nào mua được nhà</a></li></ul></div>
         <div><h4>Đọc thêm</h4><ul><li><a href="blog">Blog</a></li><li><a href="blog/lich-sale-2027">Lịch sale 2027</a></li><li><a href="huong-dan-dat-trip-com">Hướng dẫn đặt Trip.com</a></li></ul></div>
         <div><h4>Của bạn</h4><ul><li><a href="tim-kiem?saved=1">Đồ đã lưu</a></li>${showJobs() ? `<li><a href="viec-lam">Kiếm thêm thu nhập</a></li>` : ""}${showHomes() ? `<li><a href="nha">Vun vén nhà</a></li>` : ""}</ul></div>
       </div>

@@ -177,7 +177,7 @@ svg.i{width:20px;height:20px;flex:none}
 .nl-form input{flex:1;min-width:0;border:0;outline:0;font:inherit;padding:0 12px;background:transparent}
 .nl-form button{border:0;background:var(--champ);color:var(--ink);border-radius:10px;padding:11px 20px;font-weight:800;cursor:pointer}
 .ftr{background:var(--paper);padding:44px 0 24px;font-size:14px;border-top:1px solid var(--line)}
-.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:32px}
 .ftr h4{margin:0 0 12px;font-size:14px;font-weight:700}
 .ftr ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .ftr ul a{color:var(--muted)}
